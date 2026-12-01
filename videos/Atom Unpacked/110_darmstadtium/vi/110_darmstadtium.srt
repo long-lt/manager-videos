@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,730
+Darmstadti, ký hiệu Ds, là nguyên tố số 110.
+
+2
+00:00:03,730 --> 00:00:08,486
+Tên lấy từ thành phố Darmstadt, Đức, nơi phát hiện nguyên tố.
+
+3
+00:00:09,267 --> 00:00:12,222
+Cấu tạo nguyên tử Darmstadti.
+
+4
+00:00:12,222 --> 00:00:15,993
+110 proton, 171 nơtron, 110 electron.
+
+5
+00:00:16,767 --> 00:00:21,206
+Trong bảng tuần hoàn, Darmstadti ở nhóm 10, chu kỳ 7.
+
+6
+00:00:21,206 --> 00:00:23,216
+thuộc nhóm 10, chu kỳ 7.
+
+7
+00:00:23,967 --> 00:00:25,069
+Liên kết hoá học.
+
+8
+00:00:25,069 --> 00:00:28,053
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+9
+00:00:29,167 --> 00:00:29,762
+Phản ứng.
+
+10
+00:00:29,762 --> 00:00:33,068
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+11
+00:00:34,767 --> 00:00:36,087
+Ba sự thật thú vị.
+
+12
+00:00:36,087 --> 00:00:39,462
+Địa danh: vinh danh thành phố Darmstadt ở Đức.
+
+13
+00:00:39,462 --> 00:00:42,910
+Nhóm 10: được xếp dưới niken, paladi và platin.
+
+14
+00:00:42,910 --> 00:00:46,652
+Tổng hợp: được tạo bằng phản ứng hợp hạch hạt nhân.
+
+15
+00:00:46,652 --> 00:00:51,934
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Roentgeni!
+

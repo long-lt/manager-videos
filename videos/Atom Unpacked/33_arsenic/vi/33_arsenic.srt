@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,127
+Asen, ký hiệu As, là nguyên tố số 33.
+
+2
+00:00:03,127 --> 00:00:07,254
+Tên bắt nguồn từ từ “arsenikon” trong tiếng Hy Lạp cổ.
+
+3
+00:00:08,033 --> 00:00:10,309
+Cấu tạo nguyên tử Asen.
+
+4
+00:00:10,309 --> 00:00:13,673
+33 proton, 42 nơtron, 33 electron.
+
+5
+00:00:14,433 --> 00:00:18,837
+Trong bảng tuần hoàn, Asen ở nhóm 15, chu kỳ 4.
+
+6
+00:00:18,837 --> 00:00:20,524
+Nhóm 15, chu kỳ 4.
+
+7
+00:00:21,300 --> 00:00:22,696
+Liên kết hoá học.
+
+8
+00:00:22,696 --> 00:00:26,309
+Asen trioxit As₂O₃ là một hợp chất của asen.
+
+9
+00:00:27,067 --> 00:00:27,779
+Phản ứng.
+
+10
+00:00:27,779 --> 00:00:30,708
+Asen cháy trong oxi tạo asen trioxit.
+
+11
+00:00:32,667 --> 00:00:33,888
+Ba sự thật thú vị.
+
+12
+00:00:33,888 --> 00:00:37,008
+Độc tính: asen và nhiều hợp chất asen rất độc.
+
+13
+00:00:37,008 --> 00:00:41,010
+Dạng bền: asen xám là dạng bền phổ biến ở điều kiện thường.
+
+14
+00:00:41,010 --> 00:00:44,469
+Bán dẫn: được dùng trong hợp chất bán dẫn như GaAs.
+
+15
+00:00:44,469 --> 00:00:49,082
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Selen!
+

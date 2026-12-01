@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,672
+Fermi, ký hiệu Fm, là nguyên tố số 100.
+
+2
+00:00:03,672 --> 00:00:06,957
+Tên vinh danh nhà vật lý Enrico Fermi.
+
+3
+00:00:07,733 --> 00:00:10,221
+Cấu tạo nguyên tử Fermi.
+
+4
+00:00:10,221 --> 00:00:14,055
+100 proton, 157 nơtron, 100 electron.
+
+5
+00:00:14,833 --> 00:00:18,853
+Trong bảng tuần hoàn, Fermi ở nhóm 3, chu kỳ 7.
+
+6
+00:00:18,853 --> 00:00:21,333
+thuộc dãy actinide, chu kỳ 7.
+
+7
+00:00:22,100 --> 00:00:23,203
+Liên kết hoá học.
+
+8
+00:00:23,203 --> 00:00:26,187
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+9
+00:00:27,300 --> 00:00:27,895
+Phản ứng.
+
+10
+00:00:27,895 --> 00:00:31,201
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+11
+00:00:32,900 --> 00:00:34,154
+Ba sự thật thú vị.
+
+12
+00:00:34,154 --> 00:00:39,102
+Tổng hợp: được phát hiện trong mảnh vụn thử nghiệm nhiệt hạch năm 1952.
+
+13
+00:00:39,102 --> 00:00:43,979
+Phóng xạ: Fm-257 là đồng vị tham chiếu có chu kỳ bán rã tương đối dài.
+
+14
+00:00:43,979 --> 00:00:49,484
+Nghiên cứu: chủ yếu được nghiên cứu bằng kỹ thuật hạt nhân và hóa học vi lượng.
+
+15
+00:00:49,484 --> 00:00:54,501
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Mendelevi!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,511
+Mendelevi, ký hiệu Md, là nguyên tố số 101.
+
+2
+00:00:03,511 --> 00:00:08,140
+Tên vinh danh Dmitri Mendeleev, người xây dựng bảng tuần hoàn.
+
+3
+00:00:08,900 --> 00:00:11,983
+Cấu tạo nguyên tử Mendelevi.
+
+4
+00:00:11,983 --> 00:00:16,056
+101 proton, 157 nơtron, 101 electron.
+
+5
+00:00:16,833 --> 00:00:21,141
+Trong bảng tuần hoàn, Mendelevi ở nhóm 3, chu kỳ 7.
+
+6
+00:00:21,141 --> 00:00:23,591
+thuộc dãy actinide, chu kỳ 7.
+
+7
+00:00:24,367 --> 00:00:25,469
+Liên kết hoá học.
+
+8
+00:00:25,469 --> 00:00:28,453
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+9
+00:00:29,567 --> 00:00:30,162
+Phản ứng.
+
+10
+00:00:30,162 --> 00:00:33,468
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+11
+00:00:35,167 --> 00:00:36,416
+Ba sự thật thú vị.
+
+12
+00:00:36,416 --> 00:00:40,787
+Bảng tuần hoàn: được đặt tên theo nhà hóa học Dmitri Mendeleev.
+
+13
+00:00:40,787 --> 00:00:45,020
+Phóng xạ: không có đồng vị bền; Md-258 là đồng vị tham chiếu.
+
+14
+00:00:45,020 --> 00:00:50,154
+Hóa học: một số trạng thái oxi hóa được khảo sát trong dung dịch vi lượng.
+
+15
+00:00:50,154 --> 00:00:54,942
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Nobeli!
+

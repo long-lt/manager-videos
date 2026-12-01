@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,007
+Titanium, symbol Ti, is element number 22.
+
+2
+00:00:03,007 --> 00:00:07,325
+The name comes from the Titans, powerful beings in Greek mythology.
+
+3
+00:00:08,100 --> 00:00:10,205
+Inside a titanium atom.
+
+4
+00:00:10,205 --> 00:00:13,683
+22 protons, 26 neutrons, 22 electrons.
+
+5
+00:00:14,433 --> 00:00:18,740
+On the periodic table, Titanium sits in group 4, period 4.
+
+6
+00:00:18,740 --> 00:00:20,968
+A transition metal in group 4.
+
+7
+00:00:21,733 --> 00:00:23,055
+Chemical bonding.
+
+8
+00:00:23,055 --> 00:00:27,642
+Ti and O form the very stable oxide titanium dioxide, TiO₂.
+
+9
+00:00:28,400 --> 00:00:29,267
+The reaction.
+
+10
+00:00:29,267 --> 00:00:33,935
+Titanium burns in oxygen at high temperature to form titanium dioxide.
+
+11
+00:00:34,700 --> 00:00:35,921
+Three quick facts.
+
+12
+00:00:35,921 --> 00:00:40,058
+Strength: strong, lightweight and highly corrosion-resistant.
+
+13
+00:00:40,058 --> 00:00:43,382
+Medicine: used in artificial joints and implants.
+
+14
+00:00:43,382 --> 00:00:47,587
+Pigment: TiO₂ is a white pigment in paints and many materials.
+
+15
+00:00:47,587 --> 00:00:50,978
+Like and subscribe for the next element: Vanadium!
+

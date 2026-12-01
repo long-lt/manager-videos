@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,094
+Beryllium, symbol Be, is element number 4.
+
+2
+00:00:03,094 --> 00:00:05,090
+Named after the mineral beryl.
+
+3
+00:00:05,867 --> 00:00:07,708
+Inside a beryllium atom.
+
+4
+00:00:07,708 --> 00:00:10,393
+4 protons, 5 neutrons, 4 electrons.
+
+5
+00:00:11,167 --> 00:00:15,108
+On the periodic table, Beryllium sits in group 2, period 2.
+
+6
+00:00:15,108 --> 00:00:16,912
+First alkaline earth metal.
+
+7
+00:00:17,667 --> 00:00:18,763
+Chemical bonding.
+
+8
+00:00:18,763 --> 00:00:20,440
+Be gives 2 electrons to O.
+
+9
+00:00:22,867 --> 00:00:23,748
+The reaction.
+
+10
+00:00:23,748 --> 00:00:25,851
+Be burns in oxygen to make BeO.
+
+11
+00:00:28,467 --> 00:00:29,769
+Three quick facts.
+
+12
+00:00:29,769 --> 00:00:31,723
+Trait: light and very hard.
+
+13
+00:00:31,723 --> 00:00:34,473
+Beryl gem: emeralds contain beryllium.
+
+14
+00:00:34,473 --> 00:00:36,860
+Caution: beryllium dust is toxic.
+
+15
+00:00:36,860 --> 00:00:40,261
+Like and subscribe for the next element: Boron!
+

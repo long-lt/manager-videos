@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,099
+Germanium, symbol Ge, is element number 32.
+
+2
+00:00:03,099 --> 00:00:06,354
+Named from “Germania”, the Latin name for Germany.
+
+3
+00:00:07,133 --> 00:00:09,294
+Inside a germanium atom.
+
+4
+00:00:09,294 --> 00:00:12,716
+32 protons, 42 neutrons, 32 electrons.
+
+5
+00:00:13,467 --> 00:00:17,920
+On the periodic table, Germanium sits in group 14, period 4.
+
+6
+00:00:17,920 --> 00:00:21,630
+Group 14, in the same group as carbon and silicon.
+
+7
+00:00:22,400 --> 00:00:23,600
+Chemical bonding.
+
+8
+00:00:23,600 --> 00:00:27,413
+Germanium dioxide GeO₂ is a stable oxide of germanium.
+
+9
+00:00:28,167 --> 00:00:29,062
+The reaction.
+
+10
+00:00:29,062 --> 00:00:32,851
+Germanium reacts with oxygen to form germanium dioxide.
+
+11
+00:00:33,767 --> 00:00:34,988
+Three quick facts.
+
+12
+00:00:34,988 --> 00:00:39,265
+Semiconductor: a semiconductor once widely used in transistors.
+
+13
+00:00:39,265 --> 00:00:43,609
+Optics: germanium and its compounds are used in infrared optics.
+
+14
+00:00:43,609 --> 00:00:46,596
+Property: a brittle, silvery-gray metalloid.
+
+15
+00:00:46,596 --> 00:00:49,922
+Like and subscribe for the next element: Arsenic!
+

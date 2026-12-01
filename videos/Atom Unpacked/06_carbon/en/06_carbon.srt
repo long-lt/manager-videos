@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,522
+Carbon, symbol C, is element number 6.
+
+2
+00:00:03,522 --> 00:00:05,218
+Latin “carbo”: coal.
+
+3
+00:00:06,000 --> 00:00:07,840
+Inside a carbon atom.
+
+4
+00:00:07,840 --> 00:00:10,906
+6 protons, 6 neutrons, 6 electrons.
+
+5
+00:00:11,667 --> 00:00:16,056
+On the periodic table, Carbon sits in group 14, period 2.
+
+6
+00:00:16,056 --> 00:00:17,288
+Top of group 14.
+
+7
+00:00:18,067 --> 00:00:19,219
+Chemical bonding.
+
+8
+00:00:19,219 --> 00:00:21,457
+Carbon bonds with 2 oxygen atoms.
+
+9
+00:00:23,267 --> 00:00:24,190
+The reaction.
+
+10
+00:00:24,190 --> 00:00:25,965
+Burning carbon makes CO₂.
+
+11
+00:00:28,867 --> 00:00:30,169
+Three quick facts.
+
+12
+00:00:30,169 --> 00:00:32,629
+Diamond: hardest natural material.
+
+13
+00:00:32,629 --> 00:00:35,306
+Graphite: soft, conducts electricity.
+
+14
+00:00:35,306 --> 00:00:37,694
+Life: basis of organic chemistry.
+
+15
+00:00:37,694 --> 00:00:41,312
+Like and subscribe for the next element: Nitrogen!
+

@@ -1,0 +1,68 @@
+1
+00:00:00,300 --> 00:00:03,941
+Lawrenci, ký hiệu Lr, là nguyên tố số 103.
+
+2
+00:00:03,941 --> 00:00:06,888
+Tên vinh danh nhà vật lý Ernest O.
+
+3
+00:00:06,888 --> 00:00:07,669
+Lawrence.
+
+4
+00:00:08,433 --> 00:00:11,468
+Cấu tạo nguyên tử Lawrenci.
+
+5
+00:00:11,468 --> 00:00:15,628
+103 proton, 163 nơtron, 103 electron.
+
+6
+00:00:16,400 --> 00:00:20,671
+Trong bảng tuần hoàn, Lawrenci ở nhóm 3, chu kỳ 7.
+
+7
+00:00:20,671 --> 00:00:23,148
+thuộc dãy actinide, chu kỳ 7.
+
+8
+00:00:23,900 --> 00:00:25,003
+Liên kết hoá học.
+
+9
+00:00:25,003 --> 00:00:27,987
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+10
+00:00:29,100 --> 00:00:29,695
+Phản ứng.
+
+11
+00:00:29,695 --> 00:00:33,001
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+12
+00:00:34,700 --> 00:00:36,019
+Ba sự thật thú vị.
+
+13
+00:00:36,019 --> 00:00:38,511
+Người đặt tên: vinh danh Ernest O.
+
+14
+00:00:38,511 --> 00:00:41,149
+Lawrence, người phát minh cyclotron.
+
+15
+00:00:41,149 --> 00:00:45,913
+Phóng xạ: Lr-266 là đồng vị tham chiếu; mọi đồng vị đều phóng xạ.
+
+16
+00:00:45,913 --> 00:00:50,970
+Cấu hình: cấu hình trạng thái cơ bản được mô tả là [Rn] 5f¹⁴ 7s² 7p¹.
+
+17
+00:00:50,970 --> 00:00:56,393
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Rutherfordi!
+

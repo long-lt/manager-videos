@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,187
+Krypton, symbol Kr, is element number 36.
+
+2
+00:00:03,187 --> 00:00:06,849
+Named from the Greek word “kryptos”, meaning hidden.
+
+3
+00:00:07,600 --> 00:00:09,664
+Inside a krypton atom.
+
+4
+00:00:09,664 --> 00:00:13,230
+36 protons, 48 neutrons, 36 electrons.
+
+5
+00:00:14,000 --> 00:00:18,246
+On the periodic table, Krypton sits in group 18, period 4.
+
+6
+00:00:18,246 --> 00:00:21,540
+Group 18, with a filled outer electron shell.
+
+7
+00:00:22,300 --> 00:00:23,379
+Chemical bonding.
+
+8
+00:00:23,379 --> 00:00:27,506
+Krypton can form the rare compound KrF₂ under special conditions.
+
+9
+00:00:28,267 --> 00:00:29,105
+The reaction.
+
+10
+00:00:29,105 --> 00:00:33,553
+Krypton combines with fluorine under special conditions to form KrF₂.
+
+11
+00:00:34,333 --> 00:00:35,518
+Three quick facts.
+
+12
+00:00:35,518 --> 00:00:38,741
+Atmosphere: present in air in very small amounts.
+
+13
+00:00:38,741 --> 00:00:42,426
+Lighting: used in some high-performance discharge lamps.
+
+14
+00:00:42,426 --> 00:00:45,387
+Lasers: some lasers use krypton gas mixtures.
+
+15
+00:00:45,387 --> 00:00:48,676
+Like and subscribe for the next element: Rubidium!
+

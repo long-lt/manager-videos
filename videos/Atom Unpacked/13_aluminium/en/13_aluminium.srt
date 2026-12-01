@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,083
+Aluminium, symbol Al, is element number 13.
+
+2
+00:00:03,083 --> 00:00:06,707
+The name comes from the Latin word alumen, meaning alum.
+
+3
+00:00:07,467 --> 00:00:09,636
+Inside a aluminium atom.
+
+4
+00:00:09,636 --> 00:00:13,072
+13 protons, 14 neutrons, 13 electrons.
+
+5
+00:00:13,833 --> 00:00:18,577
+On the periodic table, Aluminium sits in group 13, period 3.
+
+6
+00:00:18,577 --> 00:00:20,159
+A metal in group 13.
+
+7
+00:00:20,933 --> 00:00:22,273
+Chemical bonding.
+
+8
+00:00:22,273 --> 00:00:27,157
+Aluminium combines with oxygen to form aluminium oxide, Al₂O₃.
+
+9
+00:00:27,933 --> 00:00:28,833
+The reaction.
+
+10
+00:00:28,833 --> 00:00:32,360
+Aluminium burns in oxygen, forming aluminium oxide.
+
+11
+00:00:33,533 --> 00:00:34,771
+Three quick facts.
+
+12
+00:00:34,771 --> 00:00:39,723
+Earth's crust: about 8.1% by mass; the most abundant metal in the crust.
+
+13
+00:00:39,723 --> 00:00:43,849
+Protective layer: a thin Al₂O₃ film helps prevent corrosion.
+
+14
+00:00:43,849 --> 00:00:49,694
+Recycling: can be recycled repeatedly using much less energy than primary production.
+
+15
+00:00:49,694 --> 00:00:53,064
+Like and subscribe for the next element: Silicon!
+

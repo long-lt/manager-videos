@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,993
+Argon, symbol Ar, is element number 18.
+
+2
+00:00:02,993 --> 00:00:07,618
+The name comes from the Greek word argos, meaning inactive or lazy.
+
+3
+00:00:08,400 --> 00:00:10,188
+Inside a argon atom.
+
+4
+00:00:10,188 --> 00:00:13,584
+18 protons, 22 neutrons, 18 electrons.
+
+5
+00:00:14,367 --> 00:00:18,875
+On the periodic table, Argon sits in group 18, period 3.
+
+6
+00:00:18,875 --> 00:00:20,807
+A noble gas in group 18.
+
+7
+00:00:21,567 --> 00:00:22,761
+Chemical bonding.
+
+8
+00:00:22,761 --> 00:00:26,415
+Argon exists as individual atoms, not Ar₂ molecules.
+
+9
+00:00:27,167 --> 00:00:28,003
+The reaction.
+
+10
+00:00:28,003 --> 00:00:31,414
+Argon is almost unreactive under ordinary conditions.
+
+11
+00:00:32,767 --> 00:00:34,018
+Three quick facts.
+
+12
+00:00:34,018 --> 00:00:37,493
+Atmosphere: makes up about 0.93% of air by volume.
+
+13
+00:00:37,493 --> 00:00:42,011
+Welding: used as a shielding gas to keep hot metal away from air.
+
+14
+00:00:42,011 --> 00:00:44,652
+Lighting: used in some types of lamps.
+
+15
+00:00:44,652 --> 00:00:48,197
+Like and subscribe for the next element: Potassium!
+

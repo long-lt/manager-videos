@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,242
+Nitrogen, symbol N, is element number 7.
+
+2
+00:00:03,242 --> 00:00:05,302
+Meaning: “saltpeter-former”.
+
+3
+00:00:06,067 --> 00:00:08,077
+Inside a nitrogen atom.
+
+4
+00:00:08,077 --> 00:00:11,135
+7 protons, 7 neutrons, 7 electrons.
+
+5
+00:00:11,900 --> 00:00:16,421
+On the periodic table, Nitrogen sits in group 15, period 2.
+
+6
+00:00:16,421 --> 00:00:17,647
+Top of group 15.
+
+7
+00:00:18,400 --> 00:00:19,491
+Chemical bonding.
+
+8
+00:00:19,491 --> 00:00:21,865
+The triple bond makes N₂ very stable.
+
+9
+00:00:23,600 --> 00:00:24,478
+The reaction.
+
+10
+00:00:24,478 --> 00:00:26,706
+Ammonia synthesis for fertilizer.
+
+11
+00:00:29,200 --> 00:00:30,985
+Three quick facts.
+
+12
+00:00:30,985 --> 00:00:32,969
+Air: ≈78% by volume.
+
+13
+00:00:32,969 --> 00:00:35,945
+Liquid N₂: boils at ≈ −196 °C.
+
+14
+00:00:35,945 --> 00:00:39,119
+Life: found in proteins and DNA.
+
+15
+00:00:39,119 --> 00:00:43,881
+Like and subscribe for the next element: Oxygen!
+

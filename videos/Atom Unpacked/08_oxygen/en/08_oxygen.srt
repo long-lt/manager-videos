@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,312
+Oxygen, symbol O, is element number 8.
+
+2
+00:00:03,312 --> 00:00:05,135
+Meaning: “acid-former”.
+
+3
+00:00:05,900 --> 00:00:07,637
+Inside a oxygen atom.
+
+4
+00:00:07,637 --> 00:00:10,533
+8 protons, 8 neutrons, 8 electrons.
+
+5
+00:00:11,300 --> 00:00:15,777
+On the periodic table, Oxygen sits in group 16, period 2.
+
+6
+00:00:15,777 --> 00:00:17,033
+Top of group 16.
+
+7
+00:00:17,800 --> 00:00:18,864
+Chemical bonding.
+
+8
+00:00:18,864 --> 00:00:21,119
+Two O atoms joined by a double bond.
+
+9
+00:00:23,000 --> 00:00:23,944
+The reaction.
+
+10
+00:00:23,944 --> 00:00:26,485
+Mg burns in oxygen, dazzling light.
+
+11
+00:00:28,600 --> 00:00:30,199
+Three quick facts.
+
+12
+00:00:30,199 --> 00:00:31,976
+Air: ≈21% by volume.
+
+13
+00:00:31,976 --> 00:00:35,797
+Earth's crust: most abundant, ≈46% by mass.
+
+14
+00:00:35,797 --> 00:00:38,818
+Ozone: O₃ blocks ultraviolet rays.
+
+15
+00:00:38,818 --> 00:00:43,261
+Like and subscribe for the next element: Fluorine!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,103
+Hydrogen, symbol H, is element number 1.
+
+2
+00:00:03,103 --> 00:00:05,065
+Greek roots: “water-former”.
+
+3
+00:00:05,833 --> 00:00:07,635
+Inside a hydrogen atom.
+
+4
+00:00:07,635 --> 00:00:10,298
+1 proton + 1 electron, no neutron.
+
+5
+00:00:11,067 --> 00:00:14,832
+On the periodic table, Hydrogen sits in group 1, period 1.
+
+6
+00:00:14,832 --> 00:00:16,714
+Top-left corner of the table.
+
+7
+00:00:17,467 --> 00:00:18,551
+Chemical bonding.
+
+8
+00:00:18,551 --> 00:00:20,208
+Two atoms share electrons.
+
+9
+00:00:22,667 --> 00:00:23,492
+The reaction.
+
+10
+00:00:23,492 --> 00:00:25,397
+Burns in oxygen to make water.
+
+11
+00:00:28,267 --> 00:00:29,727
+Three quick facts.
+
+12
+00:00:29,727 --> 00:00:31,592
+Mass: lightest element.
+
+13
+00:00:31,592 --> 00:00:34,350
+Universe: ≈75% of ordinary matter.
+
+14
+00:00:34,350 --> 00:00:36,053
+Sun: fuel of the Sun.
+
+15
+00:00:36,053 --> 00:00:39,947
+Like and subscribe for the next element: Helium!
+

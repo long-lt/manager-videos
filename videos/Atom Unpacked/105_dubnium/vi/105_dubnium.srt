@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,454
+Dubni, ký hiệu Db, là nguyên tố số 105.
+
+2
+00:00:03,454 --> 00:00:07,821
+Tên lấy từ Dubna, thành phố nghiên cứu hạt nhân ở Nga.
+
+3
+00:00:08,600 --> 00:00:11,360
+Cấu tạo nguyên tử Dubni.
+
+4
+00:00:11,360 --> 00:00:15,614
+105 proton, 163 nơtron, 105 electron.
+
+5
+00:00:16,367 --> 00:00:20,469
+Trong bảng tuần hoàn, Dubni ở nhóm 5, chu kỳ 7.
+
+6
+00:00:20,469 --> 00:00:22,477
+thuộc nhóm 5, chu kỳ 7.
+
+7
+00:00:23,233 --> 00:00:24,336
+Liên kết hoá học.
+
+8
+00:00:24,336 --> 00:00:27,320
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+9
+00:00:28,433 --> 00:00:29,028
+Phản ứng.
+
+10
+00:00:29,028 --> 00:00:32,334
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+11
+00:00:34,033 --> 00:00:35,381
+Ba sự thật thú vị.
+
+12
+00:00:35,381 --> 00:00:38,075
+Địa danh: vinh danh thành phố Dubna.
+
+13
+00:00:38,075 --> 00:00:42,566
+Nhóm 5: được đặt dưới vanadi, niobi và tantali trong nhóm 5.
+
+14
+00:00:42,566 --> 00:00:46,533
+Phóng xạ: các đồng vị đều không bền và phân rã nhanh.
+
+15
+00:00:46,533 --> 00:00:51,847
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Seaborgi!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,924
+Arsenic, symbol As, is element number 33.
+
+2
+00:00:02,924 --> 00:00:06,700
+The name traces back to the ancient Greek word “arsenikon”.
+
+3
+00:00:07,467 --> 00:00:09,504
+Inside a arsenic atom.
+
+4
+00:00:09,504 --> 00:00:13,024
+33 protons, 42 neutrons, 33 electrons.
+
+5
+00:00:13,800 --> 00:00:18,853
+On the periodic table, Arsenic sits in group 15, period 4.
+
+6
+00:00:18,853 --> 00:00:20,508
+Group 15, period 4.
+
+7
+00:00:21,267 --> 00:00:22,525
+Chemical bonding.
+
+8
+00:00:22,525 --> 00:00:26,077
+Arsenic trioxide As₂O₃ is a compound of arsenic.
+
+9
+00:00:26,833 --> 00:00:27,710
+The reaction.
+
+10
+00:00:27,710 --> 00:00:31,015
+Arsenic burns in oxygen to form arsenic trioxide.
+
+11
+00:00:32,433 --> 00:00:33,669
+Three quick facts.
+
+12
+00:00:33,669 --> 00:00:37,924
+Toxicity: arsenic and many arsenic compounds are highly toxic.
+
+13
+00:00:37,924 --> 00:00:42,796
+Stable form: gray arsenic is the common stable form at room conditions.
+
+14
+00:00:42,796 --> 00:00:46,982
+Semiconductors: used in semiconductor compounds such as GaAs.
+
+15
+00:00:46,982 --> 00:00:50,414
+Like and subscribe for the next element: Selenium!
+

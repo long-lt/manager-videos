@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:04,057
+Livermori, ký hiệu Lv, là nguyên tố số 116.
+
+2
+00:00:04,057 --> 00:00:07,815
+Tên lấy từ thành phố Livermore, California.
+
+3
+00:00:08,567 --> 00:00:11,623
+Cấu tạo nguyên tử Livermori.
+
+4
+00:00:11,623 --> 00:00:15,661
+116 proton, 177 nơtron, 116 electron.
+
+5
+00:00:16,433 --> 00:00:21,033
+Trong bảng tuần hoàn, Livermori ở nhóm 16, chu kỳ 7.
+
+6
+00:00:21,033 --> 00:00:23,156
+thuộc nhóm 16, chu kỳ 7.
+
+7
+00:00:23,933 --> 00:00:25,036
+Liên kết hoá học.
+
+8
+00:00:25,036 --> 00:00:28,020
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+9
+00:00:29,133 --> 00:00:29,728
+Phản ứng.
+
+10
+00:00:29,728 --> 00:00:33,034
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+11
+00:00:34,733 --> 00:00:35,958
+Ba sự thật thú vị.
+
+12
+00:00:35,958 --> 00:00:41,333
+Địa danh: vinh danh thành phố Livermore và Phòng thí nghiệm Lawrence Livermore.
+
+13
+00:00:41,333 --> 00:00:45,552
+Nhóm 16: được xếp dưới oxi, lưu huỳnh, selen, telua và poloni.
+
+14
+00:00:45,552 --> 00:00:52,016
+Dự đoán: được dự đoán có tính chất khác các nguyên tố nhẹ cùng nhóm do hiệu ứng tương đối tính.
+
+15
+00:00:52,016 --> 00:00:56,983
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Tennessine!
+

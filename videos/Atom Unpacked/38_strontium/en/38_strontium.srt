@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,463
+Strontium, symbol Sr, is element number 38.
+
+2
+00:00:03,463 --> 00:00:06,774
+Named after Strontian, a village in Scotland.
+
+3
+00:00:07,533 --> 00:00:09,590
+Inside a strontium atom.
+
+4
+00:00:09,590 --> 00:00:12,846
+38 protons, 50 neutrons, 38 electrons.
+
+5
+00:00:13,600 --> 00:00:17,685
+On the periodic table, Strontium sits in group 2, period 5.
+
+6
+00:00:17,685 --> 00:00:19,970
+Group 2, an alkaline earth metal.
+
+7
+00:00:20,733 --> 00:00:21,957
+Chemical bonding.
+
+8
+00:00:21,957 --> 00:00:25,194
+Strontium oxide SrO is an oxide of strontium.
+
+9
+00:00:25,967 --> 00:00:26,831
+The reaction.
+
+10
+00:00:26,831 --> 00:00:30,353
+Strontium reacts with oxygen to form strontium oxide.
+
+11
+00:00:31,567 --> 00:00:32,780
+Three quick facts.
+
+12
+00:00:32,780 --> 00:00:37,297
+Fireworks: strontium salts produce a bright red color in fireworks.
+
+13
+00:00:37,297 --> 00:00:40,938
+Property: a soft, silvery metal that oxidizes readily.
+
+14
+00:00:40,938 --> 00:00:45,118
+Uses: some compounds are used in ceramics and ferrite magnets.
+
+15
+00:00:45,118 --> 00:00:48,422
+Like and subscribe for the next element: Yttrium!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,549
+Roentgeni, ký hiệu Rg, là nguyên tố số 111.
+
+2
+00:00:03,549 --> 00:00:08,082
+Tên vinh danh Wilhelm Conrad Röntgen, người phát hiện tia X.
+
+3
+00:00:08,833 --> 00:00:11,788
+Cấu tạo nguyên tử Roentgeni.
+
+4
+00:00:11,788 --> 00:00:15,692
+111 proton, 171 nơtron, 111 electron.
+
+5
+00:00:16,467 --> 00:00:20,817
+Trong bảng tuần hoàn, Roentgeni ở nhóm 11, chu kỳ 7.
+
+6
+00:00:20,817 --> 00:00:22,825
+thuộc nhóm 11, chu kỳ 7.
+
+7
+00:00:23,600 --> 00:00:24,703
+Liên kết hoá học.
+
+8
+00:00:24,703 --> 00:00:27,687
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+9
+00:00:28,800 --> 00:00:29,395
+Phản ứng.
+
+10
+00:00:29,395 --> 00:00:32,701
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+11
+00:00:34,400 --> 00:00:35,715
+Ba sự thật thú vị.
+
+12
+00:00:35,715 --> 00:00:39,223
+Người đặt tên: vinh danh Wilhelm Conrad Röntgen.
+
+13
+00:00:39,223 --> 00:00:42,439
+Nhóm 11: nằm cùng cột với đồng, bạc và vàng.
+
+14
+00:00:42,439 --> 00:00:46,531
+Cấu hình: cấu hình lớp ngoài dự đoán có một electron 7s.
+
+15
+00:00:46,531 --> 00:00:51,793
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Copernixi!
+

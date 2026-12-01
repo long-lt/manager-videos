@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,878
+Copper, symbol Cu, is element number 29.
+
+2
+00:00:02,878 --> 00:00:08,677
+The symbol Cu comes from the Latin name cuprum, which is linked to the island name Cyprus.
+
+3
+00:00:09,433 --> 00:00:11,304
+Inside a copper atom.
+
+4
+00:00:11,304 --> 00:00:14,690
+29 protons, 34 neutrons, 29 electrons.
+
+5
+00:00:15,467 --> 00:00:19,330
+On the periodic table, Copper sits in group 11, period 4.
+
+6
+00:00:19,330 --> 00:00:22,447
+A group 11 metal, also called a coinage metal.
+
+7
+00:00:23,200 --> 00:00:24,377
+Chemical bonding.
+
+8
+00:00:24,377 --> 00:00:27,145
+CuO is copper(II) oxide, which is black.
+
+9
+00:00:28,400 --> 00:00:29,225
+The reaction.
+
+10
+00:00:29,225 --> 00:00:33,221
+Copper reacts with oxygen when heated to form copper(II) oxide.
+
+11
+00:00:34,000 --> 00:00:35,189
+Three quick facts.
+
+12
+00:00:35,189 --> 00:00:41,199
+Electrical conductivity: copper is an excellent electrical conductor, widely used in wires.
+
+13
+00:00:41,199 --> 00:00:43,511
+Alloys: copper and zinc form brass.
+
+14
+00:00:43,511 --> 00:00:47,408
+Color: fresh copper has a distinctive reddish-orange color.
+
+15
+00:00:47,408 --> 00:00:50,446
+Like and subscribe for the next element: Zinc!
+

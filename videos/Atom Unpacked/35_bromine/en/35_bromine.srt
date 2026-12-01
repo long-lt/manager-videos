@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,136
+Bromine, symbol Br, is element number 35.
+
+2
+00:00:03,136 --> 00:00:06,664
+Named from the Greek word “bromos”, meaning stench.
+
+3
+00:00:07,433 --> 00:00:09,458
+Inside a bromine atom.
+
+4
+00:00:09,458 --> 00:00:12,955
+35 protons, 44 neutrons, 35 electrons.
+
+5
+00:00:13,733 --> 00:00:18,340
+On the periodic table, Bromine sits in group 17, period 4.
+
+6
+00:00:18,340 --> 00:00:21,596
+Group 17, a member of the halogen family.
+
+7
+00:00:22,367 --> 00:00:23,443
+Chemical bonding.
+
+8
+00:00:23,443 --> 00:00:26,354
+Two bromine atoms form Br₂ with a single bond.
+
+9
+00:00:27,567 --> 00:00:28,434
+The reaction.
+
+10
+00:00:28,434 --> 00:00:31,768
+Bromine reacts with sodium to form sodium bromide.
+
+11
+00:00:33,167 --> 00:00:34,298
+Three quick facts.
+
+12
+00:00:34,298 --> 00:00:38,006
+State: the only nonmetal that is liquid at room conditions.
+
+13
+00:00:38,006 --> 00:00:41,337
+Color: reddish-brown liquid with reddish-brown vapor.
+
+14
+00:00:41,337 --> 00:00:44,982
+Uses: silver bromide salts were used in photographic film.
+
+15
+00:00:44,982 --> 00:00:48,061
+Like and subscribe for the next element: Krypton!
+

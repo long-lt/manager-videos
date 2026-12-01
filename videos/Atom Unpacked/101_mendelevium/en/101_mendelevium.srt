@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,580
+Mendelevium, symbol Md, is element number 101.
+
+2
+00:00:03,580 --> 00:00:07,859
+Named after Dmitri Mendeleev, creator of the periodic table.
+
+3
+00:00:08,633 --> 00:00:11,163
+Inside a mendelevium atom.
+
+4
+00:00:11,163 --> 00:00:15,152
+101 protons, 157 neutrons, 101 electrons.
+
+5
+00:00:15,933 --> 00:00:20,538
+On the periodic table, Mendelevium sits in group 3, period 7.
+
+6
+00:00:20,538 --> 00:00:23,029
+in the actinide series, period 7.
+
+7
+00:00:23,800 --> 00:00:24,879
+Chemical bonding.
+
+8
+00:00:24,879 --> 00:00:26,594
+no confirmed bulk compound.
+
+9
+00:00:29,000 --> 00:00:29,803
+The reaction.
+
+10
+00:00:29,803 --> 00:00:32,335
+chemistry remains experimentally limited.
+
+11
+00:00:34,600 --> 00:00:35,852
+Three quick facts.
+
+12
+00:00:35,852 --> 00:00:39,537
+Periodic table: named after chemist Dmitri Mendeleev.
+
+13
+00:00:39,537 --> 00:00:44,197
+Radioactive: has no stable isotopes; Md-258 is a reference nuclide.
+
+14
+00:00:44,197 --> 00:00:49,551
+Chemistry: some oxidation states have been studied in tracer-scale solutions.
+
+15
+00:00:49,551 --> 00:00:53,028
+Like and subscribe for the next element: Nobelium!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,047
+Potassium, symbol K, is element number 19.
+
+2
+00:00:03,047 --> 00:00:07,888
+The name comes from potash; the symbol K comes from the Latin name kalium.
+
+3
+00:00:08,667 --> 00:00:10,684
+Inside a potassium atom.
+
+4
+00:00:10,684 --> 00:00:13,877
+19 protons, 20 neutrons, 19 electrons.
+
+5
+00:00:14,633 --> 00:00:19,002
+On the periodic table, Potassium sits in group 1, period 4.
+
+6
+00:00:19,002 --> 00:00:21,964
+An alkali metal in group 1 and period 4.
+
+7
+00:00:22,733 --> 00:00:24,021
+Chemical bonding.
+
+8
+00:00:24,021 --> 00:00:28,718
+K transfers 1 electron to Cl, forming potassium chloride, KCl.
+
+9
+00:00:29,500 --> 00:00:30,348
+The reaction.
+
+10
+00:00:30,348 --> 00:00:35,632
+Potassium reacts vigorously with water, forming hydrogen and potassium hydroxide.
+
+11
+00:00:36,400 --> 00:00:37,605
+Three quick facts.
+
+12
+00:00:37,605 --> 00:00:41,486
+Body: K⁺ ions are essential for nerve and muscle function.
+
+13
+00:00:41,486 --> 00:00:46,505
+Cells: potassium concentration is usually higher inside cells than outside.
+
+14
+00:00:46,505 --> 00:00:50,789
+Food: bananas, potatoes, and many other foods provide potassium.
+
+15
+00:00:50,789 --> 00:00:54,068
+Like and subscribe for the next element: Calcium!
+

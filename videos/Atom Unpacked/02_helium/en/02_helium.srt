@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,039
+Helium, symbol He, is element number 2.
+
+2
+00:00:03,039 --> 00:00:04,725
+Greek “helios”: the Sun.
+
+3
+00:00:05,500 --> 00:00:07,115
+Inside a helium atom.
+
+4
+00:00:07,115 --> 00:00:09,806
+2 protons, 2 neutrons, 2 electrons.
+
+5
+00:00:10,567 --> 00:00:14,640
+On the periodic table, Helium sits in group 18, period 1.
+
+6
+00:00:14,640 --> 00:00:16,713
+First noble gas in the table.
+
+7
+00:00:17,467 --> 00:00:18,489
+Chemical bonding.
+
+8
+00:00:18,489 --> 00:00:20,535
+Full shell, so He doesn't pair up.
+
+9
+00:00:22,667 --> 00:00:23,480
+The reaction.
+
+10
+00:00:23,480 --> 00:00:25,294
+He doesn't react with oxygen.
+
+11
+00:00:28,267 --> 00:00:29,633
+Three quick facts.
+
+12
+00:00:29,633 --> 00:00:31,303
+Mass: second lightest.
+
+13
+00:00:31,303 --> 00:00:33,352
+Balloons: lighter than air.
+
+14
+00:00:33,352 --> 00:00:35,553
+Discovery: on the Sun (1868).
+
+15
+00:00:35,553 --> 00:00:39,272
+Like and subscribe for the next element: Lithium!
+

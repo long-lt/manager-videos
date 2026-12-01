@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,130
+Silic, ký hiệu Si, là nguyên tố số 14.
+
+2
+00:00:03,130 --> 00:00:07,300
+Tên gọi bắt nguồn từ tiếng Latin silex, nghĩa là đá lửa.
+
+3
+00:00:08,067 --> 00:00:10,406
+Cấu tạo nguyên tử Silic.
+
+4
+00:00:10,406 --> 00:00:13,721
+14 proton, 14 nơtron, 14 electron.
+
+5
+00:00:14,500 --> 00:00:18,411
+Trong bảng tuần hoàn, Silic ở nhóm 14, chu kỳ 3.
+
+6
+00:00:18,411 --> 00:00:20,041
+Á kim thuộc nhóm 14.
+
+7
+00:00:20,800 --> 00:00:22,262
+Liên kết hoá học.
+
+8
+00:00:22,262 --> 00:00:25,271
+Silic và oxi tạo silic đioxit SiO₂.
+
+9
+00:00:26,033 --> 00:00:26,696
+Phản ứng.
+
+10
+00:00:26,696 --> 00:00:29,640
+Silic kết hợp với oxi khi được đun nóng.
+
+11
+00:00:31,633 --> 00:00:32,831
+Ba sự thật thú vị.
+
+12
+00:00:32,831 --> 00:00:37,157
+Vỏ trái đất: chiếm khoảng 27,7% khối lượng, đứng thứ hai sau oxi.
+
+13
+00:00:37,157 --> 00:00:41,283
+Thạch anh: thạch anh và nhiều loại cát chứa silic đioxit SiO₂.
+
+14
+00:00:41,283 --> 00:00:47,007
+Công nghệ: silic tinh khiết là vật liệu bán dẫn quan trọng trong chip và pin mặt trời.
+
+15
+00:00:47,007 --> 00:00:51,665
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Photpho!
+

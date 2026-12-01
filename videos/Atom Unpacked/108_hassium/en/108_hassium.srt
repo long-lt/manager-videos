@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,046
+Hassium, symbol Hs, is element number 108.
+
+2
+00:00:03,046 --> 00:00:07,427
+Named after “Hassia”, the Latin name for the German state of Hesse.
+
+3
+00:00:08,200 --> 00:00:10,402
+Inside a hassium atom.
+
+4
+00:00:10,402 --> 00:00:14,507
+108 protons, 161 neutrons, 108 electrons.
+
+5
+00:00:15,267 --> 00:00:19,938
+On the periodic table, Hassium sits in group 8, period 7.
+
+6
+00:00:19,938 --> 00:00:21,413
+group 8, period 7.
+
+7
+00:00:22,167 --> 00:00:23,246
+Chemical bonding.
+
+8
+00:00:23,246 --> 00:00:24,960
+no confirmed bulk compound.
+
+9
+00:00:27,367 --> 00:00:28,170
+The reaction.
+
+10
+00:00:28,170 --> 00:00:30,702
+chemistry remains experimentally limited.
+
+11
+00:00:32,967 --> 00:00:34,212
+Three quick facts.
+
+12
+00:00:34,212 --> 00:00:37,949
+Place name: honors the German state of Hesse (Hassia).
+
+13
+00:00:37,949 --> 00:00:42,032
+Group 8: placed with iron, ruthenium and osmium in group 8.
+
+14
+00:00:42,032 --> 00:00:48,259
+Chemistry: HsO₄ is predicted to resemble OsO₄, but experimental chemistry is very limited.
+
+15
+00:00:48,259 --> 00:00:51,858
+Like and subscribe for the next element: Meitnerium!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,273
+Magnesium, symbol Mg, is element number 12.
+
+2
+00:00:03,273 --> 00:00:07,215
+The name comes from Magnesia, a region in ancient Greece.
+
+3
+00:00:07,967 --> 00:00:09,925
+Inside a magnesium atom.
+
+4
+00:00:09,925 --> 00:00:13,026
+12 protons, 12 neutrons, 12 electrons.
+
+5
+00:00:13,800 --> 00:00:17,939
+On the periodic table, Magnesium sits in group 2, period 3.
+
+6
+00:00:17,939 --> 00:00:20,394
+An alkaline earth metal in group 2.
+
+7
+00:00:21,167 --> 00:00:22,518
+Chemical bonding.
+
+8
+00:00:22,518 --> 00:00:26,254
+Magnesium and oxygen form magnesium oxide, MgO.
+
+9
+00:00:27,033 --> 00:00:27,801
+The reaction.
+
+10
+00:00:27,801 --> 00:00:30,989
+Magnesium burns in oxygen with a dazzling white light.
+
+11
+00:00:32,633 --> 00:00:33,763
+Three quick facts.
+
+12
+00:00:33,763 --> 00:00:36,275
+Light metal: used in lightweight alloys.
+
+13
+00:00:36,275 --> 00:00:40,293
+Chlorophyll: a magnesium atom sits at the center of chlorophyll.
+
+14
+00:00:40,293 --> 00:00:44,311
+Bright light: burning magnesium produces an intense white light.
+
+15
+00:00:44,311 --> 00:00:47,513
+Like and subscribe for the next element: Aluminium!
+

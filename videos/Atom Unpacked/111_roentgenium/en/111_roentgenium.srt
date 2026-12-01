@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,691
+Roentgenium, symbol Rg, is element number 111.
+
+2
+00:00:03,691 --> 00:00:07,893
+Named after Wilhelm Conrad Röntgen, discoverer of X-rays.
+
+3
+00:00:08,667 --> 00:00:11,322
+Inside a roentgenium atom.
+
+4
+00:00:11,322 --> 00:00:15,510
+111 protons, 171 neutrons, 111 electrons.
+
+5
+00:00:16,267 --> 00:00:21,240
+On the periodic table, Roentgenium sits in group 11, period 7.
+
+6
+00:00:21,240 --> 00:00:22,764
+group 11, period 7.
+
+7
+00:00:23,533 --> 00:00:24,613
+Chemical bonding.
+
+8
+00:00:24,613 --> 00:00:26,327
+no confirmed bulk compound.
+
+9
+00:00:28,733 --> 00:00:29,536
+The reaction.
+
+10
+00:00:29,536 --> 00:00:32,068
+chemistry remains experimentally limited.
+
+11
+00:00:34,333 --> 00:00:35,564
+Three quick facts.
+
+12
+00:00:35,564 --> 00:00:38,300
+Namesake: honors Wilhelm Conrad Röntgen.
+
+13
+00:00:38,300 --> 00:00:42,266
+Group 11: occupies the group with copper, silver and gold.
+
+14
+00:00:42,266 --> 00:00:47,327
+Configuration: the predicted outer configuration includes one 7s electron.
+
+15
+00:00:47,327 --> 00:00:50,952
+Like and subscribe for the next element: Copernicium!
+

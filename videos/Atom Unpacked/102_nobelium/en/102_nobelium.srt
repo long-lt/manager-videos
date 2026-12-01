@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,477
+Nobelium, symbol No, is element number 102.
+
+2
+00:00:03,477 --> 00:00:05,325
+Named after Alfred Nobel.
+
+3
+00:00:06,100 --> 00:00:08,469
+Inside a nobelium atom.
+
+4
+00:00:08,469 --> 00:00:12,691
+102 protons, 157 neutrons, 102 electrons.
+
+5
+00:00:13,467 --> 00:00:17,902
+On the periodic table, Nobelium sits in group 3, period 7.
+
+6
+00:00:17,902 --> 00:00:20,425
+in the actinide series, period 7.
+
+7
+00:00:21,200 --> 00:00:22,279
+Chemical bonding.
+
+8
+00:00:22,279 --> 00:00:23,994
+no confirmed bulk compound.
+
+9
+00:00:26,400 --> 00:00:27,203
+The reaction.
+
+10
+00:00:27,203 --> 00:00:29,735
+chemistry remains experimentally limited.
+
+11
+00:00:32,000 --> 00:00:33,299
+Three quick facts.
+
+12
+00:00:33,299 --> 00:00:37,557
+Namesake: honors Alfred Nobel, founder of the Nobel Prizes.
+
+13
+00:00:37,557 --> 00:00:42,826
+Radioactive: No-259 is a reference nuclide; all isotopes are radioactive.
+
+14
+00:00:42,826 --> 00:00:48,239
+Chemistry: nobelium commonly exhibits +2 chemistry in solution experiments.
+
+15
+00:00:48,239 --> 00:00:51,992
+Like and subscribe for the next element: Lawrencium!
+

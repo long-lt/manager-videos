@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,007
+Chlorine, symbol Cl, is element number 17.
+
+2
+00:00:03,007 --> 00:00:07,068
+The name comes from the Greek word chloros, meaning pale green.
+
+3
+00:00:07,833 --> 00:00:09,948
+Inside a chlorine atom.
+
+4
+00:00:09,948 --> 00:00:13,441
+17 protons, 18 neutrons, 17 electrons.
+
+5
+00:00:14,200 --> 00:00:18,918
+On the periodic table, Chlorine sits in group 17, period 3.
+
+6
+00:00:18,918 --> 00:00:20,677
+A halogen in group 17.
+
+7
+00:00:21,433 --> 00:00:22,661
+Chemical bonding.
+
+8
+00:00:22,661 --> 00:00:25,693
+Two Cl atoms form a covalent Cl₂ molecule.
+
+9
+00:00:26,633 --> 00:00:27,461
+The reaction.
+
+10
+00:00:27,461 --> 00:00:30,773
+Chlorine reacts with sodium to form sodium chloride.
+
+11
+00:00:32,233 --> 00:00:33,549
+Three quick facts.
+
+12
+00:00:33,549 --> 00:00:38,814
+Disinfection: used to disinfect water in controlled treatment processes.
+
+13
+00:00:38,814 --> 00:00:43,201
+Table salt: chloride ions are part of sodium chloride, NaCl.
+
+14
+00:00:43,201 --> 00:00:48,027
+Stomach acid: hydrochloric acid, HCl, is present in gastric juice.
+
+15
+00:00:48,027 --> 00:00:51,464
+Like and subscribe for the next element: Argon!
+

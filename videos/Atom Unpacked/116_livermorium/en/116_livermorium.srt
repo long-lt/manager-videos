@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,845
+Livermorium, symbol Lv, is element number 116.
+
+2
+00:00:03,845 --> 00:00:06,465
+Named after Livermore, California.
+
+3
+00:00:07,233 --> 00:00:10,024
+Inside a livermorium atom.
+
+4
+00:00:10,024 --> 00:00:14,426
+116 protons, 177 neutrons, 116 electrons.
+
+5
+00:00:15,200 --> 00:00:20,460
+On the periodic table, Livermorium sits in group 16, period 7.
+
+6
+00:00:20,460 --> 00:00:22,072
+group 16, period 7.
+
+7
+00:00:22,833 --> 00:00:23,913
+Chemical bonding.
+
+8
+00:00:23,913 --> 00:00:25,627
+no confirmed bulk compound.
+
+9
+00:00:28,033 --> 00:00:28,836
+The reaction.
+
+10
+00:00:28,836 --> 00:00:31,368
+chemistry remains experimentally limited.
+
+11
+00:00:33,633 --> 00:00:34,801
+Three quick facts.
+
+12
+00:00:34,801 --> 00:00:39,474
+Place name: honors Livermore and Lawrence Livermore National Laboratory.
+
+13
+00:00:39,474 --> 00:00:44,146
+Group 16: placed below oxygen, sulfur, selenium, tellurium and polonium.
+
+14
+00:00:44,146 --> 00:00:49,856
+Predictions: predicted to differ from lighter group members due to relativistic effects.
+
+15
+00:00:49,856 --> 00:00:53,230
+Like and subscribe for the next element: Tennessine!
+

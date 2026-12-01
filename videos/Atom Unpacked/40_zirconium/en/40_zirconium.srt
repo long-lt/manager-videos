@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,031
+Zirconium, symbol Zr, is element number 40.
+
+2
+00:00:03,031 --> 00:00:07,857
+Named after the mineral zircon; the mineral name traces to Persian “zargun”.
+
+3
+00:00:08,633 --> 00:00:10,553
+Inside a zirconium atom.
+
+4
+00:00:10,553 --> 00:00:13,592
+40 protons, 50 neutrons, 40 electrons.
+
+5
+00:00:14,367 --> 00:00:19,450
+On the periodic table, Zirconium sits in group 4, period 5.
+
+6
+00:00:19,450 --> 00:00:21,000
+Group 4, period 5.
+
+7
+00:00:21,767 --> 00:00:22,980
+Chemical bonding.
+
+8
+00:00:22,980 --> 00:00:27,264
+Zirconium dioxide ZrO₂ is a heat-resistant ceramic material.
+
+9
+00:00:28,033 --> 00:00:28,922
+The reaction.
+
+10
+00:00:28,922 --> 00:00:32,680
+Zirconium reacts with oxygen to form zirconium dioxide.
+
+11
+00:00:33,633 --> 00:00:34,814
+Three quick facts.
+
+12
+00:00:34,814 --> 00:00:38,553
+Corrosion resistance: has excellent corrosion resistance.
+
+13
+00:00:38,553 --> 00:00:43,145
+Nuclear industry: zirconium alloys are used for nuclear fuel cladding.
+
+14
+00:00:43,145 --> 00:00:48,000
+Technical ceramics: ZrO₂ is used in ceramics and heat-resistant materials.
+
+15
+00:00:48,000 --> 00:00:51,214
+Like and subscribe for the next element: Niobium!
+

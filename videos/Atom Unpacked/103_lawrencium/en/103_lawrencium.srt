@@ -1,0 +1,68 @@
+1
+00:00:00,300 --> 00:00:03,890
+Lawrencium, symbol Lr, is element number 103.
+
+2
+00:00:03,890 --> 00:00:06,363
+Named after physicist Ernest O.
+
+3
+00:00:06,363 --> 00:00:07,081
+Lawrence.
+
+4
+00:00:07,833 --> 00:00:10,374
+Inside a lawrencium atom.
+
+5
+00:00:10,374 --> 00:00:14,541
+103 protons, 163 neutrons, 103 electrons.
+
+6
+00:00:15,300 --> 00:00:19,814
+On the periodic table, Lawrencium sits in group 3, period 7.
+
+7
+00:00:19,814 --> 00:00:22,296
+in the actinide series, period 7.
+
+8
+00:00:23,067 --> 00:00:24,146
+Chemical bonding.
+
+9
+00:00:24,146 --> 00:00:25,860
+no confirmed bulk compound.
+
+10
+00:00:28,267 --> 00:00:29,070
+The reaction.
+
+11
+00:00:29,070 --> 00:00:31,602
+chemistry remains experimentally limited.
+
+12
+00:00:33,867 --> 00:00:35,247
+Three quick facts.
+
+13
+00:00:35,247 --> 00:00:37,242
+Namesake: honors Ernest O.
+
+14
+00:00:37,242 --> 00:00:40,004
+Lawrence, inventor of the cyclotron.
+
+15
+00:00:40,004 --> 00:00:45,604
+Radioactive: Lr-266 is a reference nuclide; all isotopes are radioactive.
+
+16
+00:00:45,604 --> 00:00:51,740
+Configuration: the ground-state configuration is described as [Rn] 5f¹⁴ 7s² 7p¹.
+
+17
+00:00:51,740 --> 00:00:55,960
+Like and subscribe for the next element: Rutherfordium!
+

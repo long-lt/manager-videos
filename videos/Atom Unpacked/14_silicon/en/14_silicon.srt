@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,075
+Silicon, symbol Si, is element number 14.
+
+2
+00:00:03,075 --> 00:00:06,864
+The name comes from the Latin word silex, meaning flint.
+
+3
+00:00:07,633 --> 00:00:09,593
+Inside a silicon atom.
+
+4
+00:00:09,593 --> 00:00:12,977
+14 protons, 14 neutrons, 14 electrons.
+
+5
+00:00:13,733 --> 00:00:18,280
+On the periodic table, Silicon sits in group 14, period 3.
+
+6
+00:00:18,280 --> 00:00:20,161
+A metalloid in group 14.
+
+7
+00:00:20,933 --> 00:00:22,336
+Chemical bonding.
+
+8
+00:00:22,336 --> 00:00:26,131
+Silicon and oxygen form silicon dioxide, SiO₂.
+
+9
+00:00:26,900 --> 00:00:27,694
+The reaction.
+
+10
+00:00:27,694 --> 00:00:30,197
+Silicon combines with oxygen when heated.
+
+11
+00:00:32,500 --> 00:00:33,856
+Three quick facts.
+
+12
+00:00:33,856 --> 00:00:38,225
+Earth's crust: about 27.7% by mass, second only to oxygen.
+
+13
+00:00:38,225 --> 00:00:42,745
+Quartz: quartz and many sands contain silicon dioxide, SiO₂.
+
+14
+00:00:42,745 --> 00:00:48,771
+Technology: high-purity silicon is a key semiconductor in chips and solar cells.
+
+15
+00:00:48,771 --> 00:00:52,688
+Like and subscribe for the next element: Phosphorus!
+

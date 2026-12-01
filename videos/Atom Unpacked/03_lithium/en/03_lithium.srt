@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,260
+Lithium, symbol Li, is element number 3.
+
+2
+00:00:03,260 --> 00:00:04,888
+Greek “lithos”: stone.
+
+3
+00:00:05,667 --> 00:00:07,431
+Inside a lithium atom.
+
+4
+00:00:07,431 --> 00:00:10,239
+3 protons, 4 neutrons, 3 electrons.
+
+5
+00:00:11,000 --> 00:00:15,150
+On the periodic table, Lithium sits in group 1, period 2.
+
+6
+00:00:15,150 --> 00:00:16,534
+First alkali metal.
+
+7
+00:00:17,300 --> 00:00:18,442
+Chemical bonding.
+
+8
+00:00:18,442 --> 00:00:20,190
+Li gives 1 electron to Cl.
+
+9
+00:00:22,500 --> 00:00:23,483
+The reaction.
+
+10
+00:00:23,483 --> 00:00:26,205
+Li reacts with water, making H₂ gas.
+
+11
+00:00:28,100 --> 00:00:29,424
+Three quick facts.
+
+12
+00:00:29,424 --> 00:00:30,968
+Mass: lightest metal.
+
+13
+00:00:30,968 --> 00:00:32,954
+Softness: cut with a knife.
+
+14
+00:00:32,954 --> 00:00:34,940
+Use: lithium-ion batteries.
+
+15
+00:00:34,940 --> 00:00:38,691
+Like and subscribe for the next element: Beryllium!
+

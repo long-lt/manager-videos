@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,871
+Cobalt, symbol Co, is element number 27.
+
+2
+00:00:02,871 --> 00:00:08,654
+The name comes from the German word kobold, referring to a mischievous spirit in folklore.
+
+3
+00:00:09,433 --> 00:00:11,363
+Inside a cobalt atom.
+
+4
+00:00:11,363 --> 00:00:14,853
+27 protons, 32 neutrons, 27 electrons.
+
+5
+00:00:15,633 --> 00:00:19,656
+On the periodic table, Cobalt sits in group 9, period 4.
+
+6
+00:00:19,656 --> 00:00:21,810
+A transition metal in group 9.
+
+7
+00:00:22,567 --> 00:00:23,796
+Chemical bonding.
+
+8
+00:00:23,796 --> 00:00:30,090
+CoCl₂ is cobalt(II) chloride; the anhydrous form is blue and the hydrated form is pink.
+
+9
+00:00:30,867 --> 00:00:31,693
+The reaction.
+
+10
+00:00:31,693 --> 00:00:35,506
+Cobalt reacts with chlorine gas to form cobalt(II) chloride.
+
+11
+00:00:36,467 --> 00:00:37,667
+Three quick facts.
+
+12
+00:00:37,667 --> 00:00:42,467
+Rechargeable batteries: some lithium-ion batteries use cobalt compounds.
+
+13
+00:00:42,467 --> 00:00:45,867
+Magnets: cobalt is one of the ferromagnetic metals.
+
+14
+00:00:45,867 --> 00:00:50,468
+Pigments: cobalt compounds produce blue colors in glass and ceramics.
+
+15
+00:00:50,468 --> 00:00:53,668
+Like and subscribe for the next element: Nickel!
+

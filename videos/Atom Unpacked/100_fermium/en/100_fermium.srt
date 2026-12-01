@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,283
+Fermium, symbol Fm, is element number 100.
+
+2
+00:00:03,283 --> 00:00:06,195
+Named in honor of physicist Enrico Fermi.
+
+3
+00:00:06,967 --> 00:00:09,068
+Inside a fermium atom.
+
+4
+00:00:09,068 --> 00:00:12,985
+100 protons, 157 neutrons, 100 electrons.
+
+5
+00:00:13,767 --> 00:00:18,181
+On the periodic table, Fermium sits in group 3, period 7.
+
+6
+00:00:18,181 --> 00:00:20,737
+in the actinide series, period 7.
+
+7
+00:00:21,500 --> 00:00:22,579
+Chemical bonding.
+
+8
+00:00:22,579 --> 00:00:24,294
+no confirmed bulk compound.
+
+9
+00:00:26,700 --> 00:00:27,503
+The reaction.
+
+10
+00:00:27,503 --> 00:00:30,035
+chemistry remains experimentally limited.
+
+11
+00:00:32,300 --> 00:00:33,567
+Three quick facts.
+
+12
+00:00:33,567 --> 00:00:38,002
+Synthetic: discovered in debris from a 1952 thermonuclear test.
+
+13
+00:00:38,002 --> 00:00:43,352
+Radioactive: Fm-257 is a reference isotope with a relatively long half-life.
+
+14
+00:00:43,352 --> 00:00:48,350
+Research: studied mainly through nuclear techniques and microchemistry.
+
+15
+00:00:48,350 --> 00:00:52,080
+Like and subscribe for the next element: Mendelevium!
+

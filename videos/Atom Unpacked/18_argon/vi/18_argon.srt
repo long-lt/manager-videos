@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,819
+Argon, ký hiệu Ar, là nguyên tố số 18.
+
+2
+00:00:02,819 --> 00:00:07,858
+Tên gọi bắt nguồn từ tiếng Hy Lạp argos, nghĩa là lười hoặc không hoạt động.
+
+3
+00:00:08,633 --> 00:00:11,013
+Cấu tạo nguyên tử Argon.
+
+4
+00:00:11,013 --> 00:00:14,384
+18 proton, 22 nơtron, 18 electron.
+
+5
+00:00:15,167 --> 00:00:19,011
+Trong bảng tuần hoàn, Argon ở nhóm 18, chu kỳ 3.
+
+6
+00:00:19,011 --> 00:00:20,853
+Khí hiếm thuộc nhóm 18.
+
+7
+00:00:21,633 --> 00:00:22,802
+Liên kết hoá học.
+
+8
+00:00:22,802 --> 00:00:27,200
+Argon tồn tại dưới dạng nguyên tử đơn lẻ, không tạo phân tử Ar₂.
+
+9
+00:00:27,967 --> 00:00:28,504
+Phản ứng.
+
+10
+00:00:28,504 --> 00:00:31,610
+Argon hầu như không phản ứng trong điều kiện thường.
+
+11
+00:00:33,567 --> 00:00:34,766
+Ba sự thật thú vị.
+
+12
+00:00:34,766 --> 00:00:38,031
+Khí quyển: chiếm khoảng 0,93% thể tích không khí.
+
+13
+00:00:38,031 --> 00:00:43,695
+Hàn kim loại: dùng làm khí bảo vệ, hạn chế kim loại nóng chảy tiếp xúc với không khí.
+
+14
+00:00:43,695 --> 00:00:46,961
+Chiếu sáng: được dùng trong một số loại bóng đèn.
+
+15
+00:00:46,961 --> 00:00:51,425
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Kali!
+

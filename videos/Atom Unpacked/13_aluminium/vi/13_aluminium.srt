@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,000
+Nhôm, ký hiệu Al, là nguyên tố số 13.
+
+2
+00:00:03,000 --> 00:00:07,014
+Tên gọi bắt nguồn từ tiếng Latin alumen, nghĩa là phèn.
+
+3
+00:00:07,767 --> 00:00:10,000
+Cấu tạo nguyên tử Nhôm.
+
+4
+00:00:10,000 --> 00:00:13,301
+13 proton, 14 nơtron, 13 electron.
+
+5
+00:00:14,067 --> 00:00:17,686
+Trong bảng tuần hoàn, Nhôm ở nhóm 13, chu kỳ 3.
+
+6
+00:00:17,686 --> 00:00:19,457
+Kim loại thuộc nhóm 13.
+
+7
+00:00:20,233 --> 00:00:21,628
+Liên kết hoá học.
+
+8
+00:00:21,628 --> 00:00:24,990
+Nhôm kết hợp với oxi tạo nhôm oxit Al₂O₃.
+
+9
+00:00:25,767 --> 00:00:26,496
+Phản ứng.
+
+10
+00:00:26,496 --> 00:00:29,655
+Nhôm cháy trong oxi, tạo lớp nhôm oxit.
+
+11
+00:00:31,367 --> 00:00:32,571
+Ba sự thật thú vị.
+
+12
+00:00:32,571 --> 00:00:37,254
+Vỏ trái đất: chiếm khoảng 8,1% khối lượng, là kim loại phong phú nhất.
+
+13
+00:00:37,254 --> 00:00:40,666
+Lớp bảo vệ: màng Al₂O₃ mỏng hạn chế nhôm bị ăn mòn.
+
+14
+00:00:40,666 --> 00:00:46,620
+Tái chế: có thể tái chế nhiều lần với mức tiêu hao năng lượng thấp hơn sản xuất nhôm mới.
+
+15
+00:00:46,620 --> 00:00:51,170
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Silic!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,226
+Scandium, symbol Sc, is element number 21.
+
+2
+00:00:03,226 --> 00:00:07,405
+The name comes from Scandia, the Latin name for Scandinavia.
+
+3
+00:00:08,167 --> 00:00:10,152
+Inside a scandium atom.
+
+4
+00:00:10,152 --> 00:00:13,433
+21 protons, 24 neutrons, 21 electrons.
+
+5
+00:00:14,200 --> 00:00:18,237
+On the periodic table, Scandium sits in group 3, period 4.
+
+6
+00:00:18,237 --> 00:00:22,273
+The first element of the transition-metal series, group 3.
+
+7
+00:00:23,033 --> 00:00:24,336
+Chemical bonding.
+
+8
+00:00:24,336 --> 00:00:28,016
+Sc donates 3 electrons and O accepts 2 in Sc₂O₃.
+
+9
+00:00:28,767 --> 00:00:29,559
+The reaction.
+
+10
+00:00:29,559 --> 00:00:33,461
+Scandium reacts with oxygen when heated, forming an oxide layer.
+
+11
+00:00:34,367 --> 00:00:35,557
+Three quick facts.
+
+12
+00:00:35,557 --> 00:00:39,064
+Alloys: used in lightweight, strong aluminium alloys.
+
+13
+00:00:39,064 --> 00:00:42,835
+Lighting: some metal-halide lamps use scandium compounds.
+
+14
+00:00:42,835 --> 00:00:47,002
+Abundance: a relatively rare transition metal in Earth’s crust.
+
+15
+00:00:47,002 --> 00:00:50,310
+Like and subscribe for the next element: Titanium!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,249
+Rubidium, symbol Rb, is element number 37.
+
+2
+00:00:03,249 --> 00:00:07,250
+Named from the Latin word “rubidus”, meaning deepest red.
+
+3
+00:00:08,033 --> 00:00:10,198
+Inside a rubidium atom.
+
+4
+00:00:10,198 --> 00:00:13,775
+37 protons, 48 neutrons, 37 electrons.
+
+5
+00:00:14,533 --> 00:00:18,585
+On the periodic table, Rubidium sits in group 1, period 5.
+
+6
+00:00:18,585 --> 00:00:22,287
+Group 1, an alkali metal with 1 outer-shell electron.
+
+7
+00:00:23,067 --> 00:00:24,232
+Chemical bonding.
+
+8
+00:00:24,232 --> 00:00:27,247
+Rubidium chloride RbCl is an ionic compound.
+
+9
+00:00:28,267 --> 00:00:29,164
+The reaction.
+
+10
+00:00:29,164 --> 00:00:33,788
+Rubidium reacts very vigorously with water, releasing hydrogen gas.
+
+11
+00:00:34,567 --> 00:00:35,760
+Three quick facts.
+
+12
+00:00:35,760 --> 00:00:39,605
+Alkali metal: soft and highly reactive with water and air.
+
+13
+00:00:39,605 --> 00:00:43,517
+Flame color: rubidium salts can produce a red-violet flame.
+
+14
+00:00:43,517 --> 00:00:47,428
+Uses: used in some frequency standards and atomic research.
+
+15
+00:00:47,428 --> 00:00:50,810
+Like and subscribe for the next element: Strontium!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,957
+Iron, symbol Fe, is element number 26.
+
+2
+00:00:02,957 --> 00:00:07,222
+The symbol Fe comes from the Latin name ferrum, meaning iron.
+
+3
+00:00:08,000 --> 00:00:09,693
+Inside a iron atom.
+
+4
+00:00:09,693 --> 00:00:13,080
+26 protons, 30 neutrons, 26 electrons.
+
+5
+00:00:13,833 --> 00:00:17,692
+On the periodic table, Iron sits in group 8, period 4.
+
+6
+00:00:17,692 --> 00:00:19,836
+A transition metal in group 8.
+
+7
+00:00:20,600 --> 00:00:21,876
+Chemical bonding.
+
+8
+00:00:21,876 --> 00:00:25,553
+Fe₂O₃ is iron(III) oxide, commonly reddish-brown.
+
+9
+00:00:26,333 --> 00:00:27,123
+The reaction.
+
+10
+00:00:27,123 --> 00:00:30,766
+Iron reacts with oxygen when heated to form iron(III) oxide.
+
+11
+00:00:31,933 --> 00:00:33,167
+Three quick facts.
+
+12
+00:00:33,167 --> 00:00:37,486
+Hemoglobin: iron in hemoglobin helps transport oxygen in blood.
+
+13
+00:00:37,486 --> 00:00:41,188
+Steel: iron is the main ingredient used to make steel.
+
+14
+00:00:41,188 --> 00:00:43,587
+Magnetism: α-iron is ferromagnetic.
+
+15
+00:00:43,587 --> 00:00:46,878
+Like and subscribe for the next element: Cobalt!
+

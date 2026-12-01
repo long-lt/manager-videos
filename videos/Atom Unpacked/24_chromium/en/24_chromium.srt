@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,186
+Chromium, symbol Cr, is element number 24.
+
+2
+00:00:03,186 --> 00:00:07,104
+The name comes from the Greek word chroma, meaning color.
+
+3
+00:00:07,867 --> 00:00:09,912
+Inside a chromium atom.
+
+4
+00:00:09,912 --> 00:00:13,291
+24 protons, 28 neutrons, 24 electrons.
+
+5
+00:00:14,067 --> 00:00:18,232
+On the periodic table, Chromium sits in group 6, period 4.
+
+6
+00:00:18,232 --> 00:00:20,386
+A transition metal in group 6.
+
+7
+00:00:21,167 --> 00:00:22,462
+Chemical bonding.
+
+8
+00:00:22,462 --> 00:00:25,892
+Cr₂O₃ is chromium(III) oxide, which is green.
+
+9
+00:00:26,667 --> 00:00:27,452
+The reaction.
+
+10
+00:00:27,452 --> 00:00:31,561
+Chromium reacts with oxygen when heated to form chromium(III) oxide.
+
+11
+00:00:32,333 --> 00:00:33,497
+Three quick facts.
+
+12
+00:00:33,497 --> 00:00:37,055
+Stainless steel: chromium helps steel resist corrosion.
+
+13
+00:00:37,055 --> 00:00:41,000
+Metal plating: chrome plating creates a bright, hard surface.
+
+14
+00:00:41,000 --> 00:00:44,622
+Colors: many chromium compounds have distinctive colors.
+
+15
+00:00:44,622 --> 00:00:47,920
+Like and subscribe for the next element: Manganese!
+

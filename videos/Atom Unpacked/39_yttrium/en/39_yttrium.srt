@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,936
+Yttrium, symbol Y, is element number 39.
+
+2
+00:00:02,936 --> 00:00:07,680
+Named after Ytterby, a Swedish village associated with several elements.
+
+3
+00:00:08,433 --> 00:00:10,365
+Inside a yttrium atom.
+
+4
+00:00:10,365 --> 00:00:13,702
+39 protons, 50 neutrons, 39 electrons.
+
+5
+00:00:14,467 --> 00:00:19,269
+On the periodic table, Yttrium sits in group 3, period 5.
+
+6
+00:00:19,269 --> 00:00:20,786
+Group 3, period 5.
+
+7
+00:00:21,567 --> 00:00:22,845
+Chemical bonding.
+
+8
+00:00:22,845 --> 00:00:26,454
+Yttrium oxide Y₂O₃ is a stable oxide of yttrium.
+
+9
+00:00:27,233 --> 00:00:28,082
+The reaction.
+
+10
+00:00:28,082 --> 00:00:31,279
+Yttrium reacts with oxygen to form yttrium oxide.
+
+11
+00:00:32,833 --> 00:00:34,001
+Three quick facts.
+
+12
+00:00:34,001 --> 00:00:38,216
+Phosphors: some yttrium compounds are used in phosphor materials.
+
+13
+00:00:38,216 --> 00:00:40,550
+Lasers: doped YAG is used in lasers.
+
+14
+00:00:40,550 --> 00:00:44,182
+Ores: often occurs with rare-earth elements in minerals.
+
+15
+00:00:44,182 --> 00:00:47,489
+Like and subscribe for the next element: Zirconium!
+

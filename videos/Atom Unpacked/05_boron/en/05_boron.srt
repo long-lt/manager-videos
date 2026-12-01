@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,085
+Boron, symbol B, is element number 5.
+
+2
+00:00:03,085 --> 00:00:04,891
+Name comes from “borax”.
+
+3
+00:00:05,667 --> 00:00:07,369
+Inside a boron atom.
+
+4
+00:00:07,369 --> 00:00:10,347
+5 protons, 6 neutrons, 5 electrons.
+
+5
+00:00:11,100 --> 00:00:15,109
+On the periodic table, Boron sits in group 13, period 2.
+
+6
+00:00:15,109 --> 00:00:17,186
+First metalloid in the table.
+
+7
+00:00:17,967 --> 00:00:19,060
+Chemical bonding.
+
+8
+00:00:19,060 --> 00:00:21,246
+Boron bonds with 3 fluorine atoms.
+
+9
+00:00:23,167 --> 00:00:24,252
+The reaction.
+
+10
+00:00:24,252 --> 00:00:26,339
+Boron burns to make B₂O₃.
+
+11
+00:00:28,767 --> 00:00:30,080
+Three quick facts.
+
+12
+00:00:30,080 --> 00:00:32,632
+Borax: boron-based, banned in food.
+
+13
+00:00:32,632 --> 00:00:34,529
+Use: heat-resistant glass.
+
+14
+00:00:34,529 --> 00:00:37,009
+Crops: plants need a little boron.
+
+15
+00:00:37,009 --> 00:00:40,510
+Like and subscribe for the next element: Carbon!
+

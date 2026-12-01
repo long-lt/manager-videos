@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,979
+Fluorine, symbol F, is element number 9.
+
+2
+00:00:02,979 --> 00:00:05,190
+Named after the mineral fluorite.
+
+3
+00:00:05,967 --> 00:00:07,758
+Inside a fluorine atom.
+
+4
+00:00:07,758 --> 00:00:10,561
+9 protons, 10 neutrons, 9 electrons.
+
+5
+00:00:11,333 --> 00:00:15,560
+On the periodic table, Fluorine sits in group 17, period 2.
+
+6
+00:00:15,560 --> 00:00:17,495
+First halogen in the table.
+
+7
+00:00:18,267 --> 00:00:19,331
+Chemical bonding.
+
+8
+00:00:19,331 --> 00:00:21,084
+Two F atoms bonded together.
+
+9
+00:00:23,467 --> 00:00:24,710
+The reaction.
+
+10
+00:00:24,710 --> 00:00:27,292
+F₂ and H₂ react, making HF.
+
+11
+00:00:29,067 --> 00:00:30,269
+Three quick facts.
+
+12
+00:00:30,269 --> 00:00:33,140
+Fluorine has the highest electronegativity.
+
+13
+00:00:33,140 --> 00:00:35,877
+Fluoride in toothpaste prevents cavities.
+
+14
+00:00:35,877 --> 00:00:39,550
+And Teflon contains fluorine, which makes it non-stick.
+
+15
+00:00:39,550 --> 00:00:40,485
+Next up: Neon.
+

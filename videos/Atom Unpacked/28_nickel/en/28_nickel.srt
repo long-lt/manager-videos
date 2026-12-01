@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,798
+Nickel, symbol Ni, is element number 28.
+
+2
+00:00:02,798 --> 00:00:08,981
+The name is linked to the German kupfernickel, an old name for an ore once mistaken for copper ore.
+
+3
+00:00:09,733 --> 00:00:11,455
+Inside a nickel atom.
+
+4
+00:00:11,455 --> 00:00:14,570
+28 protons, 30 neutrons, 28 electrons.
+
+5
+00:00:15,333 --> 00:00:19,331
+On the periodic table, Nickel sits in group 10, period 4.
+
+6
+00:00:19,331 --> 00:00:21,504
+A transition metal in group 10.
+
+7
+00:00:22,267 --> 00:00:23,478
+Chemical bonding.
+
+8
+00:00:23,478 --> 00:00:26,256
+NiO is nickel(II) oxide, usually green.
+
+9
+00:00:27,467 --> 00:00:28,272
+The reaction.
+
+10
+00:00:28,272 --> 00:00:32,176
+Nickel reacts with oxygen when heated to form nickel(II) oxide.
+
+11
+00:00:33,067 --> 00:00:34,227
+Three quick facts.
+
+12
+00:00:34,227 --> 00:00:38,482
+Stainless steel: nickel is an ingredient in many stainless steels.
+
+13
+00:00:38,482 --> 00:00:42,801
+Plating: used to plate surfaces for shine and corrosion resistance.
+
+14
+00:00:42,801 --> 00:00:46,153
+Alloys: nickel alloys can resist heat and corrosion.
+
+15
+00:00:46,153 --> 00:00:49,247
+Like and subscribe for the next element: Copper!
+

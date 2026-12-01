@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,198
+Manganese, symbol Mn, is element number 25.
+
+2
+00:00:03,198 --> 00:00:09,600
+The name has a historical connection with Magnesia, a place associated with manganese minerals.
+
+3
+00:00:10,367 --> 00:00:12,465
+Inside a manganese atom.
+
+4
+00:00:12,465 --> 00:00:15,788
+25 protons, 30 neutrons, 25 electrons.
+
+5
+00:00:16,567 --> 00:00:20,901
+On the periodic table, Manganese sits in group 7, period 4.
+
+6
+00:00:20,901 --> 00:00:23,104
+A transition metal in group 7.
+
+7
+00:00:23,867 --> 00:00:25,168
+Chemical bonding.
+
+8
+00:00:25,168 --> 00:00:29,150
+MnO₂ is manganese dioxide, a common manganese oxide.
+
+9
+00:00:29,933 --> 00:00:30,770
+The reaction.
+
+10
+00:00:30,770 --> 00:00:35,404
+Manganese dioxide reacts with hydrochloric acid to release chlorine gas.
+
+11
+00:00:36,167 --> 00:00:37,460
+Three quick facts.
+
+12
+00:00:37,460 --> 00:00:42,705
+Steelmaking: manganese helps remove oxygen and improves steel properties.
+
+13
+00:00:42,705 --> 00:00:47,518
+Dry cells: MnO₂ is used in many zinc-carbon and alkaline batteries.
+
+14
+00:00:47,518 --> 00:00:52,044
+Mineral: pyrolusite is an important manganese ore, mainly MnO₂.
+
+15
+00:00:52,044 --> 00:00:55,349
+Like and subscribe for the next element: Iron!
+

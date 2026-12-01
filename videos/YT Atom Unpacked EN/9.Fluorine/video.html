@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fluorine in 30 Seconds | Element 9</title>
+<style>
+:root{--bg-a:#4a1fa8;--bg-b:#0b0a2a;--pink:#ff5c8a;--purple:#a259ff;--cyan:#38c8ff;--orange:#ffa63d;--yellow:#ffd84a;
+--panel:#0e1236;--panel-border:#3a3f8f;--text:#f2f2fa;--muted:#9a9cc8;
+--font-ui:'Inter',system-ui,sans-serif;--font-mono:'JetBrains Mono','DejaVu Sans Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#0b0a2a;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;color:var(--text);font-family:var(--font-ui);
+background:radial-gradient(ellipse 90% 60% at 50% 28%,var(--bg-a) 0%,#2a1470 38%,var(--bg-b) 80%)}
+#grid{position:absolute;inset:0;opacity:.07;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:60px 60px}
+svg{position:absolute;left:0;top:0;overflow:visible}
+#hdr{position:absolute;left:0;top:0;width:1080px;height:480px}
+#handle{position:absolute;left:70px;top:150px;font:700 30px var(--font-mono);color:var(--muted);letter-spacing:1px}
+#title{position:absolute;left:0;width:1080px;top:205px;text-align:center;font:900 150px/1 var(--font-ui);text-transform:uppercase;letter-spacing:2px;white-space:nowrap}
+#bar{position:absolute;left:360px;top:385px;width:360px;height:14px;display:flex;gap:8px}
+#bar i{flex:1;border-radius:7px}
+#tag{position:absolute;left:0;width:1080px;top:418px;text-align:center;font:700 30px var(--font-ui);letter-spacing:9px;color:var(--muted);white-space:nowrap}
+#panel{position:absolute;left:70px;top:1110px;width:940px;height:440px;border-radius:36px;background:var(--panel);border:3px solid var(--panel-border);box-shadow:0 0 60px rgba(162,89,255,.18)}
+#pill{position:absolute;left:0;width:100%;top:-30px;text-align:center}
+#pill span{display:inline-block;padding:10px 34px;border-radius:40px;background:#1a1450;border:3px solid var(--pink);color:var(--pink);font:800 32px var(--font-mono);letter-spacing:4px;white-space:nowrap}
+#formula{position:absolute;left:0;width:100%;top:62px;text-align:center;font:800 52px var(--font-mono);white-space:nowrap}
+.rows{position:absolute;left:60px;right:60px;top:180px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;height:74px;border-bottom:2px solid rgba(154,156,200,.18);font:700 34px var(--font-mono);white-space:nowrap}
+.row:last-child{border-bottom:none}
+.row .k{color:var(--cyan)}.row .v{color:#fff}
+#cap{position:absolute;left:0;width:1080px;top:1590px;text-align:center;font:800 46px var(--font-ui);white-space:nowrap}
+#thumb{position:absolute;inset:0;display:none}
+</style></head><body>
+<div id="root">
+  <div id="grid"></div>
+  <svg id="bg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+  <div id="hdr">
+    <div id="handle">@AtomUnpacked</div>
+    <div id="title">Fluorine</div>
+    <div id="bar"><i style="background:var(--pink)"></i><i style="background:var(--purple)"></i><i style="background:var(--cyan)"></i></div>
+    <div id="tag">THE MOST ELECTRONEGATIVE</div>
+  </div>
+  <svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+  <div id="panel"><div id="pill"><span></span></div><div id="formula"></div><div class="rows"></div></div>
+  <div id="cap"></div>
+  <div id="thumb"></div>
+</div>
+<script>
+/* ===== CONFIG ===== */
+const TOPIC='Fluorine',SYMBOL='F',Z=9,TAGLINE='THE MOST ELECTRONEGATIVE',HANDLE='@AtomUnpacked',NEXT='Neon';
+const DURATION=29,CX=540,CY=790;
+const C={pink:'#ff5c8a',purple:'#a259ff',cyan:'#38c8ff',orange:'#ffa63d',yellow:'#ffd84a',muted:'#9a9cc8',text:'#f2f2fa',panel:'#0e1236',border:'#3a3f8f'};
+/* formula segments: [text,color|null] */
+const SCENES=[
+ {start:0,end:4,name:'Element',panel:{label:'ELEMENT',formula:[['from fluorspar',null]],rows:[['NAME','Fluorine'],['NUMBER','9'],['ISOLATED','1886, Moissan']]},caption:'From the mineral fluorspar'},
+ {start:4,end:9,name:'Atom',panel:{label:'ATOM',formula:[['9p⁺',C.pink],[' + ',null],['10n⁰',C.purple],[' + ',null],['9e⁻',C.cyan]],rows:[['CONFIG','1s² 2s² 2p⁵'],['OUTER','7 electrons']]},caption:'One electron short'},
+ {start:9,end:14,name:'Periodic table',panel:{label:'PERIODIC TABLE',formula:[['Z = 9',null]],rows:[['GROUP','17'],['PERIOD','2'],['TYPE','halogen']]},caption:'Row 2, group 17'},
+ {start:14,end:19,name:'Property',panel:{label:'PROPERTIES',formula:[['F₂ pale yellow gas',null]],rows:[['ELECTRONEGATIVITY','3.98'],['RANK','highest of all']]},caption:'The most electronegative'},
+ {start:19,end:24,name:'Reaction',panel:{label:'REACTION',formula:[['Na + F → Na⁺ + F⁻ → NaF',null]],rows:[['BOND','ionic'],['USE','toothpaste']]},caption:'Fluoride protects teeth'},
+ {start:24,end:29,name:'Facts + outro',panel:{label:'FACTS',formula:[['MASS 18.998 u',null]],rows:[['ISOTOPE','only ¹⁹F stable'],['USES','Teflon, toothpaste']]},caption:'Next: Neon (Z = 10)'}
+];
+
+/* ===== HELPERS ===== */
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const easeOutBack=x=>{x=clamp(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const easeOut=x=>1-Math.pow(1-clamp(x),3);
+const prog=(t,a,d)=>clamp((t-a)/d);
+const lerp=(a,b,k)=>a+(b-a)*k;
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function fitPx(el,maxW,maxPx){el.style.fontSize=maxPx+'px';const w=el.scrollWidth;if(w>maxW)el.style.fontSize=Math.floor(maxPx*maxW/w)+'px'}
+function sceneAlpha(i,t){const s=SCENES[i];
+  const aIn=i===0?clamp(t/.5):clamp((t-(s.start-.25))/.5);
+  const aOut=i===SCENES.length-1?1:1-clamp((t-(s.end-.25))/.5);
+  return ease(aIn)*ease(aOut)}
+const $=id=>document.getElementById(id);
+const stage=$('stage'),bg=$('bg');
+
+/* ===== BACKGROUND (drifting particles) ===== */
+const PR=rng(42),PARTS=Array.from({length:60},()=>({x:PR()*1080,y:PR()*1920,r:1+PR()*2.6,sp:8+PR()*22,ph:PR()*6.28,c:[C.pink,C.cyan,C.purple,'#fff'][Math.floor(PR()*4)]}));
+function drawBg(t){let s='';for(const p of PARTS){const y=((p.y-p.sp*t)%1920+1920)%1920;const x=p.x+Math.sin(t*.4+p.ph)*18;
+  s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${p.r.toFixed(1)}" fill="${p.c}" opacity="${(.12+.1*Math.sin(t+p.ph)).toFixed(3)}"/>`}
+  bg.innerHTML=s}
+
+/* ===== SVG PIECES ===== */
+const defs=`<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glowS" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="blur"><feGaussianBlur stdDeviation="14"/></filter></defs>`;
+const tf=(x,y,s=1)=>`translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})`;
+
+function tile(cx,cy,sym,num,name,mass,col,s=1,sc=null){
+  const w=300,h=340,x=cx-w/2,y=cy-h/2;
+  const symSize=sym.length>1?150:190;
+  return `<g transform="${tf(cx,cy,s)}">
+  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="30" fill="#14113f" stroke="${col}" stroke-width="6" filter="url(#glow)"/>
+  <text x="${x+24}" y="${y+54}" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-weight="800" font-size="40" fill="${col}">${num}</text>
+  <text x="${x+w-24}" y="${y+54}" text-anchor="end" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-weight="700" font-size="28" fill="${C.muted}">${mass}</text>
+  <text x="${cx}" y="${cy+55}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="${symSize}" fill="#fff">${sym}</text>
+  <text x="${cx}" y="${y+h-28}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="40" fill="${C.text}">${name}</text></g>`}
+
+function orbitRing(cx,cy,r,p,col,w=2){const L=2*Math.PI*r;return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${col}" stroke-width="${w}" stroke-dasharray="${L.toFixed(1)}" stroke-dashoffset="${(L*(1-p)).toFixed(1)}" transform="rotate(-90 ${cx} ${cy})" opacity=".8"/>`}
+
+function electron(x,y,r=11){return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${C.cyan}" filter="url(#glowS)"/>`}
+function trail(cx,cy,R,ang,n=14,span=1.1,r=10){let s='';for(let i=n;i>=1;i--){const a=ang-span*i/n;s+=`<circle cx="${(cx+R*Math.cos(a)).toFixed(1)}" cy="${(cy+R*Math.sin(a)).toFixed(1)}" r="${(r*(1-i/n*.7)).toFixed(1)}" fill="${C.cyan}" opacity="${(.45*(1-i/n)).toFixed(3)}"/>`}return s}
+function label(x,y,txt,col,anchor='start',size=30){return `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-weight="800" font-size="${size}" fill="${col}">${txt}</text>`}
+
+/* nucleus packing (phyllotaxis) */
+function nucleusPts(n,r){const out=[];const ga=Math.PI*(3-Math.sqrt(5));for(let i=0;i<n;i++){const rad=r*Math.sqrt((i+.5)/n)*1.0;const a=i*ga;out.push([rad*Math.cos(a),rad*Math.sin(a)])}return out}
+const NUC=nucleusPts(19,58);
+const NUC_COL=NUC.map((p,i)=>i%2===0?'p':'n'); // alternate; counts fixed below
+// exactly 9 protons, 10 neutrons: assign by index pattern
+(function(){let pc=0,nc=0;for(let i=0;i<19;i++){const wantP=(i%2===0)&&pc<9;NUC_COL[i]=wantP?'p':(nc<10?'n':'p');if(NUC_COL[i]==='p')pc++;else nc++}})();
+
+/* ===== STAGE SCENES ===== */
+function stageElement(lt,a){ // 0-4
+  let s='';
+  // fluorite crystal behind (faint purple octahedron-ish)
+  const pop=easeOut(prog(lt,0,1.2));
+  const cr=(x,y,sz,rot,op)=>`<g transform="translate(${x} ${y}) rotate(${rot}) scale(${sz*pop})" opacity="${op}"><polygon points="0,-110 95,-30 60,95 -60,95 -95,-30" fill="#7b5cd6" opacity=".55"/><polygon points="0,-110 95,-30 0,20" fill="#a259ff" opacity=".5"/><polygon points="0,20 95,-30 60,95" fill="#5a3fb0" opacity=".5"/><polygon points="0,20 -95,-30 -60,95" fill="#8a6bea" opacity=".45"/><polygon points="0,-110 -95,-30 0,20" fill="#b59cff" opacity=".4"/></g>`;
+  s+=`<g filter="url(#blur)">${cr(250,720,2.0,-14,.35)}${cr(850,880,1.7,16,.3)}${cr(790,640,1.0,8,.25)}</g>`;
+  s+=cr(250,720,2.0,-14,.16)+cr(850,880,1.7,16,.14);
+  const k=easeOutBack(prog(lt,.3,.8));
+  s+=tile(CX,CY,SYMBOL,Z,TOPIC,'18.998',C.pink,k);
+  // orbit ring + electron around tile
+  const rp=ease(prog(lt,1.2,1.4));
+  s+=orbitRing(CX,CY,235,rp,C.cyan,2);
+  if(rp>=1){const ang=-Math.PI/2+(lt-2.6)*1.6;s+=trail(CX,CY,235,ang);s+=electron(CX+235*Math.cos(ang),CY+235*Math.sin(ang))}
+  return s}
+
+function stageAtom(lt,a){ // 4-9
+  let s='';const R1=125,R2=235;
+  const e1=ease(prog(lt,.2,.6)),e2=ease(prog(lt,.5,.7));
+  s+=`<circle cx="${CX}" cy="${CY}" r="${R1}" fill="none" stroke="${C.cyan}" stroke-opacity="${.45*e1}" stroke-width="2"/>`;
+  s+=`<circle cx="${CX}" cy="${CY}" r="${R2}" fill="none" stroke="${C.cyan}" stroke-opacity="${.45*e2}" stroke-width="2"/>`;
+  // nucleus
+  const nk=easeOutBack(prog(lt,0,.7));
+  s+=`<g transform="${tf(CX,CY,nk)}" filter="url(#glowS)">`;
+  NUC.forEach((p,i)=>{const col=NUC_COL[i]==='p'?C.pink:C.purple;s+=`<circle cx="${(CX+p[0]).toFixed(1)}" cy="${(CY+p[1]).toFixed(1)}" r="14" fill="${col}" stroke="#14113f" stroke-width="2"/>`});
+  s+='</g>';
+  // shell 1: 2 electrons
+  const w1=-lt*1.5;
+  if(e1>.05)for(let i=0;i<2;i++){const ang=w1+i*Math.PI+.4;s+=electron(CX+R1*Math.cos(ang),CY+R1*Math.sin(ang),11).replace('/>',` opacity="${e1}"/>`)}
+  // shell 2: 7 electrons + 1 dashed vacancy
+  const w2=lt*.7;
+  if(e2>.05){for(let i=0;i<8;i++){const ang=w2+i*Math.PI/4-Math.PI/2;const x=CX+R2*Math.cos(ang),y=CY+R2*Math.sin(ang);
+    if(i===7){const vp=ease(prog(lt,2.4,.6));s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="14" fill="none" stroke="${C.cyan}" stroke-width="3" stroke-dasharray="7 6" opacity="${vp}"/>`}
+    else s+=electron(x,y,11).replace('/>',` opacity="${e2}"/>`)}}
+  // leader lines
+  const l1=ease(prog(lt,1.0,.6));
+  if(l1>0){
+    s+=`<g opacity="${l1}"><line x1="${CX-45}" y1="${CY-40}" x2="${CX-150}" y2="${CY-262}" stroke="${C.pink}" stroke-width="2"/>${label(CX-160,CY-272,'9 protons',C.pink,'end')}
+    <line x1="${CX+45}" y1="${CY-30}" x2="${CX+190}" y2="${CY-262}" stroke="${C.purple}" stroke-width="2"/>${label(CX+200,CY-272,'10 neutrons',C.purple,'start')}</g>`}
+  const l2=ease(prog(lt,2.8,.6));
+  if(l2>0){s+=`<g opacity="${l2}">${label(CX,CY+R2+52,'outer shell: 7 electrons',C.cyan,'middle',30)}</g>`}
+  return s}
+
+/* mini periodic table */
+function ptCells(){const cells=[];const add=(r,c,sym)=>cells.push({r,c,sym});
+  add(1,1,'H');add(1,18,'He');
+  for(let c=1;c<=2;c++)add(2,c);for(let c=13;c<=18;c++)add(2,c);
+  for(let c=1;c<=2;c++)add(3,c);for(let c=13;c<=18;c++)add(3,c);
+  for(let r=4;r<=5;r++)for(let c=1;c<=18;c++)add(r,c);
+  for(let r=6;r<=7;r++)for(let c=1;c<=18;c++)add(r,c);
+  for(let c=3;c<=17;c++){add(8.35,c);add(9.35,c)}
+  return cells}
+const PT=ptCells();
+function stageTable(lt,a){ // 9-14
+  let s='';const cw=46,gap=5,pitch=cw+gap,x0=CX-(18*pitch-gap)/2,y0=575;
+  const appear=ease(prog(lt,0,.7));
+  const hl=ease(prog(lt,1.0,.6));
+  const pulse=.5+.5*Math.sin(lt*5);
+  for(const c of PT){
+    const x=x0+(c.c-1)*pitch,y=y0+(c.r-1)*pitch;
+    const isF=(c.r===2&&c.c===17),inCol=(c.c===17&&c.r<=7&&c.r>=1);
+    let fill='#1c1850',op=.55*appear,stroke='none';
+    if(inCol){fill=`rgba(255,92,138,${.22*hl+.0})`;op=appear*(.55+.45*hl)}
+    s+=`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${cw}" height="${cw}" rx="8" fill="${inCol?'#4a2060':'#2c2780'}" stroke="#4a45a8" stroke-width="2" opacity="${(inCol?op:appear*.9).toFixed(3)}"/>`;
+    if(inCol)s+=`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${cw}" height="${cw}" rx="8" fill="${C.pink}" opacity="${(.28*hl*appear).toFixed(3)}"/>`}
+  // F cell
+  const fx=x0+16*pitch,fy=y0+pitch;
+  const fk=prog(lt,1.4,.7);
+  s+=`<rect x="${fx}" y="${fy}" width="${cw}" height="${cw}" rx="8" fill="#14113f" stroke="${C.pink}" stroke-width="4" opacity="${fk}" filter="url(#glowS)"/>`;
+  s+=`<text x="${fx+cw/2}" y="${fy+cw/2+11}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="32" fill="#fff" opacity="${fk}">F</text>`;
+  if(fk>=1){const rr=34+pulse*14;s+=`<circle cx="${fx+cw/2}" cy="${fy+cw/2}" r="${rr.toFixed(1)}" fill="none" stroke="${C.pink}" stroke-width="3" opacity="${(.9-pulse*.6).toFixed(3)}"/>`}
+  // axis labels
+  const ax=ease(prog(lt,1.8,.6));
+  s+=`<g opacity="${ax}">${label(x0+16*pitch+cw/2,y0-34,'GROUP 17',C.pink,'middle',28)}
+  <line x1="${fx+cw/2}" y1="${y0-26}" x2="${fx+cw/2}" y2="${y0-6}" stroke="${C.pink}" stroke-width="2"/>
+  ${label(x0-12,y0+pitch+cw/2+10,'P2',C.cyan,'end',28)}</g>`;
+  s+=`<rect x="${x0-6}" y="${fy-5}" width="${(18*pitch-gap)+12}" height="${cw+10}" rx="12" fill="none" stroke="${C.cyan}" stroke-width="2" opacity="${.5*ax}"/>`;
+  return s}
+
+function stageProperty(lt,a){ // 14-19
+  let s='';
+  // gas tube at left
+  const tx=90,ty=560,tw=190,th=470;
+  const fill=ease(prog(lt,.3,1.2));
+  s+=`<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="34" fill="#14113f" stroke="${C.muted}" stroke-width="4" opacity="${ease(prog(lt,0,.5))}"/>`;
+  const gh=(th-16)*fill;
+  s+=`<clipPath id="tubeclip"><rect x="${tx+8}" y="${ty+8}" width="${tw-16}" height="${th-16}" rx="28"/></clipPath>`;
+  s+=`<g clip-path="url(#tubeclip)"><rect x="${tx+8}" y="${ty+th-8-gh}" width="${tw-16}" height="${gh+2}" fill="#e6ea7a" opacity=".62"/>`;
+  for(let i=0;i<5;i++){const yy=ty+th-60-((lt*55+i*90)%(th-80));const xx=tx+tw/2+Math.sin(lt*1.6+i*1.7)*40;s+=`<circle cx="${xx.toFixed(1)}" cy="${yy.toFixed(1)}" r="${(22+i*3)}" fill="#f4f6b0" opacity="${(.2*fill).toFixed(3)}"/>`}
+  s+='</g>';
+  s+=`<text x="${tx+tw/2}" y="${ty+th+52}" text-anchor="middle" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-weight="800" font-size="36" fill="#e9eeb0" opacity="${fill}">F₂</text>`;
+  // electronegativity scale (horizontal bar)
+  const bx=380,bw=590,by=800,bh=48;
+  const sp=ease(prog(lt,.8,.5));
+  const val=3.98*ease(prog(lt,1.0,2.0));
+  s+=`<g opacity="${sp}"><rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="24" fill="#14113f" stroke="${C.border}" stroke-width="3"/></g>`;
+  const fw=bw*val/4;
+  s+=`<rect x="${bx}" y="${by}" width="${Math.max(fw,0.1).toFixed(1)}" height="${bh}" rx="24" fill="${C.cyan}" filter="url(#glowS)" opacity="${sp}"/>`;
+  for(let i=0;i<=4;i++){const x=bx+bw*i/4;s+=`<line x1="${x}" y1="${by+bh+8}" x2="${x}" y2="${by+bh+24}" stroke="${C.muted}" stroke-width="3" opacity="${sp}"/>${label(x,by+bh+62,i,C.muted,'middle',30).replace('<text','<text opacity="'+sp+'"')}`}
+  s+=label(bx+bw/2,by-150,'ELECTRONEGATIVITY',C.muted,'middle',28).replace('<text','<text opacity="'+sp+'"');
+  s+=`<text x="${bx+bw/2}" y="${by-50}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="130" fill="#fff" opacity="${sp}">${val.toFixed(2)}</text>`;
+  // marker at the end: highest
+  const mk=ease(prog(lt,3.0,.6));
+  if(mk>0){const mx=bx+bw*3.98/4;s+=`<g opacity="${mk}"><circle cx="${mx}" cy="${by+bh/2}" r="${30+Math.sin(lt*5)*3}" fill="none" stroke="${C.pink}" stroke-width="4"/>
+  <line x1="${mx}" y1="${by+bh+84}" x2="${mx}" y2="${by+bh+104}" stroke="${C.pink}" stroke-width="3"/>${label(mx,by+bh+138,'MAX',C.pink,'end',30)}</g>`}
+  return s}
+
+function atomValence(cx,cy,sym,r,col,nElec,vacancy,lt,spin,filledExtra){
+  let s=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#14113f" stroke="${col}" stroke-width="4" filter="url(#glowS)"/>`;
+  s+=`<text x="${cx}" y="${cy+22}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="64" fill="#fff">${sym}</text>`;
+  return s}
+
+function stageReaction(lt,a){ // 19-24
+  let s='';
+  const enter=ease(prog(lt,0,.8));
+  const jump=ease(prog(lt,1.4,1.3));       // electron transfer
+  const approach=ease(prog(lt,2.9,1.2));  // ions pull together
+  const nax=lerp(250,410,approach),fax=lerp(830,670,approach);
+  const nay=CY,R=100,Rv=lerp(150,118,approach);
+  const ox=lerp(-60,0,enter);
+  // Na atom (muted white/lavender), F atom (pink)
+  const naCol=jump>=1?'#cfd0ff':'#cfd0ff',fCol=C.pink;
+  s+=`<g opacity="${enter}">`;
+  // valence rings
+  s+=`<circle cx="${nax+ox}" cy="${nay}" r="${Rv}" fill="none" stroke="${C.muted}" stroke-width="2" stroke-dasharray="${jump>=1?'8 8':'0'}" opacity=".55"/>`;
+  s+=`<circle cx="${fax-ox}" cy="${nay}" r="${Rv}" fill="none" stroke="${C.cyan}" stroke-opacity=".5" stroke-width="2"/>`;
+  s+=atomValence(nax+ox,nay,jump>=1?'Na⁺':'Na',R-14,naCol,1,false,lt,0);
+  s+=atomValence(fax-ox,nay,jump>=1?'F⁻':'F',R-14,fCol,7,true,lt,0);
+  // F valence electrons on ring: 7 electrons + (vacancy → 8th)
+  const fcx=fax-ox;
+  for(let i=0;i<8;i++){const ang=lt*.5+i*Math.PI/4-Math.PI/2;const x=fcx+Rv*Math.cos(ang),y=nay+Rv*Math.sin(ang);
+    if(i===7){ if(jump<1){const vp=1;s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="14" fill="none" stroke="${C.cyan}" stroke-width="3" stroke-dasharray="7 6" opacity="${(1-jump).toFixed(3)}"/>`}}
+    else s+=electron(x,y,11)}
+  // Na valence electron travelling to F vacancy
+  const naStartAng=-Math.PI/2+0;
+  const sx=(nax+ox)+Rv*Math.cos(0),sy=nay+Rv*Math.sin(0);
+  // vacancy slot position on F ring at current time
+  const vAng=lt*.5+7*Math.PI/4-Math.PI/2;
+  const vx=fcx+Rv*Math.cos(vAng),vy=nay+Rv*Math.sin(vAng);
+  if(jump<1){const k=jump;const mx=lerp(sx,vx,k),my=lerp(sy,vy,k)-Math.sin(k*Math.PI)*120;
+    for(let i=1;i<=8;i++){const kk=clamp(k-i*.035);const tx=lerp(sx,vx,kk),ty=lerp(sy,vy,kk)-Math.sin(kk*Math.PI)*120;s+=`<circle cx="${tx.toFixed(1)}" cy="${ty.toFixed(1)}" r="${(10*(1-i/9)).toFixed(1)}" fill="${C.cyan}" opacity="${(.4*(1-i/9)).toFixed(3)}"/>`}
+    s+=electron(mx,my,12)}
+  else{ s+=electron(vx,vy,11)}
+  s+='</g>';
+  // yellow energy flash on transfer
+  if(lt>2.7&&lt<3.4){const f=prog(lt,2.7,.7);s+=`<circle cx="${(nax+fax)/2}" cy="${nay}" r="${(30+f*110).toFixed(1)}" fill="none" stroke="${C.yellow}" stroke-width="${(6*(1-f)).toFixed(2)}" opacity="${(1-f).toFixed(3)}"/>`}
+  // charges + bond
+  if(approach>0.02){const bondA=ease(prog(lt,3.7,.6));
+    s+=`<line x1="${nax+R-14}" y1="${nay}" x2="${fax-R+14}" y2="${nay}" stroke="${C.cyan}" stroke-width="${(8*bondA).toFixed(1)}" filter="url(#glowS)" opacity="${bondA}"/>`;
+    s+=`<g opacity="${bondA}"><text x="${(nax+fax)/2}" y="${nay-Rv-62}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="100" fill="${C.cyan}" filter="url(#glowS)">NaF</text>
+    ${label((nax+fax)/2,nay-Rv-20,'ionic bond',C.cyan,'middle',30)}</g>`}
+  const note=ease(prog(lt,.6,.6));
+  s+=`<g opacity="${note}">${label(CX,CY+Rv+95,'valence electrons shown',C.muted,'middle',28)}</g>`;
+  return s}
+
+function stageOutro(lt,a){ // 24-29
+  let s='';
+  // F tile fades; Ne tile teaser arrives
+  const fOut=1-ease(prog(lt,1.2,1.2));
+  const fIn=easeOutBack(prog(lt,0,.7));
+  if(fOut>0.01)s+=`<g opacity="${fOut}">${tile(CX,CY,SYMBOL,Z,TOPIC,'18.998',C.pink,fIn*0.95)}</g>`;
+  const nIn=ease(prog(lt,2.1,.9));
+  if(nIn>0){
+    const k=easeOutBack(prog(lt,2.1,.9));
+    s+=`<g opacity="${nIn}">${label(CX,CY-235,'NEXT',C.muted,'middle',34)}
+    <g filter="url(#blur)" opacity=".7"><rect x="${CX-150}" y="${CY-170}" width="300" height="340" rx="30" fill="${C.orange}" opacity=".5"/></g>
+    ${tile(CX,CY,'Ne',10,'Neon','20.180',C.orange,k*.95)}</g>`}
+  return s}
+
+const STAGE_FN=[stageElement,stageAtom,stageTable,stageProperty,stageReaction,stageOutro];
+
+/* ===== PANEL / CAPTION ===== */
+const pillEl=document.querySelector('#pill span'),formEl=$('formula'),rowsEl=document.querySelector('.rows'),capEl=$('cap');
+function fmtFormula(segs,n){let out='',used=0;for(const [txt,col] of segs){const chars=[...txt];const take=Math.max(0,Math.min(chars.length,n-used));used+=chars.length;if(take>0){const part=chars.slice(0,take).join('');out+=col?`<span style="color:${col}">${part}</span>`:part}}return out}
+function renderPanel(t){
+  let i=SCENES.findIndex(s=>t>=s.start&&t<s.end);if(i<0)i=SCENES.length-1;
+  const S=SCENES[i],lt=t-S.start,dur=S.end-S.start;
+  const pn=S.panel;
+  const out=1-ease(prog(lt,dur-.35,.3));            // content clears at the end
+  const pillA=ease(prog(lt,.15,.3))*out;
+  pillEl.textContent=pn.label;pillEl.parentElement.style.opacity=pillA.toFixed(3);
+  const total=[...pn.formula.map(f=>f[0]).join('')].length;
+  const n=Math.floor(prog(lt,.35,.5)*total*1.0001);
+  formEl.innerHTML=fmtFormula(pn.formula,n);formEl.style.opacity=out.toFixed(3);
+  let h='';pn.rows.forEach((r,k)=>{const a=ease(prog(lt,.95+k*.3,.3))*out;const dy=(1-a)*14;
+    h+=`<div class="row" style="opacity:${a.toFixed(3)};transform:translateY(${dy.toFixed(1)}px)"><span class="k">${r[0]}</span><span class="v">${r[1]}</span></div>`});
+  rowsEl.innerHTML=h;
+  // caption: 0.4 s after the panel finished (panel done at ~ .95+rows*.3+.3)
+  const panelDone=.95+(pn.rows.length-1)*.3+.3;
+  const ca=ease(prog(lt,panelDone+.4,.4));
+  capEl.textContent=S.caption;
+  const lastFade=i===SCENES.length-1?1-ease(prog(lt,dur-.5,.45)):1-ease(prog(lt,dur-.35,.3));
+  capEl.style.opacity=(ca*lastFade).toFixed(3);capEl.style.transform=`translateY(${((1-ca)*12).toFixed(1)}px)`;
+  panelEl.style.opacity=(i===SCENES.length-1?1-ease(prog(lt,dur-.5,.45)):1).toFixed(3);
+}
+const panelEl=$('panel');
+
+/* ===== MAIN ===== */
+window.renderFrame=function(t){
+  t=clamp(t,0,DURATION);
+  $('root').style.display='block';$('thumb').style.display='none';
+  ['hdr','stage','panel','cap'].forEach(id=>$(id).style.display='');
+  drawBg(t);
+  let s=defs;
+  for(let i=0;i<SCENES.length;i++){const a=sceneAlpha(i,t);if(a<=.002)continue;
+    s+=`<g opacity="${a.toFixed(3)}">${STAGE_FN[i](clamp(t-SCENES[i].start,0,99),a)}</g>`}
+  stage.innerHTML=s;
+  renderPanel(t);
+  // header fade-in at start and global fade-out at end
+  const hdrA=ease(prog(t,0,.6)),endA=1-ease(prog(t,DURATION-.5,.45));
+  $('hdr').style.opacity=(hdrA*endA).toFixed(3);stage.style.opacity=endA.toFixed(3);
+};
+
+/* ===== THUMBNAILS ===== */
+window.renderThumb=function(mode){
+  const root=$('root'),th=$('thumb');
+  const W=mode==='v'?1080:1280,H=mode==='v'?1920:720;
+  root.style.width=W+'px';root.style.height=H+'px';
+  document.body.style.width=W+'px';document.body.style.height=H+'px';
+  ['hdr','stage','panel','cap'].forEach(id=>$(id).style.display='none');
+  bg.setAttribute('width',W);bg.setAttribute('height',H);bg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  drawBg(6);
+  th.style.display='block';th.style.width=W+'px';th.style.height=H+'px';
+  const ff="Inter,sans-serif",fm="'JetBrains Mono','DejaVu Sans Mono',monospace";
+  let svg,txt;
+  if(mode==='v'){
+    const cx=540,cy=700;
+    svg=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="position:absolute;left:0;top:0">${defs}
+    <g filter="url(#blur)" opacity=".8"><circle cx="${cx}" cy="${cy}" r="330" fill="${C.pink}" opacity=".35"/></g>
+    <circle cx="${cx}" cy="${cy}" r="370" fill="none" stroke="${C.cyan}" stroke-width="3" opacity=".7"/>
+    <circle cx="${cx}" cy="${cy}" r="480" fill="none" stroke="${C.cyan}" stroke-width="2" opacity=".3" stroke-dasharray="10 12"/>
+    ${[-62,34,128,215].map(d=>{const a=d*Math.PI/180;return electron(cx+370*Math.cos(a),cy+370*Math.sin(a),16)}).join('')}
+    <g transform="translate(${cx} ${cy}) scale(1.75) translate(${-cx} ${-cy})">${tile(cx,cy,SYMBOL,Z,TOPIC,'18.998',C.pink,1)}</g></svg>`;
+    txt=`<div id="tn" style="position:absolute;left:0;width:${W}px;top:1180px;text-align:center;font:900 200px/1 ${ff};text-transform:uppercase;white-space:nowrap">${TOPIC}</div>
+    <div style="position:absolute;left:0;width:${W}px;top:1420px;text-align:center;font:800 64px ${fm};color:${C.pink};letter-spacing:8px">ELEMENT ${Z}</div>
+    <div style="position:absolute;left:0;width:${W}px;top:1520px;text-align:center;font:900 70px ${ff};letter-spacing:6px">IN 30 SECONDS</div>
+    <div style="position:absolute;left:340px;top:1630px;width:400px;height:14px;display:flex;gap:8px"><i style="flex:1;border-radius:7px;background:${C.pink}"></i><i style="flex:1;border-radius:7px;background:${C.purple}"></i><i style="flex:1;border-radius:7px;background:${C.cyan}"></i></div>
+    <div style="position:absolute;left:70px;top:170px;font:700 36px ${fm};color:${C.muted}">${HANDLE}</div>
+    <div style="position:absolute;left:0;width:${W}px;top:270px;text-align:center;font:700 34px ${ff};letter-spacing:9px;color:${C.muted};white-space:nowrap">${TAGLINE}</div>`;
+    th.innerHTML=svg+txt;fitPx(document.getElementById('tn'),960,200);
+  }else{
+    const cx=330,cy=360;
+    svg=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="position:absolute;left:0;top:0">${defs}
+    <g filter="url(#blur)" opacity=".8"><circle cx="${cx}" cy="${cy}" r="230" fill="${C.pink}" opacity=".35"/></g>
+    <circle cx="${cx}" cy="${cy}" r="262" fill="none" stroke="${C.cyan}" stroke-width="3" opacity=".7"/>
+    ${[-58,40,140,222].map(d=>{const a=d*Math.PI/180;return electron(cx+262*Math.cos(a),cy+262*Math.sin(a),13)}).join('')}
+    <g transform="translate(${cx} ${cy}) scale(1.2) translate(${-cx} ${-cy})">${tile(cx,cy,SYMBOL,Z,TOPIC,'18.998',C.pink,1)}</g></svg>`;
+    txt=`<div style="position:absolute;left:640px;top:56px;font:700 28px ${fm};color:${C.muted}">${HANDLE}</div>
+    <div id="tn" style="position:absolute;left:640px;width:590px;top:150px;font:900 130px/1 ${ff};text-transform:uppercase;white-space:nowrap">${TOPIC}</div>
+    <div style="position:absolute;left:640px;top:318px;width:360px;height:12px;display:flex;gap:8px"><i style="flex:1;border-radius:6px;background:${C.pink}"></i><i style="flex:1;border-radius:6px;background:${C.purple}"></i><i style="flex:1;border-radius:6px;background:${C.cyan}"></i></div>
+    <div style="position:absolute;left:640px;top:370px;font:800 54px ${fm};color:${C.pink};letter-spacing:6px">ELEMENT ${Z}</div>
+    <div style="position:absolute;left:640px;top:452px;font:900 62px ${ff};letter-spacing:3px">IN 30 SECONDS</div>
+    <div style="position:absolute;left:640px;top:560px;font:700 26px ${ff};letter-spacing:6px;color:${C.muted};white-space:nowrap">${TAGLINE}</div>`;
+    th.innerHTML=svg+txt;fitPx(document.getElementById('tn'),590,130);
+  }
+};
+window.renderFrame(0);
+</script></body></html>

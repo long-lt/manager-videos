@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,283
+Kripton, ký hiệu Kr, là nguyên tố số 36.
+
+2
+00:00:03,283 --> 00:00:07,607
+Tên lấy từ “kryptos” trong tiếng Hy Lạp, nghĩa là ẩn giấu.
+
+3
+00:00:08,367 --> 00:00:10,911
+Cấu tạo nguyên tử Kripton.
+
+4
+00:00:10,911 --> 00:00:14,237
+36 proton, 48 nơtron, 36 electron.
+
+5
+00:00:15,000 --> 00:00:18,806
+Trong bảng tuần hoàn, Kripton ở nhóm 18, chu kỳ 4.
+
+6
+00:00:18,806 --> 00:00:22,156
+Nhóm 18, có lớp electron ngoài cùng bão hòa.
+
+7
+00:00:22,933 --> 00:00:24,101
+Liên kết hoá học.
+
+8
+00:00:24,101 --> 00:00:28,083
+Kr có thể tạo hợp chất hiếm KrF₂ trong điều kiện đặc biệt.
+
+9
+00:00:28,867 --> 00:00:29,513
+Phản ứng.
+
+10
+00:00:29,513 --> 00:00:33,319
+Kr kết hợp với flo trong điều kiện đặc biệt tạo KrF₂.
+
+11
+00:00:34,467 --> 00:00:35,638
+Ba sự thật thú vị.
+
+12
+00:00:35,638 --> 00:00:39,283
+Khí quyển: có mặt trong không khí với hàm lượng rất nhỏ.
+
+13
+00:00:39,283 --> 00:00:43,449
+Chiếu sáng: được dùng trong một số đèn phóng điện hiệu suất cao.
+
+14
+00:00:43,449 --> 00:00:46,378
+Laser: một số laser dùng hỗn hợp khí krypton.
+
+15
+00:00:46,378 --> 00:00:50,870
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Rubidi!
+

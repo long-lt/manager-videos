@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,829
+Zinc, symbol Zn, is element number 30.
+
+2
+00:00:02,829 --> 00:00:05,890
+The name zinc comes from the German word Zink.
+
+3
+00:00:06,667 --> 00:00:08,304
+Inside a zinc atom.
+
+4
+00:00:08,304 --> 00:00:11,578
+30 protons, 34 neutrons, 30 electrons.
+
+5
+00:00:12,333 --> 00:00:16,349
+On the periodic table, Zinc sits in group 12, period 4.
+
+6
+00:00:16,349 --> 00:00:18,175
+A group 12 d-block metal.
+
+7
+00:00:18,933 --> 00:00:20,175
+Chemical bonding.
+
+8
+00:00:20,175 --> 00:00:22,586
+ZnO is zinc oxide, a white solid.
+
+9
+00:00:24,133 --> 00:00:25,027
+The reaction.
+
+10
+00:00:25,027 --> 00:00:29,085
+Zinc reacts with hydrochloric acid, releasing hydrogen gas.
+
+11
+00:00:29,867 --> 00:00:31,057
+Three quick facts.
+
+12
+00:00:31,057 --> 00:00:35,222
+Galvanizing: a zinc coating helps protect steel from corrosion.
+
+13
+00:00:35,222 --> 00:00:38,329
+Brass: zinc combines with copper to form brass.
+
+14
+00:00:38,329 --> 00:00:42,295
+Body: zinc is an essential trace element for the human body.
+
+15
+00:00:42,295 --> 00:00:45,535
+Like and subscribe for the next element: Gallium!
+

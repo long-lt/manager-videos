@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,008
+Sulfur, symbol S, is element number 16.
+
+2
+00:00:03,008 --> 00:00:05,925
+The name comes from the Latin word sulfur.
+
+3
+00:00:06,700 --> 00:00:08,678
+Inside a sulfur atom.
+
+4
+00:00:08,678 --> 00:00:12,258
+16 protons, 16 neutrons, 16 electrons.
+
+5
+00:00:13,033 --> 00:00:17,477
+On the periodic table, Sulfur sits in group 16, period 3.
+
+6
+00:00:17,477 --> 00:00:19,270
+A nonmetal in group 16.
+
+7
+00:00:20,033 --> 00:00:21,144
+Chemical bonding.
+
+8
+00:00:21,144 --> 00:00:24,213
+Sulfur commonly forms ring-shaped S₈ molecules.
+
+9
+00:00:25,233 --> 00:00:26,035
+The reaction.
+
+10
+00:00:26,035 --> 00:00:28,564
+Sulfur burns in oxygen with a blue flame.
+
+11
+00:00:30,833 --> 00:00:32,080
+Three quick facts.
+
+12
+00:00:32,080 --> 00:00:34,711
+Color: pure sulfur is commonly yellow.
+
+13
+00:00:34,711 --> 00:00:38,797
+Proteins: found in the amino acids cysteine and methionine.
+
+14
+00:00:38,797 --> 00:00:42,606
+Acid rain: atmospheric SO₂ can contribute to acid rain.
+
+15
+00:00:42,606 --> 00:00:46,069
+Like and subscribe for the next element: Chlorine!
+

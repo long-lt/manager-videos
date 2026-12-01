@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,006
+Gallium, symbol Ga, is element number 31.
+
+2
+00:00:03,006 --> 00:00:06,833
+Named from “Gallia”, the Latin name for Gaul (now France).
+
+3
+00:00:07,600 --> 00:00:09,610
+Inside a gallium atom.
+
+4
+00:00:09,610 --> 00:00:13,082
+31 protons, 38 neutrons, 31 electrons.
+
+5
+00:00:13,833 --> 00:00:19,002
+On the periodic table, Gallium sits in group 13, period 4.
+
+6
+00:00:19,002 --> 00:00:20,696
+Group 13, period 4.
+
+7
+00:00:21,467 --> 00:00:22,701
+Chemical bonding.
+
+8
+00:00:22,701 --> 00:00:26,768
+Gallium oxide Ga₂O₃ forms an oxide layer on the surface.
+
+9
+00:00:27,533 --> 00:00:28,392
+The reaction.
+
+10
+00:00:28,392 --> 00:00:31,894
+Gallium is oxidized on heating to form gallium oxide.
+
+11
+00:00:33,133 --> 00:00:34,568
+Three quick facts.
+
+12
+00:00:34,568 --> 00:00:39,190
+Melting point: ≈29.8°C; it can melt near body temperature.
+
+13
+00:00:39,190 --> 00:00:43,493
+Semiconductors: GaAs is used in semiconductor devices.
+
+14
+00:00:43,493 --> 00:00:46,999
+Uses: used in some LEDs and infrared lasers.
+
+15
+00:00:46,999 --> 00:00:51,064
+Like and subscribe for the next element: Germanium!
+

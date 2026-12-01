@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,149
+Selenium, symbol Se, is element number 34.
+
+2
+00:00:03,149 --> 00:00:06,676
+Named after “Selene”, the Greek goddess of the Moon.
+
+3
+00:00:07,433 --> 00:00:09,593
+Inside a selenium atom.
+
+4
+00:00:09,593 --> 00:00:13,162
+34 protons, 46 neutrons, 34 electrons.
+
+5
+00:00:13,933 --> 00:00:18,394
+On the periodic table, Selenium sits in group 16, period 4.
+
+6
+00:00:18,394 --> 00:00:22,099
+Group 16, in the same group as sulfur and oxygen.
+
+7
+00:00:22,867 --> 00:00:24,097
+Chemical bonding.
+
+8
+00:00:24,097 --> 00:00:27,428
+Selenium dioxide SeO₂ is an oxide of selenium.
+
+9
+00:00:28,200 --> 00:00:29,139
+The reaction.
+
+10
+00:00:29,139 --> 00:00:32,749
+Selenium burns in oxygen to form selenium dioxide.
+
+11
+00:00:33,800 --> 00:00:34,996
+Three quick facts.
+
+12
+00:00:34,996 --> 00:00:39,114
+Photoelectric: its photoconductivity is used in light sensors.
+
+13
+00:00:39,114 --> 00:00:42,634
+Biology: an essential trace element in small amounts.
+
+14
+00:00:42,634 --> 00:00:45,291
+Caution: too much selenium can be toxic.
+
+15
+00:00:45,291 --> 00:00:48,545
+Like and subscribe for the next element: Bromine!
+
