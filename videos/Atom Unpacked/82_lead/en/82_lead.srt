@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,946
+Lead, symbol Pb, is element number 82.
+
+2
+00:00:02,946 --> 00:00:06,427
+The symbol Pb comes from the Latin name “plumbum”.
+
+3
+00:00:07,200 --> 00:00:09,115
+Inside a lead atom.
+
+4
+00:00:09,115 --> 00:00:13,045
+82 protons, 126 neutrons, 82 electrons.
+
+5
+00:00:13,800 --> 00:00:18,860
+On the periodic table, Lead sits in group 14, period 6.
+
+6
+00:00:18,860 --> 00:00:20,608
+group 14, period 6.
+
+7
+00:00:21,367 --> 00:00:22,454
+Chemical bonding.
+
+8
+00:00:22,454 --> 00:00:23,670
+forms chì(ii) oxit.
+
+9
+00:00:26,567 --> 00:00:27,481
+The reaction.
+
+10
+00:00:27,481 --> 00:00:31,070
++ lead oxidizes at the surface to form lead oxides.
+
+11
+00:00:32,167 --> 00:00:33,283
+Three quick facts.
+
+12
+00:00:33,283 --> 00:00:37,626
+Batteries: lead is the main electrode material in lead-acid batteries.
+
+13
+00:00:37,626 --> 00:00:43,334
+Radiation shielding: its high density makes lead useful for shielding X-rays and gamma rays.
+
+14
+00:00:43,334 --> 00:00:47,305
+Toxicity: lead is neurotoxic and especially harmful to children.
+
+15
+00:00:47,305 --> 00:00:50,345
+Like and subscribe for the next element: Bismuth!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,116
+Ytterbium, symbol Yb, is element number 70.
+
+2
+00:00:03,116 --> 00:00:06,064
+Named after the village of Ytterby in Sweden.
+
+3
+00:00:06,833 --> 00:00:08,996
+Inside a ytterbium atom.
+
+4
+00:00:08,996 --> 00:00:12,511
+70 protons, 104 neutrons, 70 electrons.
+
+5
+00:00:13,267 --> 00:00:17,830
+On the periodic table, Ytterbium sits in group 3, period 6.
+
+6
+00:00:17,830 --> 00:00:20,537
+in the lanthanide series, period 6.
+
+7
+00:00:21,300 --> 00:00:22,423
+Chemical bonding.
+
+8
+00:00:22,423 --> 00:00:23,679
+forms ytterbi oxit.
+
+9
+00:00:26,500 --> 00:00:27,458
+The reaction.
+
+10
+00:00:27,458 --> 00:00:30,774
++ ytterbium oxidizes to form ytterbium oxide.
+
+11
+00:00:32,100 --> 00:00:33,293
+Three quick facts.
+
+12
+00:00:33,293 --> 00:00:38,197
+Fiber lasers: ytterbium is a common active ion in high-power fiber lasers.
+
+13
+00:00:38,197 --> 00:00:43,035
+Optical clocks: ytterbium-ion optical clocks achieve very high precision.
+
+14
+00:00:43,035 --> 00:00:47,741
+Alloys: some ytterbium alloys are studied for specialized applications.
+
+15
+00:00:47,741 --> 00:00:51,055
+Like and subscribe for the next element: Lutetium!
+

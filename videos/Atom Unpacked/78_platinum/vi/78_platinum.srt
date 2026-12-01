@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,301
+Platin, ký hiệu Pt, là nguyên tố số 78.
+
+2
+00:00:03,301 --> 00:00:08,149
+Tên bắt nguồn từ tiếng Tây Ban Nha “platina”, nghĩa là bạc nhỏ.
+
+3
+00:00:08,900 --> 00:00:11,570
+Cấu tạo nguyên tử Platin.
+
+4
+00:00:11,570 --> 00:00:15,309
+78 proton, 117 nơtron, 78 electron.
+
+5
+00:00:16,067 --> 00:00:20,281
+Trong bảng tuần hoàn, Platin ở nhóm 10, chu kỳ 6.
+
+6
+00:00:20,281 --> 00:00:22,344
+thuộc nhóm 10, chu kỳ 6.
+
+7
+00:00:23,100 --> 00:00:24,441
+Liên kết hoá học.
+
+8
+00:00:24,441 --> 00:00:26,887
+tạo hợp chất platin(ii) clorua.
+
+9
+00:00:28,300 --> 00:00:28,894
+Phản ứng.
+
+10
+00:00:28,894 --> 00:00:34,368
++ platin có thể tạo platin(II) clorua khi phản ứng với clo trong điều kiện phù hợp.
+
+11
+00:00:35,133 --> 00:00:36,351
+Ba sự thật thú vị.
+
+12
+00:00:36,351 --> 00:00:41,424
+Bộ xúc tác: platin là chất xúc tác quan trọng trong bộ xử lý khí thải ô tô.
+
+13
+00:00:41,424 --> 00:00:45,956
+Trang sức: platin được dùng trong trang sức nhờ độ bền và tính trơ.
+
+14
+00:00:45,956 --> 00:00:50,218
+Y học: một số thuốc hóa trị chứa hợp chất platin như cisplatin.
+
+15
+00:00:50,218 --> 00:00:54,750
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Vàng!
+

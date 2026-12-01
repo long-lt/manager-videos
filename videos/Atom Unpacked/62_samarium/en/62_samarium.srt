@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,092
+Samarium, symbol Sm, is element number 62.
+
+2
+00:00:03,092 --> 00:00:07,878
+Named after the mineral samarskite, in which the element was identified.
+
+3
+00:00:08,633 --> 00:00:10,828
+Inside a samarium atom.
+
+4
+00:00:10,828 --> 00:00:14,454
+62 protons, 92 neutrons, 62 electrons.
+
+5
+00:00:15,233 --> 00:00:19,729
+On the periodic table, Samarium sits in group 3, period 6.
+
+6
+00:00:19,729 --> 00:00:22,443
+in the lanthanide series, period 6.
+
+7
+00:00:23,200 --> 00:00:24,380
+Chemical bonding.
+
+8
+00:00:24,380 --> 00:00:25,630
+forms samari oxit.
+
+9
+00:00:28,400 --> 00:00:29,328
+The reaction.
+
+10
+00:00:29,328 --> 00:00:32,611
++ samarium forms samarium oxide when oxidized.
+
+11
+00:00:34,000 --> 00:00:35,352
+Three quick facts.
+
+12
+00:00:35,352 --> 00:00:40,084
+Magnets: SmCo₅ and Sm₂Co₁₇ are heat-resistant magnet materials.
+
+13
+00:00:40,084 --> 00:00:48,120
+Neutron absorption: samarium has a high neutron-capture cross section, useful in some nuclear applications.
+
+14
+00:00:48,120 --> 00:00:51,875
+Isotopes: Sm-149 is an important neutron absorber.
+
+15
+00:00:51,875 --> 00:00:55,630
+Like and subscribe for the next element: Europium!
+

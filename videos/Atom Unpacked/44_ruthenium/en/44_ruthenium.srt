@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,123
+Ruthenium, symbol Ru, is element number 44.
+
+2
+00:00:03,123 --> 00:00:08,638
+Named after “Ruthenia”, a historical Latin name for a region associated with Russia.
+
+3
+00:00:09,400 --> 00:00:11,606
+Inside a ruthenium atom.
+
+4
+00:00:11,606 --> 00:00:15,100
+44 protons, 58 neutrons, 44 electrons.
+
+5
+00:00:15,867 --> 00:00:20,495
+On the periodic table, Ruthenium sits in group 8, period 5.
+
+6
+00:00:20,495 --> 00:00:22,456
+Top of group 8, period 5.
+
+7
+00:00:23,233 --> 00:00:24,459
+Chemical bonding.
+
+8
+00:00:24,459 --> 00:00:28,282
+Ruthenium forms ruthenium dioxide RuO₂ when oxidized.
+
+9
+00:00:29,033 --> 00:00:29,888
+The reaction.
+
+10
+00:00:29,888 --> 00:00:32,256
+Ruthenium is a platinum-group metal.
+
+11
+00:00:34,633 --> 00:00:35,792
+Three quick facts.
+
+12
+00:00:35,792 --> 00:00:39,268
+Platinum group: one of the rare platinum-group metals.
+
+13
+00:00:39,268 --> 00:00:42,744
+Catalysts: used in some industrial chemical reactions.
+
+14
+00:00:42,744 --> 00:00:46,735
+Electronics: ruthenium compounds have electronic applications.
+
+15
+00:00:46,735 --> 00:00:49,889
+Like and subscribe for the next element: Rhodium!
+

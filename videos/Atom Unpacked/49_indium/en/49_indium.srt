@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,788
+Indium, symbol In, is element number 49.
+
+2
+00:00:02,788 --> 00:00:06,645
+Named after the indigo spectral line in its emission spectrum.
+
+3
+00:00:07,400 --> 00:00:09,445
+Inside a indium atom.
+
+4
+00:00:09,445 --> 00:00:13,144
+49 protons, 66 neutrons, 49 electrons.
+
+5
+00:00:13,900 --> 00:00:18,772
+On the periodic table, Indium sits in group 13, period 5.
+
+6
+00:00:18,772 --> 00:00:20,995
+Top of group 13, period 5.
+
+7
+00:00:21,767 --> 00:00:23,003
+Chemical bonding.
+
+8
+00:00:23,003 --> 00:00:26,712
+Indium forms indium(III) oxide In₂O₃ when oxidized.
+
+9
+00:00:27,467 --> 00:00:28,354
+The reaction.
+
+10
+00:00:28,354 --> 00:00:31,632
+Indium is very soft and has a low melting point.
+
+11
+00:00:33,067 --> 00:00:34,527
+Three quick facts.
+
+12
+00:00:34,527 --> 00:00:39,963
+Touchscreens: indium tin oxide (ITO) is transparent and conductive.
+
+13
+00:00:39,963 --> 00:00:43,858
+Softness: can leave a mark on paper when rubbed.
+
+14
+00:00:43,858 --> 00:00:45,805
+Melting point: ≈156.6°C.
+
+15
+00:00:45,805 --> 00:00:49,457
+Like and subscribe for the next element: Tin!
+

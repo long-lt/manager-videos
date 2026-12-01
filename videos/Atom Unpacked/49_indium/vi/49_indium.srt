@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,004
+Indi, ký hiệu In, là nguyên tố số 49.
+
+2
+00:00:03,004 --> 00:00:07,463
+Tên gọi lấy từ vạch màu chàm trong phổ phát xạ của nguyên tố.
+
+3
+00:00:08,233 --> 00:00:10,681
+Cấu tạo nguyên tử Indi.
+
+4
+00:00:10,681 --> 00:00:14,299
+49 proton, 66 nơtron, 49 electron.
+
+5
+00:00:15,067 --> 00:00:19,204
+Trong bảng tuần hoàn, Indi ở nhóm 13, chu kỳ 5.
+
+6
+00:00:19,204 --> 00:00:21,581
+Đứng đầu nhóm 13, chu kỳ 5.
+
+7
+00:00:22,333 --> 00:00:23,779
+Liên kết hoá học.
+
+8
+00:00:23,779 --> 00:00:27,605
+Indi tạo indi(III) oxit In₂O₃ khi bị oxi hóa.
+
+9
+00:00:28,367 --> 00:00:28,988
+Phản ứng.
+
+10
+00:00:28,988 --> 00:00:31,957
+Indi rất mềm và có nhiệt độ nóng chảy thấp.
+
+11
+00:00:33,967 --> 00:00:35,304
+Ba sự thật thú vị.
+
+12
+00:00:35,304 --> 00:00:39,986
+Màn hình cảm ứng: oxit indi-thiếc (ITO) dẫn điện và trong suốt.
+
+13
+00:00:39,986 --> 00:00:43,330
+Độ mềm: có thể để lại vết trên giấy khi miết.
+
+14
+00:00:43,330 --> 00:00:45,486
+Nhiệt độ nóng chảy: ≈156,6°C.
+
+15
+00:00:45,486 --> 00:00:50,539
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Thiếc!
+

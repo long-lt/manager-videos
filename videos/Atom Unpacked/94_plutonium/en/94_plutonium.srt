@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,122
+Plutonium, symbol Pu, is element number 94.
+
+2
+00:00:03,122 --> 00:00:07,257
+Named after Pluto, following the naming sequence after Neptune.
+
+3
+00:00:08,033 --> 00:00:10,265
+Inside a plutonium atom.
+
+4
+00:00:10,265 --> 00:00:13,891
+94 protons, 150 neutrons, 94 electrons.
+
+5
+00:00:14,667 --> 00:00:19,153
+On the periodic table, Plutonium sits in group 3, period 7.
+
+6
+00:00:19,153 --> 00:00:21,662
+in the actinide series, period 7.
+
+7
+00:00:22,433 --> 00:00:23,645
+Chemical bonding.
+
+8
+00:00:23,645 --> 00:00:25,141
+forms plutoni đioxit.
+
+9
+00:00:27,633 --> 00:00:28,526
+The reaction.
+
+10
+00:00:28,526 --> 00:00:34,502
++ plutonium forms PuO₂; all handling requires radiological and nuclear-safety controls.
+
+11
+00:00:35,267 --> 00:00:36,528
+Three quick facts.
+
+12
+00:00:36,528 --> 00:00:41,362
+Nuclear fuel: Pu-239 is a fissile isotope used in some nuclear fuels.
+
+13
+00:00:41,362 --> 00:00:47,457
+Space power: Pu-238 is used as a heat source in radioisotope thermoelectric generators.
+
+14
+00:00:47,457 --> 00:00:52,362
+Complex chemistry: plutonium has several oxidation states in solution.
+
+15
+00:00:52,362 --> 00:00:55,935
+Like and subscribe for the next element: Americium!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,039
+Cadmium, symbol Cd, is element number 48.
+
+2
+00:00:03,039 --> 00:00:07,447
+The name comes from “cadmia”, an old name for zinc-containing ore.
+
+3
+00:00:08,200 --> 00:00:10,270
+Inside a cadmium atom.
+
+4
+00:00:10,270 --> 00:00:13,845
+48 protons, 66 neutrons, 48 electrons.
+
+5
+00:00:14,600 --> 00:00:19,000
+On the periodic table, Cadmium sits in group 12, period 5.
+
+6
+00:00:19,000 --> 00:00:20,973
+Top of group 12, period 5.
+
+7
+00:00:21,733 --> 00:00:22,949
+Chemical bonding.
+
+8
+00:00:22,949 --> 00:00:26,524
+Cadmium burns in oxygen to form cadmium oxide CdO.
+
+9
+00:00:27,300 --> 00:00:28,126
+The reaction.
+
+10
+00:00:28,126 --> 00:00:30,923
+Cadmium and many of its compounds are toxic.
+
+11
+00:00:32,900 --> 00:00:34,110
+Three quick facts.
+
+12
+00:00:34,110 --> 00:00:38,410
+Toxicity: cadmium is toxic and can damage the kidneys and bones.
+
+13
+00:00:38,410 --> 00:00:43,450
+Ni-cd batteries: once widely used in rechargeable nickel-cadmium batteries.
+
+14
+00:00:43,450 --> 00:00:47,817
+Pigments: some cadmium compounds produce yellow and red pigments.
+
+15
+00:00:47,817 --> 00:00:51,043
+Like and subscribe for the next element: Indium!
+

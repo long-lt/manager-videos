@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,275
+Curium, symbol Cm, is element number 96.
+
+2
+00:00:03,275 --> 00:00:06,324
+Named in honor of Marie and Pierre Curie.
+
+3
+00:00:07,100 --> 00:00:09,195
+Inside a curium atom.
+
+4
+00:00:09,195 --> 00:00:13,085
+96 protons, 151 neutrons, 96 electrons.
+
+5
+00:00:13,867 --> 00:00:18,087
+On the periodic table, Curium sits in group 3, period 7.
+
+6
+00:00:18,087 --> 00:00:20,575
+in the actinide series, period 7.
+
+7
+00:00:21,333 --> 00:00:22,505
+Chemical bonding.
+
+8
+00:00:22,505 --> 00:00:23,952
+forms curi(iii) oxit.
+
+9
+00:00:26,533 --> 00:00:27,429
+The reaction.
+
+10
+00:00:27,429 --> 00:00:32,873
++ curium can form curium(III) oxide; strict radiological controls are required.
+
+11
+00:00:33,633 --> 00:00:34,853
+Three quick facts.
+
+12
+00:00:34,853 --> 00:00:40,411
+Research: curium is used as an alpha-particle source in some research instruments.
+
+13
+00:00:40,411 --> 00:00:45,493
+Space power: curium isotopes contribute heat in some isotope power systems.
+
+14
+00:00:45,493 --> 00:00:49,695
+Radioactive: Cm-244 is an isotope with high specific activity.
+
+15
+00:00:49,695 --> 00:00:53,152
+Like and subscribe for the next element: Berkelium!
+

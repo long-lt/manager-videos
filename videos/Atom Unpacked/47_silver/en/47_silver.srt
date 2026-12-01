@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,175
+Silver, symbol Ag, is element number 47.
+
+2
+00:00:03,175 --> 00:00:07,991
+The symbol Ag comes from the Latin name “argentum”, meaning silver.
+
+3
+00:00:08,767 --> 00:00:10,693
+Inside a silver atom.
+
+4
+00:00:10,693 --> 00:00:14,179
+47 protons, 60 neutrons, 47 electrons.
+
+5
+00:00:14,933 --> 00:00:19,384
+On the periodic table, Silver sits in group 11, period 5.
+
+6
+00:00:19,384 --> 00:00:21,415
+Top of group 11, period 5.
+
+7
+00:00:22,167 --> 00:00:23,278
+Chemical bonding.
+
+8
+00:00:23,278 --> 00:00:28,442
+Silver forms silver sulfide Ag₂S when tarnished by sulfur-containing compounds.
+
+9
+00:00:29,200 --> 00:00:29,960
+The reaction.
+
+10
+00:00:29,960 --> 00:00:33,294
+Silver is an excellent conductor of electricity and heat.
+
+11
+00:00:34,800 --> 00:00:36,031
+Three quick facts.
+
+12
+00:00:36,031 --> 00:00:41,365
+Electrical conductivity: has the highest electrical conductivity among metals.
+
+13
+00:00:41,365 --> 00:00:44,101
+Jewelry: used in jewelry and silverware.
+
+14
+00:00:44,101 --> 00:00:47,452
+Tarnishing: the surface can darken as Ag₂S forms.
+
+15
+00:00:47,452 --> 00:00:50,803
+Like and subscribe for the next element: Cadmium!
+

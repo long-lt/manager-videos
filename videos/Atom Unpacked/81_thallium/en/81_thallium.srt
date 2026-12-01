@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,987
+Thallium, symbol Tl, is element number 81.
+
+2
+00:00:02,987 --> 00:00:06,634
+The name comes from Greek “thallos”, meaning green shoot.
+
+3
+00:00:07,400 --> 00:00:09,564
+Inside a thallium atom.
+
+4
+00:00:09,564 --> 00:00:13,232
+81 protons, 124 neutrons, 81 electrons.
+
+5
+00:00:14,000 --> 00:00:19,272
+On the periodic table, Thallium sits in group 13, period 6.
+
+6
+00:00:19,272 --> 00:00:20,970
+group 13, period 6.
+
+7
+00:00:21,733 --> 00:00:22,853
+Chemical bonding.
+
+8
+00:00:22,853 --> 00:00:24,236
+forms tali(iii) oxit.
+
+9
+00:00:26,933 --> 00:00:27,804
+The reaction.
+
+10
+00:00:27,804 --> 00:00:33,969
++ thallium can form an oxide in the +3 oxidation state; thallium compounds are highly toxic.
+
+11
+00:00:34,733 --> 00:00:35,890
+Three quick facts.
+
+12
+00:00:35,890 --> 00:00:39,872
+Toxicity: thallium and many of its compounds are highly toxic.
+
+13
+00:00:39,872 --> 00:00:45,139
+Optics: some thallium-containing crystals are used in specialized optical devices.
+
+14
+00:00:45,139 --> 00:00:48,736
+Spectrum: a green spectral line helps identify thallium.
+
+15
+00:00:48,736 --> 00:00:51,691
+Like and subscribe for the next element: Lead!
+

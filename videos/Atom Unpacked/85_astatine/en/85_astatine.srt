@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,067
+Astatine, symbol At, is element number 85.
+
+2
+00:00:03,067 --> 00:00:06,625
+The name comes from Greek “astatos”, meaning unstable.
+
+3
+00:00:07,400 --> 00:00:09,702
+Inside a astatine atom.
+
+4
+00:00:09,702 --> 00:00:13,605
+85 protons, 125 neutrons, 85 electrons.
+
+5
+00:00:14,367 --> 00:00:19,771
+On the periodic table, Astatine sits in group 17, period 6.
+
+6
+00:00:19,771 --> 00:00:21,511
+group 17, period 6.
+
+7
+00:00:22,267 --> 00:00:23,346
+Chemical bonding.
+
+8
+00:00:23,346 --> 00:00:25,060
+no confirmed bulk compound.
+
+9
+00:00:27,467 --> 00:00:28,270
+The reaction.
+
+10
+00:00:28,270 --> 00:00:30,802
+chemistry remains experimentally limited.
+
+11
+00:00:33,067 --> 00:00:34,344
+Three quick facts.
+
+12
+00:00:34,344 --> 00:00:37,040
+Halogen: is in group 17, below iodine.
+
+13
+00:00:37,040 --> 00:00:42,859
+Radioactive: all astatine isotopes are radioactive; At-210 is a reference nuclide.
+
+14
+00:00:42,859 --> 00:00:49,174
+Chemistry: its chemical forms are studied at tracer scale, not as an ordinary bulk metal.
+
+15
+00:00:49,174 --> 00:00:52,510
+Like and subscribe for the next element: Radon!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,019
+Radon, symbol Rn, is element number 86.
+
+2
+00:00:03,019 --> 00:00:07,759
+The name radon is linked to radium; it was first called “emanation”.
+
+3
+00:00:08,533 --> 00:00:10,614
+Inside a radon atom.
+
+4
+00:00:10,614 --> 00:00:14,673
+86 protons, 136 neutrons, 86 electrons.
+
+5
+00:00:15,433 --> 00:00:20,711
+On the periodic table, Radon sits in group 18, period 6.
+
+6
+00:00:20,711 --> 00:00:22,502
+group 18, period 6.
+
+7
+00:00:23,267 --> 00:00:24,465
+Chemical bonding.
+
+8
+00:00:24,465 --> 00:00:26,017
+forms radon đifluorua.
+
+9
+00:00:28,467 --> 00:00:29,327
+The reaction.
+
+10
+00:00:29,327 --> 00:00:34,490
++ radon can form a fluoride under controlled conditions; radon is radioactive.
+
+11
+00:00:35,267 --> 00:00:36,560
+Three quick facts.
+
+12
+00:00:36,560 --> 00:00:42,595
+Natural source: radon is produced in radioactive decay chains of uranium and radium.
+
+13
+00:00:42,595 --> 00:00:48,775
+Buildings: radon can accumulate indoors and pose a health risk at high concentrations.
+
+14
+00:00:48,775 --> 00:00:52,655
+Radioactive: Rn-222 has a half-life of about 3.8 days.
+
+15
+00:00:52,655 --> 00:00:56,247
+Like and subscribe for the next element: Francium!
+

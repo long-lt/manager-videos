@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,253
+Hafnium, symbol Hf, is element number 72.
+
+2
+00:00:03,253 --> 00:00:06,997
+Named after “Hafnia”, the Latin name for Copenhagen.
+
+3
+00:00:07,767 --> 00:00:09,884
+Inside a hafnium atom.
+
+4
+00:00:09,884 --> 00:00:13,637
+72 protons, 108 neutrons, 72 electrons.
+
+5
+00:00:14,400 --> 00:00:19,351
+On the periodic table, Hafnium sits in group 4, period 6.
+
+6
+00:00:19,351 --> 00:00:20,915
+group 4, period 6.
+
+7
+00:00:21,667 --> 00:00:22,871
+Chemical bonding.
+
+8
+00:00:22,871 --> 00:00:24,218
+forms hafni đioxit.
+
+9
+00:00:26,867 --> 00:00:27,735
+The reaction.
+
+10
+00:00:27,735 --> 00:00:31,210
++ hafnium forms a stable oxide layer on its surface.
+
+11
+00:00:32,467 --> 00:00:33,643
+Three quick facts.
+
+12
+00:00:33,643 --> 00:00:39,393
+Reactor control: hafnium absorbs neutrons well and is used in some reactor control rods.
+
+13
+00:00:39,393 --> 00:00:44,229
+Microelectronics: HfO₂ is a high-k dielectric in semiconductor technology.
+
+14
+00:00:44,229 --> 00:00:48,803
+Corrosion: hafnium resists corrosion through a protective oxide layer.
+
+15
+00:00:48,803 --> 00:00:52,070
+Like and subscribe for the next element: Tantalum!
+

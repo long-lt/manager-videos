@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,701
+Hafni, ký hiệu Hf, là nguyên tố số 72.
+
+2
+00:00:03,701 --> 00:00:07,819
+Tên lấy từ “Hafnia”, tên Latin của Copenhagen.
+
+3
+00:00:08,600 --> 00:00:11,138
+Cấu tạo nguyên tử Hafni.
+
+4
+00:00:11,138 --> 00:00:14,838
+72 proton, 108 nơtron, 72 electron.
+
+5
+00:00:15,600 --> 00:00:19,800
+Trong bảng tuần hoàn, Hafni ở nhóm 4, chu kỳ 6.
+
+6
+00:00:19,800 --> 00:00:21,855
+thuộc nhóm 4, chu kỳ 6.
+
+7
+00:00:22,633 --> 00:00:23,975
+Liên kết hoá học.
+
+8
+00:00:23,975 --> 00:00:26,027
+tạo hợp chất hafni đioxit.
+
+9
+00:00:27,833 --> 00:00:28,582
+Phản ứng.
+
+10
+00:00:28,582 --> 00:00:31,661
++ hafni tạo lớp oxit bền trên bề mặt.
+
+11
+00:00:33,433 --> 00:00:34,628
+Ba sự thật thú vị.
+
+12
+00:00:34,628 --> 00:00:40,799
+Điều khiển lò: hafni hấp thụ nơtron tốt, được dùng trong một số thanh điều khiển lò phản ứng.
+
+13
+00:00:40,799 --> 00:00:45,377
+Vi điện tử: HfO₂ là vật liệu điện môi high-k trong công nghệ bán dẫn.
+
+14
+00:00:45,377 --> 00:00:49,955
+Chống ăn mòn: hafni có khả năng chống ăn mòn tốt nhờ lớp oxit bảo vệ.
+
+15
+00:00:49,955 --> 00:00:54,600
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Tantali!
+

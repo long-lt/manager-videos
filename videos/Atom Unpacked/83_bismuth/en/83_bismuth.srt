@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,840
+Bismuth, symbol Bi, is element number 83.
+
+2
+00:00:02,840 --> 00:00:07,920
+The name has a historical link to German “Wismut”; its deeper origin is uncertain.
+
+3
+00:00:08,700 --> 00:00:10,887
+Inside a bismuth atom.
+
+4
+00:00:10,887 --> 00:00:14,765
+83 protons, 126 neutrons, 83 electrons.
+
+5
+00:00:15,533 --> 00:00:20,787
+On the periodic table, Bismuth sits in group 15, period 6.
+
+6
+00:00:20,787 --> 00:00:22,507
+group 15, period 6.
+
+7
+00:00:23,267 --> 00:00:24,394
+Chemical bonding.
+
+8
+00:00:24,394 --> 00:00:25,919
+forms bitmut(iii) oxit.
+
+9
+00:00:28,467 --> 00:00:29,363
+The reaction.
+
+10
+00:00:29,363 --> 00:00:32,739
++ bismuth forms bismuth(III) oxide when oxidized.
+
+11
+00:00:34,067 --> 00:00:35,225
+Three quick facts.
+
+12
+00:00:35,225 --> 00:00:41,208
+Lower toxicity: bismuth is generally considered less toxic than lead in many comparable uses.
+
+13
+00:00:41,208 --> 00:00:45,712
+Cosmetics: bismuth oxychloride gives a pearly sheen in some cosmetics.
+
+14
+00:00:45,712 --> 00:00:49,830
+Alloys: some bismuth alloys melt at relatively low temperatures.
+
+15
+00:00:49,830 --> 00:00:53,047
+Like and subscribe for the next element: Polonium!
+

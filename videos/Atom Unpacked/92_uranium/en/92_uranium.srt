@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,065
+Uranium, symbol U, is element number 92.
+
+2
+00:00:03,065 --> 00:00:05,139
+Named after the planet Uranus.
+
+3
+00:00:05,900 --> 00:00:08,066
+Inside a uranium atom.
+
+4
+00:00:08,066 --> 00:00:11,905
+92 protons, 146 neutrons, 92 electrons.
+
+5
+00:00:12,667 --> 00:00:17,074
+On the periodic table, Uranium sits in group 3, period 7.
+
+6
+00:00:17,074 --> 00:00:19,625
+in the actinide series, period 7.
+
+7
+00:00:20,400 --> 00:00:21,638
+Chemical bonding.
+
+8
+00:00:21,638 --> 00:00:23,021
+forms urani đioxit.
+
+9
+00:00:25,600 --> 00:00:26,447
+The reaction.
+
+10
+00:00:26,447 --> 00:00:33,423
++ uranium forms uranium dioxide; handling requires controls because it is radioactive and chemically toxic.
+
+11
+00:00:34,200 --> 00:00:35,525
+Three quick facts.
+
+12
+00:00:35,525 --> 00:00:40,309
+Nuclear fuel: U-235 can sustain a nuclear fission chain reaction.
+
+13
+00:00:40,309 --> 00:00:45,313
+Geochronology: uranium isotope ratios are used in geological dating.
+
+14
+00:00:45,313 --> 00:00:51,201
+Isotopes: natural uranium consists mainly of U-238 with a small amount of U-235.
+
+15
+00:00:51,201 --> 00:00:54,955
+Like and subscribe for the next element: Neptunium!
+

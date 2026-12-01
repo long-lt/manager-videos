@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,938
+Gold, symbol Au, is element number 79.
+
+2
+00:00:02,938 --> 00:00:06,270
+The symbol Au comes from the Latin name “aurum”.
+
+3
+00:00:07,033 --> 00:00:09,018
+Inside a gold atom.
+
+4
+00:00:09,018 --> 00:00:13,091
+79 protons, 118 neutrons, 79 electrons.
+
+5
+00:00:13,867 --> 00:00:18,631
+On the periodic table, Gold sits in group 11, period 6.
+
+6
+00:00:18,631 --> 00:00:20,276
+group 11, period 6.
+
+7
+00:00:21,033 --> 00:00:22,155
+Chemical bonding.
+
+8
+00:00:22,155 --> 00:00:23,673
+forms vàng(iii) clorua.
+
+9
+00:00:26,233 --> 00:00:27,022
+The reaction.
+
+10
+00:00:27,022 --> 00:00:31,938
++ gold reacts with chlorine under suitable conditions to form gold(III) chloride.
+
+11
+00:00:32,700 --> 00:00:33,852
+Three quick facts.
+
+12
+00:00:33,852 --> 00:00:38,585
+Low reactivity: gold resists oxidation in air and does not rust like iron.
+
+13
+00:00:38,585 --> 00:00:43,895
+Electronics: used in electronic contacts for conductivity and corrosion resistance.
+
+14
+00:00:43,895 --> 00:00:48,757
+History: gold has been used for currency and jewelry for thousands of years.
+
+15
+00:00:48,757 --> 00:00:51,892
+Like and subscribe for the next element: Mercury!
+

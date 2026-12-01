@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,240
+Actinium, symbol Ac, is element number 89.
+
+2
+00:00:03,240 --> 00:00:06,670
+The name comes from Greek “aktinos”, meaning ray.
+
+3
+00:00:07,433 --> 00:00:09,716
+Inside a actinium atom.
+
+4
+00:00:09,716 --> 00:00:13,587
+89 protons, 138 neutrons, 89 electrons.
+
+5
+00:00:14,367 --> 00:00:18,825
+On the periodic table, Actinium sits in group 3, period 7.
+
+6
+00:00:18,825 --> 00:00:21,362
+in the actinide series, period 7.
+
+7
+00:00:22,133 --> 00:00:23,218
+Chemical bonding.
+
+8
+00:00:23,218 --> 00:00:24,686
+forms actini(iii) oxit.
+
+9
+00:00:27,333 --> 00:00:28,265
+The reaction.
+
+10
+00:00:28,265 --> 00:00:34,430
++ actinium forms actinium oxide on oxidation; handling requires radiological controls.
+
+11
+00:00:35,200 --> 00:00:36,559
+Three quick facts.
+
+12
+00:00:36,559 --> 00:00:40,560
+Radioactive: Ac-227 is a commonly referenced isotope.
+
+13
+00:00:40,560 --> 00:00:45,089
+Alpha therapy: Ac-225 is studied for targeted alpha therapy.
+
+14
+00:00:45,089 --> 00:00:49,619
+Actinides: starts the actinide series in the periodic table.
+
+15
+00:00:49,619 --> 00:00:53,318
+Like and subscribe for the next element: Thorium!
+

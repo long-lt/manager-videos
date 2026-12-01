@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,114
+Molybdenum, symbol Mo, is element number 42.
+
+2
+00:00:03,114 --> 00:00:06,952
+The name comes from the Greek word “molybdos”, meaning lead.
+
+3
+00:00:07,733 --> 00:00:09,909
+Inside a molybdenum atom.
+
+4
+00:00:09,909 --> 00:00:13,216
+42 protons, 56 neutrons, 42 electrons.
+
+5
+00:00:13,967 --> 00:00:18,521
+On the periodic table, Molybdenum sits in group 6, period 5.
+
+6
+00:00:18,521 --> 00:00:20,419
+Top of group 6, period 5.
+
+7
+00:00:21,200 --> 00:00:22,410
+Chemical bonding.
+
+8
+00:00:22,410 --> 00:00:26,964
+Molybdenum forms molybdenum trioxide MoO₃ when heated in oxygen.
+
+9
+00:00:27,733 --> 00:00:28,620
+The reaction.
+
+10
+00:00:28,620 --> 00:00:31,348
+Oxidation forms an oxide on the surface.
+
+11
+00:00:33,333 --> 00:00:34,742
+Three quick facts.
+
+12
+00:00:34,742 --> 00:00:39,827
+Alloy steel: improves strength and hardness at high temperatures.
+
+13
+00:00:39,827 --> 00:00:42,566
+Melting point: ≈2,623°C, very high.
+
+14
+00:00:42,566 --> 00:00:46,008
+Enzymes: present in some biological enzymes.
+
+15
+00:00:46,008 --> 00:00:50,077
+Like and subscribe for the next element: Technetium!
+

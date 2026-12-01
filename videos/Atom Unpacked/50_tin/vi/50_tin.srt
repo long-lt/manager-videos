@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,448
+Thiếc, ký hiệu Sn, là nguyên tố số 50.
+
+2
+00:00:03,448 --> 00:00:07,093
+Ký hiệu Sn bắt nguồn từ tên Latin “stannum”.
+
+3
+00:00:07,867 --> 00:00:10,063
+Cấu tạo nguyên tử Thiếc.
+
+4
+00:00:10,063 --> 00:00:13,173
+50 proton, 70 nơtron, 50 electron.
+
+5
+00:00:13,933 --> 00:00:18,072
+Trong bảng tuần hoàn, Thiếc ở nhóm 14, chu kỳ 5.
+
+6
+00:00:18,072 --> 00:00:20,400
+Đứng đầu nhóm 14, chu kỳ 5.
+
+7
+00:00:21,167 --> 00:00:22,426
+Liên kết hoá học.
+
+8
+00:00:22,426 --> 00:00:26,054
+Thiếc tạo thiếc đioxit SnO₂ khi phản ứng với oxi.
+
+9
+00:00:26,833 --> 00:00:27,424
+Phản ứng.
+
+10
+00:00:27,424 --> 00:00:30,902
+Thiếc được dùng để tráng thép và chế tạo hợp kim hàn.
+
+11
+00:00:32,433 --> 00:00:33,613
+Ba sự thật thú vị.
+
+12
+00:00:33,613 --> 00:00:37,808
+Mạ thiếc: lớp thiếc bảo vệ thép trong một số loại hộp thực phẩm.
+
+13
+00:00:37,808 --> 00:00:41,806
+Hợp kim đồng: thiếc kết hợp với đồng tạo đồng thiếc (bronze).
+
+14
+00:00:41,806 --> 00:00:45,673
+Thiếc hàn: nhiều hợp kim thiếc được dùng trong hàn điện tử.
+
+15
+00:00:45,673 --> 00:00:50,261
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Antimon!
+

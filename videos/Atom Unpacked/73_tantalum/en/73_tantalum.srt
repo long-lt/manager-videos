@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,201
+Tantalum, symbol Ta, is element number 73.
+
+2
+00:00:03,201 --> 00:00:06,101
+Named after Tantalus from Greek mythology.
+
+3
+00:00:06,867 --> 00:00:09,123
+Inside a tantalum atom.
+
+4
+00:00:09,123 --> 00:00:12,950
+73 protons, 108 neutrons, 73 electrons.
+
+5
+00:00:13,733 --> 00:00:18,634
+On the periodic table, Tantalum sits in group 5, period 6.
+
+6
+00:00:18,634 --> 00:00:20,155
+group 5, period 6.
+
+7
+00:00:20,933 --> 00:00:22,105
+Chemical bonding.
+
+8
+00:00:22,105 --> 00:00:23,828
+forms tantali penta oxit.
+
+9
+00:00:26,133 --> 00:00:27,121
+The reaction.
+
+10
+00:00:27,121 --> 00:00:31,147
++ tantalum forms a stable Ta₂O₅ layer on its surface.
+
+11
+00:00:31,900 --> 00:00:33,108
+Three quick facts.
+
+12
+00:00:33,108 --> 00:00:36,933
+Capacitors: tantalum is used in small, stable capacitors.
+
+13
+00:00:36,933 --> 00:00:41,630
+Biomedical: its biocompatibility allows tantalum use in some implants.
+
+14
+00:00:41,630 --> 00:00:44,851
+High temperature: has a very high melting point.
+
+15
+00:00:44,851 --> 00:00:48,206
+Like and subscribe for the next element: Tungsten!
+

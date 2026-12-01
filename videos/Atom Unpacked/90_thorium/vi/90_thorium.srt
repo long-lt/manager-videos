@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,039
+Thori, ký hiệu Th, là nguyên tố số 90.
+
+2
+00:00:03,039 --> 00:00:07,148
+Tên được đặt theo Thor, thần sấm trong thần thoại Bắc Âu.
+
+3
+00:00:07,900 --> 00:00:10,277
+Cấu tạo nguyên tử Thori.
+
+4
+00:00:10,277 --> 00:00:13,744
+90 proton, 142 nơtron, 90 electron.
+
+5
+00:00:14,500 --> 00:00:18,513
+Trong bảng tuần hoàn, Thori ở nhóm 3, chu kỳ 7.
+
+6
+00:00:18,513 --> 00:00:20,989
+thuộc dãy actinide, chu kỳ 7.
+
+7
+00:00:21,767 --> 00:00:23,071
+Liên kết hoá học.
+
+8
+00:00:23,071 --> 00:00:25,065
+tạo hợp chất thori đioxit.
+
+9
+00:00:26,967 --> 00:00:27,756
+Phản ứng.
+
+10
+00:00:27,756 --> 00:00:31,614
++ thori tạo thori đioxit bền khi bị oxi hóa.
+
+11
+00:00:32,567 --> 00:00:33,879
+Ba sự thật thú vị.
+
+12
+00:00:33,879 --> 00:00:40,733
+Nhiên liệu hạt nhân: Th-232 có thể chuyển hóa thành U-233 trong chu trình nhiên liệu hạt nhân.
+
+13
+00:00:40,733 --> 00:00:44,816
+Vật liệu chịu nhiệt: ThO₂ có nhiệt độ nóng chảy rất cao.
+
+14
+00:00:44,816 --> 00:00:49,920
+Phóng xạ: thori tự nhiên chủ yếu là Th-232, đồng vị phóng xạ sống lâu.
+
+15
+00:00:49,920 --> 00:00:55,243
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Protactini!
+

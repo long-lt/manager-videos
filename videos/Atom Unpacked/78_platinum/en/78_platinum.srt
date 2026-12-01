@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,111
+Platinum, symbol Pt, is element number 78.
+
+2
+00:00:03,111 --> 00:00:07,195
+The name comes from Spanish “platina”, meaning little silver.
+
+3
+00:00:07,967 --> 00:00:10,278
+Inside a platinum atom.
+
+4
+00:00:10,278 --> 00:00:14,196
+78 protons, 117 neutrons, 78 electrons.
+
+5
+00:00:14,967 --> 00:00:19,859
+On the periodic table, Platinum sits in group 10, period 6.
+
+6
+00:00:19,859 --> 00:00:21,434
+group 10, period 6.
+
+7
+00:00:22,200 --> 00:00:23,317
+Chemical bonding.
+
+8
+00:00:23,317 --> 00:00:24,895
+forms platin(ii) clorua.
+
+9
+00:00:27,400 --> 00:00:28,177
+The reaction.
+
+10
+00:00:28,177 --> 00:00:33,851
++ platinum can form platinum(II) chloride when reacted with chlorine under suitable conditions.
+
+11
+00:00:34,633 --> 00:00:35,751
+Three quick facts.
+
+12
+00:00:35,751 --> 00:00:41,399
+Catalytic converters: platinum is an important catalyst in automotive catalytic converters.
+
+13
+00:00:41,399 --> 00:00:45,744
+Jewelry: platinum is used in jewelry for its durability and inertness.
+
+14
+00:00:45,744 --> 00:00:50,648
+Medicine: some chemotherapy drugs contain platinum compounds such as cisplatin.
+
+15
+00:00:50,648 --> 00:00:53,503
+Like and subscribe for the next element: Gold!
+

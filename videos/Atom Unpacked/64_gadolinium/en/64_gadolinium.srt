@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,550
+Gadolinium, symbol Gd, is element number 64.
+
+2
+00:00:03,550 --> 00:00:06,505
+Named in honor of chemist Johan Gadolin.
+
+3
+00:00:07,267 --> 00:00:09,676
+Inside a gadolinium atom.
+
+4
+00:00:09,676 --> 00:00:13,339
+64 protons, 94 neutrons, 64 electrons.
+
+5
+00:00:14,100 --> 00:00:18,715
+On the periodic table, Gadolinium sits in group 3, period 6.
+
+6
+00:00:18,715 --> 00:00:21,408
+in the lanthanide series, period 6.
+
+7
+00:00:22,167 --> 00:00:23,350
+Chemical bonding.
+
+8
+00:00:23,350 --> 00:00:24,743
+forms gadolini oxit.
+
+9
+00:00:27,367 --> 00:00:28,333
+The reaction.
+
+10
+00:00:28,333 --> 00:00:31,828
++ gadolinium oxidizes to form gadolinium oxide.
+
+11
+00:00:32,967 --> 00:00:34,248
+Three quick facts.
+
+12
+00:00:34,248 --> 00:00:38,948
+Mri: some MRI contrast agents contain gadolinium in chelated form.
+
+13
+00:00:38,948 --> 00:00:45,927
+Magnetism: gadolinium is strongly paramagnetic; the metal has a Curie point near room temperature.
+
+14
+00:00:45,927 --> 00:00:50,983
+Neutron capture: Gd-157 is an exceptionally effective neutron absorber.
+
+15
+00:00:50,983 --> 00:00:54,472
+Like and subscribe for the next element: Terbium!
+

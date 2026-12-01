@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,152
+Tungsten, symbol W, is element number 74.
+
+2
+00:00:03,152 --> 00:00:07,883
+The symbol W comes from “wolfram”; tungsten refers to “heavy stone”.
+
+3
+00:00:08,633 --> 00:00:10,845
+Inside a tungsten atom.
+
+4
+00:00:10,845 --> 00:00:14,594
+74 protons, 110 neutrons, 74 electrons.
+
+5
+00:00:15,367 --> 00:00:19,909
+On the periodic table, Tungsten sits in group 6, period 6.
+
+6
+00:00:19,909 --> 00:00:21,319
+group 6, period 6.
+
+7
+00:00:22,100 --> 00:00:23,244
+Chemical bonding.
+
+8
+00:00:23,244 --> 00:00:24,726
+forms vonfram trioxit.
+
+9
+00:00:27,300 --> 00:00:28,168
+The reaction.
+
+10
+00:00:28,168 --> 00:00:30,973
++ tungsten oxidizes when heated in oxygen.
+
+11
+00:00:32,900 --> 00:00:33,981
+Three quick facts.
+
+12
+00:00:33,981 --> 00:00:39,745
+Filaments: tungsten has an extremely high melting point and was used for incandescent filaments.
+
+13
+00:00:39,745 --> 00:00:44,669
+Cutting tools: tungsten carbide is very hard and used in drills and cutting tools.
+
+14
+00:00:44,669 --> 00:00:50,313
+Radiation shielding: its high density makes tungsten useful in some radiation-shielding parts.
+
+15
+00:00:50,313 --> 00:00:53,255
+Like and subscribe for the next element: Rhenium!
+

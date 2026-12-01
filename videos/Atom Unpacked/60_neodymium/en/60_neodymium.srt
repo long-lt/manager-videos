@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,264
+Neodymium, symbol Nd, is element number 60.
+
+2
+00:00:03,264 --> 00:00:06,916
+The name comes from “neos didymos”, meaning new twin.
+
+3
+00:00:07,667 --> 00:00:09,866
+Inside a neodymium atom.
+
+4
+00:00:09,866 --> 00:00:13,349
+60 protons, 82 neutrons, 60 electrons.
+
+5
+00:00:14,100 --> 00:00:18,760
+On the periodic table, Neodymium sits in group 3, period 6.
+
+6
+00:00:18,760 --> 00:00:21,525
+in the lanthanide series, period 6.
+
+7
+00:00:22,300 --> 00:00:23,494
+Chemical bonding.
+
+8
+00:00:23,494 --> 00:00:24,828
+forms neodymi oxit.
+
+9
+00:00:27,500 --> 00:00:28,517
+The reaction.
+
+10
+00:00:28,517 --> 00:00:32,039
++ neodymium oxidizes to form neodymium oxide.
+
+11
+00:00:33,100 --> 00:00:34,369
+Three quick facts.
+
+12
+00:00:34,369 --> 00:00:39,165
+Rare-earth magnets: Nd-Fe-B magnets are very strong and widely used.
+
+13
+00:00:39,165 --> 00:00:43,607
+Motors: neodymium magnets are used in many motors and speakers.
+
+14
+00:00:43,607 --> 00:00:47,838
+Lasers: Nd:YAG is the active crystal in a widely used laser.
+
+15
+00:00:47,838 --> 00:00:51,505
+Like and subscribe for the next element: Promethium!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,597
+Francium, symbol Fr, is element number 87.
+
+2
+00:00:03,597 --> 00:00:05,088
+Named after France.
+
+3
+00:00:05,867 --> 00:00:08,212
+Inside a francium atom.
+
+4
+00:00:08,212 --> 00:00:12,190
+87 protons, 136 neutrons, 87 electrons.
+
+5
+00:00:12,967 --> 00:00:17,659
+On the periodic table, Francium sits in group 1, period 7.
+
+6
+00:00:17,659 --> 00:00:19,115
+group 1, period 7.
+
+7
+00:00:19,867 --> 00:00:20,946
+Chemical bonding.
+
+8
+00:00:20,946 --> 00:00:22,660
+no confirmed bulk compound.
+
+9
+00:00:25,067 --> 00:00:25,870
+The reaction.
+
+10
+00:00:25,870 --> 00:00:28,402
+chemistry remains experimentally limited.
+
+11
+00:00:30,667 --> 00:00:31,961
+Three quick facts.
+
+12
+00:00:31,961 --> 00:00:36,491
+Group 1: predicted to behave as a highly reactive alkali metal.
+
+13
+00:00:36,491 --> 00:00:41,309
+Radioactive: has no stable isotopes; Fr-223 is a reference nuclide.
+
+14
+00:00:41,309 --> 00:00:46,558
+Rare: occurs naturally only in trace amounts in radioactive decay chains.
+
+15
+00:00:46,558 --> 00:00:50,010
+Like and subscribe for the next element: Radium!
+

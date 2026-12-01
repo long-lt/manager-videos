@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,167
+Terbium, symbol Tb, is element number 65.
+
+2
+00:00:03,167 --> 00:00:06,313
+Named after the village of Ytterby in Sweden.
+
+3
+00:00:07,067 --> 00:00:09,255
+Inside a terbium atom.
+
+4
+00:00:09,255 --> 00:00:13,035
+65 protons, 94 neutrons, 65 electrons.
+
+5
+00:00:13,800 --> 00:00:18,161
+On the periodic table, Terbium sits in group 3, period 6.
+
+6
+00:00:18,161 --> 00:00:20,838
+in the lanthanide series, period 6.
+
+7
+00:00:21,600 --> 00:00:22,827
+Chemical bonding.
+
+8
+00:00:22,827 --> 00:00:24,054
+forms terbi oxit.
+
+9
+00:00:26,800 --> 00:00:27,849
+The reaction.
+
+10
+00:00:27,849 --> 00:00:31,884
++ heating in oxygen can produce mixed oxide Tb₄O₇.
+
+11
+00:00:32,667 --> 00:00:33,848
+Three quick facts.
+
+12
+00:00:33,848 --> 00:00:37,655
+Green phosphor: Tb³⁺ produces green emission in phosphors.
+
+13
+00:00:37,655 --> 00:00:41,199
+Displays: used in some displays and optical materials.
+
+14
+00:00:41,199 --> 00:00:46,122
+Magnetostriction: terbium alloys can be used in magnetostrictive materials.
+
+15
+00:00:46,122 --> 00:00:49,535
+Like and subscribe for the next element: Dysprosium!
+

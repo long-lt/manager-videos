@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,154
+Bạc, ký hiệu Ag, là nguyên tố số 47.
+
+2
+00:00:03,154 --> 00:00:07,831
+Ký hiệu Ag bắt nguồn từ tên Latin “argentum”, nghĩa là bạc.
+
+3
+00:00:08,600 --> 00:00:10,793
+Cấu tạo nguyên tử Bạc.
+
+4
+00:00:10,793 --> 00:00:14,182
+47 proton, 60 nơtron, 47 electron.
+
+5
+00:00:14,933 --> 00:00:18,858
+Trong bảng tuần hoàn, Bạc ở nhóm 11, chu kỳ 5.
+
+6
+00:00:18,858 --> 00:00:21,162
+Đứng đầu nhóm 11, chu kỳ 5.
+
+7
+00:00:21,933 --> 00:00:23,099
+Liên kết hoá học.
+
+8
+00:00:23,099 --> 00:00:27,693
+Bạc tạo bạc sunfua Ag₂S khi bị xỉn màu bởi hợp chất chứa lưu huỳnh.
+
+9
+00:00:28,467 --> 00:00:29,127
+Phản ứng.
+
+10
+00:00:29,127 --> 00:00:31,623
+Bạc dẫn điện và dẫn nhiệt rất tốt.
+
+11
+00:00:34,067 --> 00:00:35,366
+Ba sự thật thú vị.
+
+12
+00:00:35,366 --> 00:00:39,192
+Dẫn điện: có độ dẫn điện cao nhất trong các kim loại.
+
+13
+00:00:39,192 --> 00:00:42,657
+Trang sức: dùng làm đồ trang sức và đồ dùng bạc.
+
+14
+00:00:42,657 --> 00:00:45,688
+Xỉn màu: bề mặt có thể chuyển đen do Ag₂S.
+
+15
+00:00:45,688 --> 00:00:50,597
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Cadmi!
+

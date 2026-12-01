@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,305
+Actini, ký hiệu Ac, là nguyên tố số 89.
+
+2
+00:00:03,305 --> 00:00:07,466
+Tên bắt nguồn từ tiếng Hy Lạp “aktinos”, nghĩa là tia.
+
+3
+00:00:08,233 --> 00:00:10,963
+Cấu tạo nguyên tử Actini.
+
+4
+00:00:10,963 --> 00:00:14,785
+89 proton, 138 nơtron, 89 electron.
+
+5
+00:00:15,567 --> 00:00:19,689
+Trong bảng tuần hoàn, Actini ở nhóm 3, chu kỳ 7.
+
+6
+00:00:19,689 --> 00:00:22,180
+thuộc dãy actinide, chu kỳ 7.
+
+7
+00:00:22,933 --> 00:00:24,185
+Liên kết hoá học.
+
+8
+00:00:24,185 --> 00:00:26,395
+tạo hợp chất actini(iii) oxit.
+
+9
+00:00:28,133 --> 00:00:28,799
+Phản ứng.
+
+10
+00:00:28,799 --> 00:00:34,490
++ actini tạo actini oxit khi bị oxi hóa; chỉ thao tác với kiểm soát phóng xạ.
+
+11
+00:00:35,267 --> 00:00:36,595
+Ba sự thật thú vị.
+
+12
+00:00:36,595 --> 00:00:41,171
+Phóng xạ: Ac-227 là đồng vị phổ biến được dùng làm tham chiếu.
+
+13
+00:00:41,171 --> 00:00:46,190
+Nguồn alpha: Ac-225 được nghiên cứu trong liệu pháp alpha nhắm đích.
+
+14
+00:00:46,190 --> 00:00:50,249
+Dãy actinide: mở đầu dãy actinide trong bảng tuần hoàn.
+
+15
+00:00:50,249 --> 00:00:55,268
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Thori!
+

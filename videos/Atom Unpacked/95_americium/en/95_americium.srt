@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,719
+Americium, symbol Am, is element number 95.
+
+2
+00:00:03,719 --> 00:00:05,707
+Named after the Americas.
+
+3
+00:00:06,467 --> 00:00:08,893
+Inside a americium atom.
+
+4
+00:00:08,893 --> 00:00:12,836
+95 protons, 148 neutrons, 95 electrons.
+
+5
+00:00:13,600 --> 00:00:18,199
+On the periodic table, Americium sits in group 3, period 7.
+
+6
+00:00:18,199 --> 00:00:20,772
+in the actinide series, period 7.
+
+7
+00:00:21,533 --> 00:00:22,725
+Chemical bonding.
+
+8
+00:00:22,725 --> 00:00:24,197
+forms americi đioxit.
+
+9
+00:00:26,733 --> 00:00:27,715
+The reaction.
+
+10
+00:00:27,715 --> 00:00:31,493
++ americium forms americium dioxide when oxidized.
+
+11
+00:00:32,333 --> 00:00:33,689
+Three quick facts.
+
+12
+00:00:33,689 --> 00:00:38,735
+Smoke detectors: Am-241 is used in many ionization smoke detectors.
+
+13
+00:00:38,735 --> 00:00:44,836
+Radioactive: Am-241 emits alpha particles and has a half-life of about 432 years.
+
+14
+00:00:44,836 --> 00:00:50,937
+Neutron sources: some Am-Be sources provide neutrons for specialized instruments.
+
+15
+00:00:50,937 --> 00:00:54,552
+Like and subscribe for the next element: Curium!
+

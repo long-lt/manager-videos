@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,493
+Americi, ký hiệu Am, là nguyên tố số 95.
+
+2
+00:00:03,493 --> 00:00:06,767
+Tên được đặt theo châu Mỹ (the Americas).
+
+3
+00:00:07,533 --> 00:00:10,313
+Cấu tạo nguyên tử Americi.
+
+4
+00:00:10,313 --> 00:00:14,055
+95 proton, 148 nơtron, 95 electron.
+
+5
+00:00:14,833 --> 00:00:19,117
+Trong bảng tuần hoàn, Americi ở nhóm 3, chu kỳ 7.
+
+6
+00:00:19,117 --> 00:00:21,653
+thuộc dãy actinide, chu kỳ 7.
+
+7
+00:00:22,433 --> 00:00:23,796
+Liên kết hoá học.
+
+8
+00:00:23,796 --> 00:00:26,039
+tạo hợp chất americi đioxit.
+
+9
+00:00:27,633 --> 00:00:28,456
+Phản ứng.
+
+10
+00:00:28,456 --> 00:00:32,479
++ americi tạo americi đioxit khi bị oxi hóa.
+
+11
+00:00:33,233 --> 00:00:34,588
+Ba sự thật thú vị.
+
+12
+00:00:34,588 --> 00:00:39,403
+Đầu báo khói: Am-241 được dùng trong nhiều đầu báo khói ion hóa.
+
+13
+00:00:39,403 --> 00:00:44,444
+Phóng xạ: Am-241 phát hạt alpha và có chu kỳ bán rã khoảng 432 năm.
+
+14
+00:00:44,444 --> 00:00:49,861
+Nguồn nơtron: một số nguồn Am-Be tạo nơtron cho thiết bị đo chuyên dụng.
+
+15
+00:00:49,861 --> 00:00:54,902
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Curi!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,516
+Europi, ký hiệu Eu, là nguyên tố số 63.
+
+2
+00:00:03,516 --> 00:00:06,403
+Tên được đặt theo châu Âu (Europe).
+
+3
+00:00:07,167 --> 00:00:09,639
+Cấu tạo nguyên tử Europi.
+
+4
+00:00:09,639 --> 00:00:13,002
+63 proton, 90 nơtron, 63 electron.
+
+5
+00:00:13,767 --> 00:00:17,727
+Trong bảng tuần hoàn, Europi ở nhóm 3, chu kỳ 6.
+
+6
+00:00:17,727 --> 00:00:20,284
+thuộc dãy lanthanide, chu kỳ 6.
+
+7
+00:00:21,067 --> 00:00:22,308
+Liên kết hoá học.
+
+8
+00:00:22,308 --> 00:00:24,499
+tạo hợp chất europi(iii) oxit.
+
+9
+00:00:26,267 --> 00:00:27,002
+Phản ứng.
+
+10
+00:00:27,002 --> 00:00:30,350
++ europi bị oxi hóa tạo europi(III) oxit.
+
+11
+00:00:31,867 --> 00:00:33,053
+Ba sự thật thú vị.
+
+12
+00:00:33,053 --> 00:00:37,339
+Màu đỏ: Eu³⁺ tạo phát xạ đỏ trong nhiều phosphor màn hình và đèn.
+
+13
+00:00:37,339 --> 00:00:42,085
+Màu xanh: Eu²⁺ có thể tạo phát xạ xanh trong một số vật liệu phát quang.
+
+14
+00:00:42,085 --> 00:00:47,359
+Tiền euro: một số đặc tính phát quang được dùng để chống làm giả tiền giấy euro.
+
+15
+00:00:47,359 --> 00:00:52,040
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Gadolini!
+

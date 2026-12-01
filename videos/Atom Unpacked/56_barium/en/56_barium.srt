@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,008
+Barium, symbol Ba, is element number 56.
+
+2
+00:00:03,008 --> 00:00:06,326
+The name comes from Greek “barys”, meaning heavy.
+
+3
+00:00:07,100 --> 00:00:09,095
+Inside a barium atom.
+
+4
+00:00:09,095 --> 00:00:12,706
+56 protons, 82 neutrons, 56 electrons.
+
+5
+00:00:13,467 --> 00:00:18,196
+On the periodic table, Barium sits in group 2, period 6.
+
+6
+00:00:18,196 --> 00:00:19,716
+group 2, period 6.
+
+7
+00:00:20,467 --> 00:00:21,627
+Chemical bonding.
+
+8
+00:00:21,627 --> 00:00:22,993
+forms bari hiđroxit.
+
+9
+00:00:25,667 --> 00:00:26,544
+The reaction.
+
+10
+00:00:26,544 --> 00:00:30,928
++ barium reacts with water to form barium hydroxide and hydrogen.
+
+11
+00:00:31,700 --> 00:00:32,987
+Three quick facts.
+
+12
+00:00:32,987 --> 00:00:38,781
+X-ray imaging: BaSO₄ is used as a contrast agent in some digestive-tract imaging.
+
+13
+00:00:38,781 --> 00:00:43,287
+Fireworks: some barium salts produce green colors in fireworks.
+
+14
+00:00:43,287 --> 00:00:49,295
+Toxicity: many water-soluble barium compounds are toxic; BaSO₄ is much less soluble.
+
+15
+00:00:49,295 --> 00:00:52,943
+Like and subscribe for the next element: Lanthanum!
+

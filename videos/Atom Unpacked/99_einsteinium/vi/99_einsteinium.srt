@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,497
+Einsteini, ký hiệu Es, là nguyên tố số 99.
+
+2
+00:00:03,497 --> 00:00:06,618
+Tên vinh danh nhà vật lý Albert Einstein.
+
+3
+00:00:07,400 --> 00:00:10,277
+Cấu tạo nguyên tử Einsteini.
+
+4
+00:00:10,277 --> 00:00:13,873
+99 proton, 153 nơtron, 99 electron.
+
+5
+00:00:14,633 --> 00:00:18,830
+Trong bảng tuần hoàn, Einsteini ở nhóm 3, chu kỳ 7.
+
+6
+00:00:18,830 --> 00:00:21,216
+thuộc dãy actinide, chu kỳ 7.
+
+7
+00:00:21,967 --> 00:00:23,069
+Liên kết hoá học.
+
+8
+00:00:23,069 --> 00:00:26,053
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+9
+00:00:27,167 --> 00:00:27,762
+Phản ứng.
+
+10
+00:00:27,762 --> 00:00:31,068
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+11
+00:00:32,767 --> 00:00:33,992
+Ba sự thật thú vị.
+
+12
+00:00:33,992 --> 00:00:38,823
+Tổng hợp: được nhận diện trong mảnh vụn thử nghiệm nhiệt hạch năm 1952.
+
+13
+00:00:38,823 --> 00:00:43,655
+Đồng vị: Es-252 là đồng vị tham chiếu phổ biến trong dữ liệu nguyên tố.
+
+14
+00:00:43,655 --> 00:00:49,099
+Vi lượng: nghiên cứu hóa học cần thiết bị chuyên biệt và lượng vật chất cực nhỏ.
+
+15
+00:00:49,099 --> 00:00:53,726
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Fermi!
+

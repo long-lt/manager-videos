@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,137
+Technetium, symbol Tc, is element number 43.
+
+2
+00:00:03,137 --> 00:00:07,135
+The name comes from the Greek “technētos”, meaning artificial.
+
+3
+00:00:07,900 --> 00:00:10,395
+Inside a technetium atom.
+
+4
+00:00:10,395 --> 00:00:15,785
+43 protons, 54 neutrons, 43 electrons (isotope Tc-97).
+
+5
+00:00:16,567 --> 00:00:21,331
+On the periodic table, Technetium sits in group 7, period 5.
+
+6
+00:00:21,331 --> 00:00:23,317
+Top of group 7, period 5.
+
+7
+00:00:24,100 --> 00:00:25,250
+Chemical bonding.
+
+8
+00:00:25,250 --> 00:00:29,851
+Technetium forms technetium dioxide TcO₂ when it reacts with oxygen.
+
+9
+00:00:30,633 --> 00:00:31,550
+The reaction.
+
+10
+00:00:31,550 --> 00:00:35,289
+Technetium is radioactive and has no stable isotopes.
+
+11
+00:00:36,233 --> 00:00:37,629
+Three quick facts.
+
+12
+00:00:37,629 --> 00:00:42,512
+Radioactive: has no stable isotopes; reference mass uses Tc-97.
+
+13
+00:00:42,512 --> 00:00:46,775
+Nuclear medicine: Tc-99m is used in diagnostic imaging.
+
+14
+00:00:46,775 --> 00:00:50,573
+History: the first element produced artificially.
+
+15
+00:00:50,573 --> 00:00:54,527
+Like and subscribe for the next element: Ruthenium!
+

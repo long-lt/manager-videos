@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,099
+Polonium, symbol Po, is element number 84.
+
+2
+00:00:03,099 --> 00:00:06,298
+Named after Poland, the homeland of Marie Curie.
+
+3
+00:00:07,067 --> 00:00:09,340
+Inside a polonium atom.
+
+4
+00:00:09,340 --> 00:00:13,196
+84 protons, 125 neutrons, 84 electrons.
+
+5
+00:00:13,967 --> 00:00:19,239
+On the periodic table, Polonium sits in group 16, period 6.
+
+6
+00:00:19,239 --> 00:00:20,936
+group 16, period 6.
+
+7
+00:00:21,700 --> 00:00:22,895
+Chemical bonding.
+
+8
+00:00:22,895 --> 00:00:24,302
+forms poloni đioxit.
+
+9
+00:00:26,900 --> 00:00:27,775
+The reaction.
+
+10
+00:00:27,775 --> 00:00:33,499
++ represents formation of polonium dioxide; the substance is dangerously radioactive.
+
+11
+00:00:34,267 --> 00:00:35,442
+Three quick facts.
+
+12
+00:00:35,442 --> 00:00:40,402
+Radioactive: polonium has no stable isotopes; Po-209 is a reference nuclide.
+
+13
+00:00:40,402 --> 00:00:44,906
+Heat source: some polonium isotopes release heat through alpha decay.
+
+14
+00:00:44,906 --> 00:00:50,323
+Safety: polonium is extremely hazardous if alpha-emitting material enters the body.
+
+15
+00:00:50,323 --> 00:00:53,587
+Like and subscribe for the next element: Astatine!
+

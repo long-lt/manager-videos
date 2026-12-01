@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,324
+Palladium, symbol Pd, is element number 46.
+
+2
+00:00:03,324 --> 00:00:08,036
+Named after the asteroid Pallas, discovered around the same period.
+
+3
+00:00:08,800 --> 00:00:10,942
+Inside a palladium atom.
+
+4
+00:00:10,942 --> 00:00:14,332
+46 protons, 60 neutrons, 46 electrons.
+
+5
+00:00:15,100 --> 00:00:19,772
+On the periodic table, Palladium sits in group 10, period 5.
+
+6
+00:00:19,772 --> 00:00:21,797
+Top of group 10, period 5.
+
+7
+00:00:22,567 --> 00:00:23,588
+Chemical bonding.
+
+8
+00:00:23,588 --> 00:00:28,031
+Palladium forms palladium(II) chloride PdCl₂ when it reacts with chlorine.
+
+9
+00:00:28,800 --> 00:00:29,666
+The reaction.
+
+10
+00:00:29,666 --> 00:00:31,664
+Palladium can absorb hydrogen.
+
+11
+00:00:34,400 --> 00:00:35,569
+Three quick facts.
+
+12
+00:00:35,569 --> 00:00:40,830
+Hydrogen absorption: can absorb large amounts of hydrogen relative to its volume.
+
+13
+00:00:40,830 --> 00:00:44,077
+Catalyst: used in automotive catalytic converters.
+
+14
+00:00:44,077 --> 00:00:46,610
+Alloys: used in some white-gold alloys.
+
+15
+00:00:46,610 --> 00:00:49,728
+Like and subscribe for the next element: Silver!
+

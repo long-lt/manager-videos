@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,431
+Curi, ký hiệu Cm, là nguyên tố số 96.
+
+2
+00:00:03,431 --> 00:00:06,477
+Tên vinh danh Marie và Pierre Curie.
+
+3
+00:00:07,233 --> 00:00:09,732
+Cấu tạo nguyên tử Curi.
+
+4
+00:00:09,732 --> 00:00:13,535
+96 proton, 151 nơtron, 96 electron.
+
+5
+00:00:14,300 --> 00:00:18,280
+Trong bảng tuần hoàn, Curi ở nhóm 3, chu kỳ 7.
+
+6
+00:00:18,280 --> 00:00:20,790
+thuộc dãy actinide, chu kỳ 7.
+
+7
+00:00:21,567 --> 00:00:22,800
+Liên kết hoá học.
+
+8
+00:00:22,800 --> 00:00:24,832
+tạo hợp chất curi(iii) oxit.
+
+9
+00:00:26,767 --> 00:00:27,356
+Phản ứng.
+
+10
+00:00:27,356 --> 00:00:31,876
++ curi có thể tạo curi(III) oxit; cần kiểm soát phóng xạ nghiêm ngặt.
+
+11
+00:00:32,633 --> 00:00:33,846
+Ba sự thật thú vị.
+
+12
+00:00:33,846 --> 00:00:39,237
+Nghiên cứu: curi được dùng làm nguồn hạt alpha trong một số thiết bị nghiên cứu.
+
+13
+00:00:39,237 --> 00:00:44,763
+Không gian: đồng vị curi góp phần tạo nhiệt trong một số nguồn năng lượng đồng vị.
+
+14
+00:00:44,763 --> 00:00:48,334
+Phóng xạ: Cm-244 là một đồng vị có hoạt độ riêng cao.
+
+15
+00:00:48,334 --> 00:00:53,051
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Berkeli!
+

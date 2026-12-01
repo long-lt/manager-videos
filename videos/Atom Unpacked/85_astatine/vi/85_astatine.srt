@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,225
+Astatin, ký hiệu At, là nguyên tố số 85.
+
+2
+00:00:03,225 --> 00:00:07,906
+Tên bắt nguồn từ tiếng Hy Lạp “astatos”, nghĩa là không ổn định.
+
+3
+00:00:08,667 --> 00:00:11,417
+Cấu tạo nguyên tử Astatin.
+
+4
+00:00:11,417 --> 00:00:15,119
+85 proton, 125 nơtron, 85 electron.
+
+5
+00:00:15,900 --> 00:00:20,485
+Trong bảng tuần hoàn, Astatin ở nhóm 17, chu kỳ 6.
+
+6
+00:00:20,485 --> 00:00:22,686
+thuộc nhóm 17, chu kỳ 6.
+
+7
+00:00:23,467 --> 00:00:24,569
+Liên kết hoá học.
+
+8
+00:00:24,569 --> 00:00:27,553
+chưa có hợp chất khối lượng lớn được xác nhận.
+
+9
+00:00:28,667 --> 00:00:29,262
+Phản ứng.
+
+10
+00:00:29,262 --> 00:00:32,568
+tính chất hóa học còn hạn chế dữ liệu thực nghiệm.
+
+11
+00:00:34,267 --> 00:00:35,554
+Ba sự thật thú vị.
+
+12
+00:00:35,554 --> 00:00:38,272
+Halogen: nằm ở nhóm 17, phía dưới iod.
+
+13
+00:00:38,272 --> 00:00:43,493
+Phóng xạ: mọi đồng vị astatin đều phóng xạ; At-210 là đồng vị tham chiếu.
+
+14
+00:00:43,493 --> 00:00:49,930
+Hóa học: các dạng hóa học được nghiên cứu ở mức vết, không phải mẫu kim loại thông thường.
+
+15
+00:00:49,930 --> 00:00:54,793
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Radon!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,258
+Dysprosium, symbol Dy, is element number 66.
+
+2
+00:00:03,258 --> 00:00:07,359
+The name comes from Greek “dysprositos”, meaning hard to get.
+
+3
+00:00:08,133 --> 00:00:10,594
+Inside a dysprosium atom.
+
+4
+00:00:10,594 --> 00:00:14,335
+66 protons, 98 neutrons, 66 electrons.
+
+5
+00:00:15,100 --> 00:00:19,642
+On the periodic table, Dysprosium sits in group 3, period 6.
+
+6
+00:00:19,642 --> 00:00:22,291
+in the lanthanide series, period 6.
+
+7
+00:00:23,067 --> 00:00:24,250
+Chemical bonding.
+
+8
+00:00:24,250 --> 00:00:25,643
+forms dysprosi oxit.
+
+9
+00:00:28,267 --> 00:00:29,194
+The reaction.
+
+10
+00:00:29,194 --> 00:00:32,188
++ dysprosium forms an oxide when oxidized.
+
+11
+00:00:33,867 --> 00:00:35,023
+Three quick facts.
+
+12
+00:00:35,023 --> 00:00:39,775
+Magnets: added to Nd-Fe-B magnets to improve high-temperature performance.
+
+13
+00:00:39,775 --> 00:00:44,143
+Magnetic: has strong magnetic behavior and notable magnetostriction.
+
+14
+00:00:44,143 --> 00:00:48,574
+Reactors: some dysprosium compounds are studied as neutron absorbers.
+
+15
+00:00:48,574 --> 00:00:51,722
+Like and subscribe for the next element: Holmium!
+

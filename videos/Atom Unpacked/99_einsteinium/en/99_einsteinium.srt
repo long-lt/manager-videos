@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,463
+Einsteinium, symbol Es, is element number 99.
+
+2
+00:00:03,463 --> 00:00:06,556
+Named in honor of physicist Albert Einstein.
+
+3
+00:00:07,333 --> 00:00:09,824
+Inside a einsteinium atom.
+
+4
+00:00:09,824 --> 00:00:13,560
+99 protons, 153 neutrons, 99 electrons.
+
+5
+00:00:14,333 --> 00:00:18,963
+On the periodic table, Einsteinium sits in group 3, period 7.
+
+6
+00:00:18,963 --> 00:00:21,467
+in the actinide series, period 7.
+
+7
+00:00:22,233 --> 00:00:23,313
+Chemical bonding.
+
+8
+00:00:23,313 --> 00:00:25,027
+no confirmed bulk compound.
+
+9
+00:00:27,433 --> 00:00:28,236
+The reaction.
+
+10
+00:00:28,236 --> 00:00:30,768
+chemistry remains experimentally limited.
+
+11
+00:00:33,033 --> 00:00:34,323
+Three quick facts.
+
+12
+00:00:34,323 --> 00:00:38,836
+Synthetic: identified in debris from a 1952 thermonuclear test.
+
+13
+00:00:38,836 --> 00:00:42,775
+Isotopes: Es-252 is a commonly cited reference isotope.
+
+14
+00:00:42,775 --> 00:00:49,079
+Micro-scale: chemical studies require specialized equipment and extremely small samples.
+
+15
+00:00:49,079 --> 00:00:52,589
+Like and subscribe for the next element: Fermium!
+

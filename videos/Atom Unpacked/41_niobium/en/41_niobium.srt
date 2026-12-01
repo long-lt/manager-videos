@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,392
+Niobium, symbol Nb, is element number 41.
+
+2
+00:00:03,392 --> 00:00:06,937
+Named after Niobe, a figure in Greek mythology.
+
+3
+00:00:07,700 --> 00:00:09,683
+Inside a niobium atom.
+
+4
+00:00:09,683 --> 00:00:13,108
+41 protons, 52 neutrons, 41 electrons.
+
+5
+00:00:13,867 --> 00:00:18,526
+On the periodic table, Niobium sits in group 5, period 5.
+
+6
+00:00:18,526 --> 00:00:20,570
+Top of group 5, period 5.
+
+7
+00:00:21,333 --> 00:00:22,641
+Chemical bonding.
+
+8
+00:00:22,641 --> 00:00:25,871
+Niobium forms Nb₂O₅ when heated in oxygen.
+
+9
+00:00:26,633 --> 00:00:27,453
+The reaction.
+
+10
+00:00:27,453 --> 00:00:31,362
+Niobium forms a stable oxide layer when it reacts with oxygen.
+
+11
+00:00:32,233 --> 00:00:33,702
+Three quick facts.
+
+12
+00:00:33,702 --> 00:00:39,820
+Superconductivity: some niobium alloys are used in superconducting magnets.
+
+13
+00:00:39,820 --> 00:00:42,839
+Alloys: strengthens specialty steels.
+
+14
+00:00:42,839 --> 00:00:44,797
+Melting point: ≈2,477°C.
+
+15
+00:00:44,797 --> 00:00:49,039
+Like and subscribe for the next element: Molybdenum!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,163
+Antimony, symbol Sb, is element number 51.
+
+2
+00:00:03,163 --> 00:00:06,570
+The symbol Sb comes from the Latin name “stibium”.
+
+3
+00:00:07,333 --> 00:00:09,364
+Inside a antimony atom.
+
+4
+00:00:09,364 --> 00:00:12,718
+51 protons, 70 neutrons, 51 electrons.
+
+5
+00:00:13,500 --> 00:00:18,688
+On the periodic table, Antimony sits in group 15, period 5.
+
+6
+00:00:18,688 --> 00:00:20,358
+group 15, period 5.
+
+7
+00:00:21,133 --> 00:00:22,239
+Chemical bonding.
+
+8
+00:00:22,239 --> 00:00:23,800
+forms antimon(iii) oxit.
+
+9
+00:00:26,333 --> 00:00:27,262
+The reaction.
+
+10
+00:00:27,262 --> 00:00:30,332
++ forms an oxide when antimony is oxidized.
+
+11
+00:00:31,933 --> 00:00:33,144
+Three quick facts.
+
+12
+00:00:33,144 --> 00:00:36,441
+Alloys: used in some alloys to increase hardness.
+
+13
+00:00:36,441 --> 00:00:41,890
+Flame retardants: some antimony compounds are used as flame-retardant synergists.
+
+14
+00:00:41,890 --> 00:00:45,321
+Ore: stibnite (Sb₂S₃) is an important antimony ore.
+
+15
+00:00:45,321 --> 00:00:48,752
+Like and subscribe for the next element: Tellurium!
+

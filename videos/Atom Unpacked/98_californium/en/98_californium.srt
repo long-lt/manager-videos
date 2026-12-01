@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,388
+Californium, symbol Cf, is element number 98.
+
+2
+00:00:03,388 --> 00:00:08,124
+Named after the state of California and the University of California.
+
+3
+00:00:08,900 --> 00:00:11,363
+Inside a californium atom.
+
+4
+00:00:11,363 --> 00:00:15,057
+98 protons, 153 neutrons, 98 electrons.
+
+5
+00:00:15,833 --> 00:00:20,405
+On the periodic table, Californium sits in group 3, period 7.
+
+6
+00:00:20,405 --> 00:00:22,879
+in the actinide series, period 7.
+
+7
+00:00:23,633 --> 00:00:24,831
+Chemical bonding.
+
+8
+00:00:24,831 --> 00:00:26,662
+forms californi(iii) oxit.
+
+9
+00:00:28,833 --> 00:00:29,732
+The reaction.
+
+10
+00:00:29,732 --> 00:00:35,399
++ californium can form oxides; its isotopes and compounds require strict controls.
+
+11
+00:00:36,167 --> 00:00:37,430
+Three quick facts.
+
+12
+00:00:37,430 --> 00:00:43,045
+Neutron source: Cf-252 is a strong neutron source used in specialized equipment.
+
+13
+00:00:43,045 --> 00:00:49,502
+Material testing: californium neutron sources are used in some measurements and inspections.
+
+14
+00:00:49,502 --> 00:00:54,414
+Radioactive: Cf-252 has a significant spontaneous-fission probability.
+
+15
+00:00:54,414 --> 00:00:58,134
+Like and subscribe for the next element: Einsteinium!
+

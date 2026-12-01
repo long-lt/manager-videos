@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,188
+Poloni, ký hiệu Po, là nguyên tố số 84.
+
+2
+00:00:03,188 --> 00:00:07,705
+Tên được đặt theo Poland (Ba Lan), quê hương của Marie Curie.
+
+3
+00:00:08,467 --> 00:00:11,127
+Cấu tạo nguyên tử Poloni.
+
+4
+00:00:11,127 --> 00:00:14,851
+84 proton, 125 nơtron, 84 electron.
+
+5
+00:00:15,633 --> 00:00:20,139
+Trong bảng tuần hoàn, Poloni ở nhóm 16, chu kỳ 6.
+
+6
+00:00:20,139 --> 00:00:22,345
+thuộc nhóm 16, chu kỳ 6.
+
+7
+00:00:23,100 --> 00:00:24,422
+Liên kết hoá học.
+
+8
+00:00:24,422 --> 00:00:26,522
+tạo hợp chất poloni đioxit.
+
+9
+00:00:28,300 --> 00:00:28,898
+Phản ứng.
+
+10
+00:00:28,898 --> 00:00:34,085
++ phương trình biểu diễn sự tạo poloni đioxit; đây là chất phóng xạ nguy hiểm.
+
+11
+00:00:34,867 --> 00:00:36,191
+Ba sự thật thú vị.
+
+12
+00:00:36,191 --> 00:00:41,193
+Phóng xạ: poloni không có đồng vị bền; Po-209 là đồng vị tham chiếu.
+
+13
+00:00:41,193 --> 00:00:45,827
+Nguồn nhiệt: một số đồng vị poloni tỏa nhiệt khi phân rã alpha.
+
+14
+00:00:45,827 --> 00:00:50,609
+An toàn: poloni rất độc do phát xạ alpha nếu xâm nhập vào cơ thể.
+
+15
+00:00:50,609 --> 00:00:55,758
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Astatin!
+

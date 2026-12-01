@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,250
+Radi, ký hiệu Ra, là nguyên tố số 88.
+
+2
+00:00:03,250 --> 00:00:07,396
+Tên bắt nguồn từ tiếng Latin “radius”, nghĩa là tia.
+
+3
+00:00:08,167 --> 00:00:10,684
+Cấu tạo nguyên tử Radi.
+
+4
+00:00:10,684 --> 00:00:14,514
+88 proton, 138 nơtron, 88 electron.
+
+5
+00:00:15,267 --> 00:00:19,344
+Trong bảng tuần hoàn, Radi ở nhóm 2, chu kỳ 7.
+
+6
+00:00:19,344 --> 00:00:21,382
+thuộc nhóm 2, chu kỳ 7.
+
+7
+00:00:22,133 --> 00:00:23,495
+Liên kết hoá học.
+
+8
+00:00:23,495 --> 00:00:25,577
+tạo hợp chất radi monoxit.
+
+9
+00:00:27,333 --> 00:00:28,016
+Phản ứng.
+
+10
+00:00:28,016 --> 00:00:32,948
++ radi bị oxi hóa tạo radi oxit; radi là chất phóng xạ nguy hiểm.
+
+11
+00:00:33,700 --> 00:00:34,982
+Ba sự thật thú vị.
+
+12
+00:00:34,982 --> 00:00:38,615
+Phóng xạ: Ra-226 có chu kỳ bán rã khoảng 1.600 năm.
+
+13
+00:00:38,615 --> 00:00:44,741
+Lịch sử: từng được dùng trong sơn phát sáng, gây ra nhiều vấn đề an toàn nghiêm trọng.
+
+14
+00:00:44,741 --> 00:00:49,870
+An toàn: radi tích lũy trong xương và có thể gây tổn thương do phóng xạ.
+
+15
+00:00:49,870 --> 00:00:54,785
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Actini!
+

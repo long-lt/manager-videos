@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,374
+Radon, ký hiệu Rn, là nguyên tố số 86.
+
+2
+00:00:03,374 --> 00:00:08,307
+Tên radon gắn với radium; ban đầu nó được gọi là “emanation”.
+
+3
+00:00:09,067 --> 00:00:11,656
+Cấu tạo nguyên tử Radon.
+
+4
+00:00:11,656 --> 00:00:15,432
+86 proton, 136 nơtron, 86 electron.
+
+5
+00:00:16,200 --> 00:00:20,561
+Trong bảng tuần hoàn, Radon ở nhóm 18, chu kỳ 6.
+
+6
+00:00:20,561 --> 00:00:22,741
+thuộc nhóm 18, chu kỳ 6.
+
+7
+00:00:23,500 --> 00:00:24,891
+Liên kết hoá học.
+
+8
+00:00:24,891 --> 00:00:27,263
+tạo hợp chất radon đifluorua.
+
+9
+00:00:28,700 --> 00:00:29,287
+Phản ứng.
+
+10
+00:00:29,287 --> 00:00:34,836
++ radon có thể tạo hợp chất với flo trong điều kiện kiểm soát; radon là khí phóng xạ.
+
+11
+00:00:35,600 --> 00:00:36,930
+Ba sự thật thú vị.
+
+12
+00:00:36,930 --> 00:00:42,915
+Nguồn tự nhiên: radon sinh ra trong chuỗi phân rã phóng xạ của uranium và radium.
+
+13
+00:00:42,915 --> 00:00:48,605
+Nhà ở: radon có thể tích tụ trong nhà và là nguy cơ sức khỏe khi nồng độ cao.
+
+14
+00:00:48,605 --> 00:00:52,300
+Phóng xạ: Rn-222 có chu kỳ bán rã khoảng 3,8 ngày.
+
+15
+00:00:52,300 --> 00:00:57,398
+Nhớ bấm thích và đăng ký kênh để đón xem nguyên tố tiếp theo: Franxi!
+

@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,888
+Holmium, symbol Ho, is element number 67.
+
+2
+00:00:02,888 --> 00:00:06,613
+The name comes from “Holmia”, the Latin name for Stockholm.
+
+3
+00:00:07,367 --> 00:00:09,528
+Inside a holmium atom.
+
+4
+00:00:09,528 --> 00:00:13,260
+67 protons, 98 neutrons, 67 electrons.
+
+5
+00:00:14,033 --> 00:00:18,470
+On the periodic table, Holmium sits in group 3, period 6.
+
+6
+00:00:18,470 --> 00:00:21,195
+in the lanthanide series, period 6.
+
+7
+00:00:21,967 --> 00:00:23,117
+Chemical bonding.
+
+8
+00:00:23,117 --> 00:00:24,268
+forms holmi oxit.
+
+9
+00:00:27,167 --> 00:00:28,129
+The reaction.
+
+10
+00:00:28,129 --> 00:00:31,165
++ holmium oxidizes to form holmium oxide.
+
+11
+00:00:32,767 --> 00:00:33,990
+Three quick facts.
+
+12
+00:00:33,990 --> 00:00:37,998
+Magnetism: holmium has a very large atomic magnetic moment.
+
+13
+00:00:37,998 --> 00:00:41,463
+Lasers: holmium:YAG is used in some medical lasers.
+
+14
+00:00:41,463 --> 00:00:46,422
+Calibration: used for wavelength calibration in some optical instruments.
+
+15
+00:00:46,422 --> 00:00:49,683
+Like and subscribe for the next element: Erbium!
+

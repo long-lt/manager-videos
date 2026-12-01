@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,242
+Europium, symbol Eu, is element number 63.
+
+2
+00:00:03,242 --> 00:00:05,764
+Named after the continent of Europe.
+
+3
+00:00:06,533 --> 00:00:08,719
+Inside a europium atom.
+
+4
+00:00:08,719 --> 00:00:12,331
+63 protons, 90 neutrons, 63 electrons.
+
+5
+00:00:13,100 --> 00:00:17,652
+On the periodic table, Europium sits in group 3, period 6.
+
+6
+00:00:17,652 --> 00:00:20,398
+in the lanthanide series, period 6.
+
+7
+00:00:21,167 --> 00:00:22,294
+Chemical bonding.
+
+8
+00:00:22,294 --> 00:00:23,818
+forms europi(iii) oxit.
+
+9
+00:00:26,367 --> 00:00:27,339
+The reaction.
+
+10
+00:00:27,339 --> 00:00:30,927
++ europium oxidizes to form europium(III) oxide.
+
+11
+00:00:31,967 --> 00:00:33,085
+Three quick facts.
+
+12
+00:00:33,085 --> 00:00:37,435
+Red phosphor: Eu³⁺ emits red light in many display and lamp phosphors.
+
+13
+00:00:37,435 --> 00:00:41,785
+Blue phosphor: Eu²⁺ can emit blue light in some luminescent materials.
+
+14
+00:00:41,785 --> 00:00:47,440
+Euro banknotes: its luminescence is used in anti-counterfeiting features on euro banknotes.
+
+15
+00:00:47,440 --> 00:00:50,672
+Like and subscribe for the next element: Gadolinium!
+

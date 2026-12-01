@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,435
+Neptunium, symbol Np, is element number 93.
+
+2
+00:00:03,435 --> 00:00:06,790
+Named after Neptune, the planet beyond Uranus.
+
+3
+00:00:07,567 --> 00:00:09,946
+Inside a neptunium atom.
+
+4
+00:00:09,946 --> 00:00:13,814
+93 protons, 144 neutrons, 93 electrons.
+
+5
+00:00:14,567 --> 00:00:19,077
+On the periodic table, Neptunium sits in group 3, period 7.
+
+6
+00:00:19,077 --> 00:00:21,600
+in the actinide series, period 7.
+
+7
+00:00:22,367 --> 00:00:23,575
+Chemical bonding.
+
+8
+00:00:23,575 --> 00:00:25,067
+forms neptuni đioxit.
+
+9
+00:00:27,567 --> 00:00:28,522
+The reaction.
+
+10
+00:00:28,522 --> 00:00:32,416
++ neptunium can form neptunium dioxide when oxidized.
+
+11
+00:00:33,167 --> 00:00:34,618
+Three quick facts.
+
+12
+00:00:34,618 --> 00:00:39,135
+Synthetic: first produced in a nuclear reaction in 1940.
+
+13
+00:00:39,135 --> 00:00:46,636
+Nuclear transformations: Np-237 can capture a neutron to form Np-238, which decays to Pu-238.
+
+14
+00:00:46,636 --> 00:00:52,121
+Radioactive: Np-237 is the longest-lived known isotope of neptunium.
+
+15
+00:00:52,121 --> 00:00:56,235
+Like and subscribe for the next element: Plutonium!
+

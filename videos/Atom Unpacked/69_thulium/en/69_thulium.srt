@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:03,158
+Thulium, symbol Tm, is element number 69.
+
+2
+00:00:03,158 --> 00:00:06,991
+Named after “Thule”, an ancient name for the far north.
+
+3
+00:00:07,767 --> 00:00:09,941
+Inside a thulium atom.
+
+4
+00:00:09,941 --> 00:00:13,698
+69 protons, 99 neutrons, 69 electrons.
+
+5
+00:00:14,467 --> 00:00:18,800
+On the periodic table, Thulium sits in group 3, period 6.
+
+6
+00:00:18,800 --> 00:00:21,461
+in the lanthanide series, period 6.
+
+7
+00:00:22,233 --> 00:00:23,390
+Chemical bonding.
+
+8
+00:00:23,390 --> 00:00:24,547
+forms thuli oxit.
+
+9
+00:00:27,433 --> 00:00:28,352
+The reaction.
+
+10
+00:00:28,352 --> 00:00:31,106
++ thulium forms an oxide when oxidized.
+
+11
+00:00:33,033 --> 00:00:34,247
+Three quick facts.
+
+12
+00:00:34,247 --> 00:00:38,762
+X-ray sources: Tm-170 has been used in some portable X-ray sources.
+
+13
+00:00:38,762 --> 00:00:43,009
+Lasers: thulium lasers emit in the infrared near 2 micrometres.
+
+14
+00:00:43,009 --> 00:00:46,850
+Rare earth: one of the less abundant rare-earth elements.
+
+15
+00:00:46,850 --> 00:00:50,288
+Like and subscribe for the next element: Ytterbium!
+
