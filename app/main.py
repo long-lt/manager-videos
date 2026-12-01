@@ -25,6 +25,8 @@ from .connectors.base import ConnectorError
 from .connectors.facebook import FacebookConnector
 from .connectors.tiktok import TikTokConnector
 from .connectors.youtube import YouTubeConnector, list_youtube_channels
+from .creator import router as creator_router_module
+from .creator import service as creator_service
 from .folder_scanner import natural_sort_key, scan_video_folder
 from .media import probe_video
 from .security import decrypt_json, encrypt_json
@@ -43,6 +45,21 @@ CONNECTOR_MAP = {
 ALLOWED_EXTENSIONS = {".mp4", ".mov", ".m4v", ".webm"}
 
 
+def _on_creator_build_complete(output_dir: str) -> None:
+    """Auto-rescan the matching Shorts Manager video folder when Creator finishes rendering."""
+    target_path = Path(output_dir).resolve()
+    with db.connect() as conn:
+        rows = conn.execute("SELECT id, path FROM video_folders").fetchall()
+    for row in rows:
+        try:
+            if Path(row["path"]).resolve() == target_path:
+                res = _sync_video_folder(row["id"], Path(row["path"]))
+                log.info("Auto-synced library after creator build (%s): +%d new, %d updated", row["path"], res["added"], res["updated"])
+                return
+        except Exception:
+            continue
+
+
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     db.init_db()
@@ -50,13 +67,18 @@ async def lifespan(_: FastAPI):
     set_auto_loop_tick(_auto_loop_worker_tick)
     start_worker()
     facebook_oauth.start_https_callback_bridge()
+    creator_service.set_on_build_complete(_on_creator_build_complete)
+    creator_service.start_creator_background()
     yield
+    creator_service.set_on_build_complete(None)
+    creator_service.stop_creator_background()
     set_auto_loop_tick(None)
     facebook_oauth.stop_https_callback_bridge()
     stop_worker()
 
 
 app = FastAPI(title="Shorts Manager", version="0.1.0", lifespan=lifespan)
+app.include_router(creator_router_module.router)
 
 
 @app.middleware("http")

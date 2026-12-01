@@ -15,8 +15,5 @@ secret.key
 shorts-manager-data/
 *.part.*
 *.tmp.*
-auto-create-video/*/work/
-auto-create-video/*/out/
-auto-create-video/*/.server.pid
-auto-create-video/*/.server.url
-auto-create-video/*/.setup_done
+app/creator/work/
+app/creator/out/

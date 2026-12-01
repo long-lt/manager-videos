@@ -19,7 +19,7 @@
    "rate": "+0%"
   }
  },
- "output_dir": "/Users/long/Desktop/shorts-manager/videos/Atom Unpacked",
+ "output_dir": "../../videos/Atom Unpacked",
  "auto_loop": {
   "enabled": false,
   "interval_sec": 7200,

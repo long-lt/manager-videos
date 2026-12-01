@@ -1,30 +1,55 @@
-#!/usr/bin/env python3
-"""Bảng điều khiển web cho template: xem, sửa nội dung, viết lời đọc, tạo giọng, render video.
+from __future__ import annotations
 
-Chạy:  python render.py web            (mở http://127.0.0.1:8765)
-Chỉ dùng thư viện chuẩn. Máy chủ chỉ nghe ở 127.0.0.1 (không mở ra mạng), mọi việc nặng (kiểm tra, tạo giọng,
-render) chạy bằng chính `python render.py ...` trong một hàng đợi, mỗi lần một việc.
-"""
-import glob, hashlib, json, mimetypes, os, platform, queue, re, shutil, signal, subprocess, sys, threading, time, urllib.parse, webbrowser
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import asyncio
+import glob
+import hashlib
+import json
+import logging
+import mimetypes
+import os
+import platform
+import queue
+import re
+import shutil
+import signal
+import subprocess
+import sys
+import threading
+import time
+import urllib.parse
+from typing import Callable
+
+log = logging.getLogger("shorts_manager.creator")
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ELEM_DIR, DEFAULT_OUT_DIR, WORK_DIR = (os.path.join(HERE, d) for d in ("elements", "out", "work"))
-WEB_DIR, CONFIG = os.path.join(HERE, "web"), os.path.join(HERE, "config.json")
+ELEM_DIR = os.path.join(HERE, "elements")
+DEFAULT_OUT_DIR = os.path.abspath(os.path.join(HERE, "..", "..", "videos", "Atom Unpacked"))
+WORK_DIR = os.path.join(HERE, "work")
+WEB_DIR = os.path.join(HERE, "web")
+CONFIG = os.path.join(HERE, "config.json")
 ERR_FILE = os.path.join(WORK_DIR, "elem_errors.json")
+
 LANGS = ("vi", "en")
 SCENES = ("intro", "atom", "table", "compound", "reaction", "facts")
 ENGINES = ("edge", "espeak", "command", "files", "mock")
+
 mimetypes.add_type("text/plain; charset=utf-8", ".srt")
 mimetypes.add_type("text/plain; charset=utf-8", ".md")
 
+_on_build_complete: Callable[[str], None] | None = None
 
-def read_json(p):
+
+def set_on_build_complete(callback: Callable[[str], None] | None) -> None:
+    global _on_build_complete
+    _on_build_complete = callback
+
+
+def read_json(p: str):
     with open(p, encoding="utf-8") as f:
         return json.load(f)
 
 
-def get_out_dir():
+def get_out_dir() -> str:
     try:
         raw = str(read_json(CONFIG).get("output_dir") or "").strip()
     except Exception:
@@ -35,22 +60,23 @@ def get_out_dir():
     return p if os.path.isabs(p) else os.path.abspath(os.path.join(HERE, p))
 
 
-def file_roots():
+def file_roots() -> dict[str, str]:
     return {"out": get_out_dir(), "work": WORK_DIR}
 
 
-def write_json_atomic(p, obj):
+def write_json_atomic(p: str, obj) -> None:
     tmp = p + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1); f.write("\n")
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+        f.write("\n")
     os.replace(tmp, p)
 
 
-def slug(name):
+def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "element"
 
 
-def elem_files():
+def elem_files() -> dict[int, str]:
     out = {}
     for p in sorted(glob.glob(os.path.join(ELEM_DIR, "*.json"))):
         try:
@@ -60,16 +86,16 @@ def elem_files():
     return out
 
 
-def elem_out_dir(z, name_en):
+def elem_out_dir(z: int, name_en: str) -> str:
     return os.path.join(get_out_dir(), f"{z:02d}_{name_en.lower()}")
 
 
-def out_files(z, name_en, lang):
+def out_files(z: int, name_en: str, lang: str) -> tuple[str, str]:
     base = os.path.join(elem_out_dir(z, name_en), lang, f"{z:02d}_{name_en.lower()}")
     return base + ".mp4", base + ".srt"
 
 
-def file_info(p):
+def file_info(p: str) -> dict | None:
     if not os.path.exists(p):
         return None
     roots = file_roots()
@@ -77,21 +103,20 @@ def file_info(p):
     root = next(k for k, v in roots.items() if ap.startswith(os.path.abspath(v) + os.sep))
     rel = os.path.relpath(ap, os.path.abspath(roots[root])).replace(os.sep, "/")
     st = os.stat(p)
-    return dict(url=f"/files/{root}/{urllib.parse.quote(rel)}", size=st.st_size, mtime=int(st.st_mtime))
+    return dict(url=f"/creator/files/{root}/{urllib.parse.quote(rel)}", size=st.st_size, mtime=int(st.st_mtime))
 
 
-def read_errors():
+def read_errors() -> dict:
     try:
         return read_json(ERR_FILE) if os.path.exists(ERR_FILE) else {}
     except Exception:
         return {}
 
 
-def update_errors_from_job(args, lines, rc):
+def update_errors_from_job(args, lines, rc) -> None:
     errs = read_errors()
     changed = False
     target = args[1] if len(args) > 1 else ""
-    # Ghi nhận các nguyên tố báo lỗi trong log
     for ln in lines:
         m = re.match(r"LỖI(?:\s+\w+)?\s+(\d+)\b.*?:?\s*(.*)", ln)
         if m:
@@ -118,40 +143,41 @@ def update_errors_from_job(args, lines, rc):
 
 
 class ApiError(Exception):
-    def __init__(self, msg, code=400):
-        super().__init__(msg); self.code = code
+    def __init__(self, msg: str, code: int = 400):
+        super().__init__(msg)
+        self.code = code
 
 
-# ------------------------------------------------------------------ hàng đợi công việc
 class Jobs:
     def __init__(self):
         self.items, self.order, self.n = {}, [], 0
         self.lock, self.q = threading.Lock(), queue.Queue()
-        threading.Thread(target=self._worker, daemon=True).start()
+        threading.Thread(target=self._worker, name="creator-render-worker", daemon=True).start()
 
-    def add(self, title, args):
+    def add(self, title: str, args: list[str]) -> str:
         with self.lock:
-            self.n += 1; jid = str(self.n)
+            self.n += 1
+            jid = str(self.n)
             self.items[jid] = dict(id=jid, title=title, args=args, status="queued", log=[], t0=None, t1=None, proc=None, cancel=False)
             self.order.append(jid)
         self.q.put(jid)
         return jid
 
-    def summary(self, j):
+    def summary(self, j: dict) -> dict:
         return dict(id=j["id"], title=j["title"], status=j["status"], t0=j["t0"], t1=j["t1"], lines=len(j["log"]))
 
-    def list(self):
+    def list(self) -> list[dict]:
         with self.lock:
             return [self.summary(self.items[i]) for i in reversed(self.order[-40:])]
 
-    def log(self, jid, start):
+    def log(self, jid: str, start: int) -> dict:
         with self.lock:
             j = self.items.get(jid)
             if not j:
                 raise ApiError("không có công việc này", 404)
             return dict(status=j["status"], lines=j["log"][start:], next=len(j["log"]))
 
-    def cancel(self, jid):
+    def cancel(self, jid: str) -> None:
         with self.lock:
             j = self.items.get(jid)
             if not j:
@@ -167,21 +193,35 @@ class Jobs:
             except Exception:
                 pass
 
-    def stop_all(self):
+    def stop_all(self) -> None:
         for jid in list(self.items):
             self.cancel(jid)
 
-    def _worker(self):
+    def _worker(self) -> None:
         while True:
-            jid = self.q.get(); j = self.items[jid]
+            jid = self.q.get()
+            j = self.items[jid]
             if j["cancel"]:
-                j["status"] = "cancelled"; j["t1"] = time.time(); continue
-            j["status"] = "running"; j["t0"] = time.time()
+                j["status"] = "cancelled"
+                j["t1"] = time.time()
+                continue
+            j["status"] = "running"
+            j["t0"] = time.time()
             env = dict(os.environ, PYTHONUNBUFFERED="1", PYTHONIOENCODING="utf-8")
             try:
                 kw = dict(start_new_session=True) if os.name == "posix" else {}
-                proc = subprocess.Popen([sys.executable, os.path.join(HERE, "render.py")] + j["args"], cwd=HERE, env=env, stdout=subprocess.PIPE,
-                                        stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace", bufsize=1, **kw)
+                proc = subprocess.Popen(
+                    [sys.executable, os.path.join(HERE, "render.py")] + j["args"],
+                    cwd=HERE,
+                    env=env,
+                    stdout=subprocess.PIPE,
+                    stderr=subprocess.STDOUT,
+                    text=True,
+                    encoding="utf-8",
+                    errors="replace",
+                    bufsize=1,
+                    **kw,
+                )
                 j["proc"] = proc
                 for line in proc.stdout:
                     j["log"].append(line.rstrip("\n"))
@@ -190,22 +230,28 @@ class Jobs:
                 j["log"].append(f"[kết thúc, mã thoát {rc}]")
                 if not j["cancel"] and j["args"] and j["args"][0] in ("build", "render", "tts", "thumbs", "script"):
                     update_errors_from_job(j["args"], j["log"], rc)
+                if not j["cancel"] and rc == 0 and j["args"] and j["args"][0] in ("build", "render", "thumbs"):
+                    if _on_build_complete is not None:
+                        try:
+                            _on_build_complete(get_out_dir())
+                        except Exception:
+                            log.exception("Creator post-build library sync failed")
             except Exception as e:
-                j["status"] = "failed"; j["log"].append(f"[lỗi khởi chạy: {e}]")
+                j["status"] = "failed"
+                j["log"].append(f"[lỗi khởi chạy: {e}]")
             j["t1"] = time.time()
 
 
 JOBS = Jobs()
 
 
-# ------------------------------------------------------------------ Tự động quét & lặp lại (AutoRunner)
 class AutoRunner:
-    """Tự động quét khi khởi động: tạo lần lượt các nguyên tố chưa xong, thử lại đến khi hết lỗi, rồi lặp lại mỗi 2 tiếng."""
+    """Tự động quét: tạo lần lượt các nguyên tố chưa xong, thử lại đến khi hết lỗi, rồi lặp lại theo chu kỳ."""
 
     def __init__(self):
         self.lock = threading.Lock()
         self.wake = threading.Event()
-        self.state = "idle"          # idle | scanning | running | retrying | sleeping | paused
+        self.state = "idle"
         self.pass_num = 0
         self.pending_count = 0
         self.last_scan_at = None
@@ -215,30 +261,29 @@ class AutoRunner:
         self._started = False
         self._force_once = False
 
-    def _cfg(self):
+    def _cfg(self) -> dict:
         try:
             c = read_json(CONFIG).get("auto_loop") or {}
         except Exception:
             c = {}
         return dict(
-            enabled=bool(c.get("enabled", True)),
+            enabled=bool(c.get("enabled", False)),
             interval_sec=max(60, int(c.get("interval_sec", 7200))),
             retry_delay_sec=max(10, int(c.get("retry_delay_sec", 30))),
             lang=c.get("lang", "all") if c.get("lang") in ("vi", "en", "all") else "all",
         )
 
-    def start(self):
+    def start(self) -> None:
         with self.lock:
             if self._started:
                 return
             self._started = True
-        threading.Thread(target=self._loop, daemon=True).start()
+        threading.Thread(target=self._loop, name="creator-auto-runner", daemon=True).start()
 
-    def trigger(self):
+    def trigger(self) -> dict:
         prev_scan = self.last_scan_at
         self._force_once = True
         self.wake.set()
-        # Chờ luồng nền thức dậy và thực hiện lượt quét (tối đa 1.2s)
         deadline = time.time() + 1.2
         while time.time() < deadline:
             if self.last_scan_at != prev_scan or self.state in ("scanning", "running"):
@@ -248,7 +293,7 @@ class AutoRunner:
         st["elements"] = api_elements()["elements"]
         return st
 
-    def set_enabled(self, enabled: bool):
+    def set_enabled(self, enabled: bool) -> dict:
         cfg = read_json(CONFIG)
         al = dict(cfg.get("auto_loop") or {})
         al["enabled"] = bool(enabled)
@@ -260,7 +305,7 @@ class AutoRunner:
         self.wake.set()
         return self.status()
 
-    def status(self):
+    def status(self) -> dict:
         cfg = self._cfg()
         now = time.time()
         with self.lock:
@@ -278,7 +323,7 @@ class AutoRunner:
                 note=self.note,
             )
 
-    def _sleep(self, seconds):
+    def _sleep(self, seconds: int) -> bool:
         end = time.time() + seconds
         with self.lock:
             self.next_scan_at = end
@@ -289,15 +334,15 @@ class AutoRunner:
                 return True
         return False
 
-    def _wait_jobs_idle(self):
+    def _wait_jobs_idle(self) -> None:
         while True:
             busy = any(j["status"] in ("queued", "running") for j in JOBS.list())
             if not busy:
                 return
             time.sleep(1.0)
 
-    def _loop(self):
-        time.sleep(2.0)  # chờ HTTP server sẵn sàng
+    def _loop(self) -> None:
+        time.sleep(2.0)
         while True:
             cfg = self._cfg()
             forced = self._force_once
@@ -337,9 +382,8 @@ class AutoRunner:
                 self._sleep(cfg["interval_sec"])
                 continue
 
-            # Có nguyên tố chưa xong hoặc bị lỗi -> đợi hàng đợi rảnh rồi chạy 1 lượt build pending
             self._wait_jobs_idle()
-            if not self._cfg()["enabled"]:
+            if not self._cfg()["enabled"] and not forced:
                 continue
 
             with self.lock:
@@ -353,7 +397,6 @@ class AutoRunner:
             with self.lock:
                 self.current_job_id = jid
 
-            # Chờ job hoàn thành
             while True:
                 jlist = {j["id"]: j["status"] for j in JOBS.list()}
                 st = jlist.get(jid)
@@ -363,7 +406,6 @@ class AutoRunner:
             with self.lock:
                 self.current_job_id = None
 
-            # Quét lại ngay sau lượt chạy
             els_after = api_elements()["elements"]
             rem = [e for e in els_after if e["status"] != "done"]
             with self.lock:
@@ -377,7 +419,6 @@ class AutoRunner:
                     self.note = f"Hoàn tất tất cả ({len(els_after)}/{len(els_after)})"
                 self._sleep(cfg["interval_sec"])
             else:
-                # Vẫn còn nguyên tố chưa xong hoặc lỗi -> chờ ngắn rồi chạy lại (backoff nhẹ tối đa 5 phút nếu lặp nhiều lần)
                 delay = min(300, cfg["retry_delay_sec"] * min(pnum, 10))
                 with self.lock:
                     self.state = "retrying"
@@ -388,7 +429,17 @@ class AutoRunner:
 AUTO = AutoRunner()
 
 
-def build_args(body):
+def start_creator_background() -> None:
+    for d in (get_out_dir(), WORK_DIR):
+        os.makedirs(d, exist_ok=True)
+    AUTO.start()
+
+
+def stop_creator_background() -> None:
+    JOBS.stop_all()
+
+
+def build_args(body: dict) -> list[str]:
     cmd = body.get("cmd")
     if cmd not in ("check", "preview", "tts", "render", "script", "thumbs", "build"):
         raise ApiError("lệnh không hợp lệ")
@@ -412,14 +463,18 @@ def build_args(body):
     return args
 
 
-def run_sync(args, timeout=120):
-    r = subprocess.run([sys.executable, os.path.join(HERE, "render.py")] + args, cwd=HERE, capture_output=True, timeout=timeout,
-                       env=dict(os.environ, PYTHONIOENCODING="utf-8"))
+def run_sync(args: list[str], timeout: int = 120) -> tuple[int, str, str]:
+    r = subprocess.run(
+        [sys.executable, os.path.join(HERE, "render.py")] + args,
+        cwd=HERE,
+        capture_output=True,
+        timeout=timeout,
+        env=dict(os.environ, PYTHONIOENCODING="utf-8"),
+    )
     return r.returncode, r.stdout.decode("utf-8", "replace"), r.stderr.decode("utf-8", "replace")
 
 
-# ------------------------------------------------------------------ API
-def api_elements():
+def api_elements() -> dict:
     out = []
     errs = read_errors()
     for z, p in elem_files().items():
@@ -443,14 +498,14 @@ def api_elements():
     return dict(elements=out)
 
 
-def get_path(z):
+def get_path(z: int) -> str:
     p = elem_files().get(z)
     if not p:
         raise ApiError("không có nguyên tố này", 404)
     return p
 
 
-def validate_element(e, z=None):
+def validate_element(e, z=None) -> None:
     if not isinstance(e, dict):
         raise ApiError("JSON phải là một đối tượng")
     for k in ("z", "symbol", "name_vi", "name_en", "shells", "group", "period", "compound", "reaction", "facts", "captions", "intro"):
@@ -462,8 +517,10 @@ def validate_element(e, z=None):
         raise ApiError("name_en không được để trống")
 
 
-def save_element(z, body):
-    p = get_path(z); body.pop("_path", None); validate_element(body, z)
+def save_element(z: int, body: dict) -> dict:
+    p = get_path(z)
+    body.pop("_path", None)
+    validate_element(body, z)
     os.makedirs(os.path.join(WORK_DIR, "backup"), exist_ok=True)
     shutil.copy2(p, os.path.join(WORK_DIR, "backup", f"{z:02d}_{int(time.time() * 1000)}.json"))
     new_p = os.path.join(ELEM_DIR, f"{z:02d}_{slug(body['name_en'])}.json")
@@ -473,7 +530,7 @@ def save_element(z, body):
     return dict(ok=True, file=os.path.basename(new_p))
 
 
-def new_element(body):
+def new_element(body: dict) -> dict:
     z, src = int(body.get("z", 0)), int(body.get("source", 0))
     if z <= 0 or z in elem_files():
         raise ApiError("số hiệu z không hợp lệ hoặc đã tồn tại")
@@ -482,13 +539,15 @@ def new_element(body):
         if not str(body.get(k, "")).strip():
             raise ApiError(f"thiếu {k}")
         e[k] = str(body[k]).strip()
-    e["z"] = z; e.pop("next", None); e.pop("narration", None)
+    e["z"] = z
+    e.pop("next", None)
+    e.pop("narration", None)
     path = os.path.join(ELEM_DIR, f"{z:02d}_{slug(e['name_en'])}.json")
     write_json_atomic(path, e)
     return dict(ok=True, z=z)
 
 
-def api_outputs(z):
+def api_outputs(z: int) -> dict:
     e = read_json(get_path(z))
     odir = elem_out_dir(z, e["name_en"])
     out = dict(out_dir=odir, out_dir_exists=os.path.isdir(odir))
@@ -509,7 +568,7 @@ def api_outputs(z):
     return out
 
 
-def api_open_folder(z):
+def api_open_folder(z: int) -> dict:
     e = read_json(get_path(z))
     odir = elem_out_dir(z, e["name_en"])
     if not os.path.isdir(odir):
@@ -523,7 +582,7 @@ def api_open_folder(z):
     return dict(ok=True, path=odir)
 
 
-def api_narration(z):
+def api_narration(z: int) -> dict:
     get_path(z)
     rc, out, err = run_sync(["narration", str(z)])
     if rc != 0:
@@ -531,14 +590,23 @@ def api_narration(z):
     return json.loads(out)
 
 
-def api_script(z):
-    e = read_json(get_path(z)); p = os.path.join(elem_out_dir(z, e["name_en"]), "kich_ban.md")
+def api_script(z: int) -> dict:
+    e = read_json(get_path(z))
+    p = os.path.join(elem_out_dir(z, e["name_en"]), "kich_ban.md")
     return dict(text=open(p, encoding="utf-8").read() if os.path.exists(p) else None)
 
 
-def api_config_put(body):
+def api_config_get() -> dict:
+    cfg = read_json(CONFIG)
+    cfg["resolved_output_dir"] = get_out_dir()
+    return cfg
+
+
+def api_config_put(body: dict) -> dict:
     if not isinstance(body, dict):
         raise ApiError("config phải là đối tượng")
+    body = dict(body)
+    body.pop("resolved_output_dir", None)
     for lang, c in (body.get("tts") or {}).items():
         if lang not in LANGS or c.get("engine") not in ENGINES:
             raise ApiError("cấu hình tts không hợp lệ")
@@ -550,19 +618,19 @@ def api_config_put(body):
             os.makedirs(p, exist_ok=True)
         except Exception as e:
             raise ApiError(f"Không tạo/truy cập được thư mục đầu ra: {e}")
-        body["output_dir"] = p
+        body["output_dir"] = od
     else:
         body.pop("output_dir", None)
     write_json_atomic(CONFIG, body)
     return dict(ok=True, output_dir=get_out_dir())
 
 
-def api_pick_folder():
-    """Mở hộp thoại chọn thư mục gốc của hệ điều hành (macOS Finder)."""
+def api_pick_folder() -> dict:
     if platform.system() == "Darwin":
         r = subprocess.run(
             ["osascript", "-e", 'POSIX path of (choose folder with prompt "Chọn thư mục lưu đầu ra (Output)")'],
-            capture_output=True, text=True,
+            capture_output=True,
+            text=True,
         )
         if r.returncode != 0:
             return dict(cancelled=True)
@@ -573,12 +641,12 @@ def api_pick_folder():
 _VOICES_CACHE = None
 
 
-def api_voices(refresh=False):
+def api_voices(refresh: bool = False) -> dict:
     global _VOICES_CACHE
     if _VOICES_CACHE is not None and not refresh:
         return _VOICES_CACHE
     try:
-        import asyncio, edge_tts
+        import edge_tts
     except ImportError:
         raise ApiError("Chưa cài thư viện edge-tts", 503)
     try:
@@ -609,7 +677,7 @@ PREVIEW_SAMPLE = {
 }
 
 
-def api_voice_preview(body):
+def api_voice_preview(body: dict) -> dict:
     lang = body.get("lang", "vi")
     if lang not in LANGS:
         raise ApiError("ngôn ngữ không hợp lệ")
@@ -619,7 +687,7 @@ def api_voice_preview(body):
     rate = str(body.get("rate") or "+0%").strip() or "+0%"
     text = str(body.get("text") or PREVIEW_SAMPLE[lang]).strip()[:300]
     try:
-        import asyncio, edge_tts
+        import edge_tts
     except ImportError:
         raise ApiError("Chưa cài thư viện edge-tts", 503)
     pdir = os.path.join(WORK_DIR, "voice_preview")
@@ -637,165 +705,4 @@ def api_voice_preview(body):
             if os.path.exists(tmp):
                 os.remove(tmp)
             raise ApiError(f"Không tạo được mẫu nghe thử: {e}", 502)
-    return dict(url=f"/files/work/voice_preview/{key}.mp3", voice=voice, rate=rate)
-
-
-# ------------------------------------------------------------------ HTTP
-class Handler(BaseHTTPRequestHandler):
-    server_version = "ChemWeb/1.0"
-
-    def log_message(self, *a):
-        pass
-
-    def guard(self):
-        """Chỉ nhận yêu cầu từ chính máy này: chặn DNS rebinding (Host) và trang web lạ gọi sang (Origin)."""
-        if self.headers.get("Host", "").split(":")[0] not in ("localhost", "127.0.0.1"):
-            raise ApiError("Host không hợp lệ", 403)
-        o = self.headers.get("Origin")
-        if o and urllib.parse.urlparse(o).hostname not in ("localhost", "127.0.0.1"):
-            raise ApiError("Origin không hợp lệ", 403)
-
-    def send_json(self, obj, code=200):
-        data = json.dumps(obj, ensure_ascii=False).encode("utf-8")
-        self.send_response(code)
-        self.send_header("Content-Type", "application/json; charset=utf-8"); self.send_header("Content-Length", str(len(data)))
-        self.send_header("Cache-Control", "no-store"); self.end_headers(); self.wfile.write(data)
-
-    def body(self):
-        if "application/json" not in self.headers.get("Content-Type", ""):
-            raise ApiError("cần Content-Type: application/json", 415)
-        n = int(self.headers.get("Content-Length", 0))
-        if n > 5_000_000:
-            raise ApiError("dữ liệu quá lớn", 413)
-        try:
-            return json.loads(self.rfile.read(n) or b"{}")
-        except ValueError:
-            raise ApiError("JSON không hợp lệ")
-
-    def serve_file(self, path):
-        size = os.path.getsize(path); ctype = mimetypes.guess_type(path)[0] or "application/octet-stream"
-        start, end, code = 0, size - 1, 200
-        m = re.match(r"bytes=(\d*)-(\d*)$", self.headers.get("Range", ""))
-        if m and (m.group(1) or m.group(2)):
-            a, b = m.groups()
-            if a == "":
-                start = max(0, size - int(b))
-            else:
-                start = int(a); end = min(end, int(b)) if b else end
-            code = 206
-        if start > end or start >= size:
-            self.send_response(416); self.send_header("Content-Range", f"bytes */{size}"); self.end_headers(); return
-        self.send_response(code)
-        self.send_header("Content-Type", ctype); self.send_header("Accept-Ranges", "bytes"); self.send_header("Content-Length", str(end - start + 1))
-        self.send_header("Cache-Control", "no-cache")
-        if code == 206:
-            self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
-        self.end_headers()
-        try:
-            with open(path, "rb") as f:
-                f.seek(start); left = end - start + 1
-                while left > 0:
-                    chunk = f.read(min(65536, left))
-                    if not chunk:
-                        break
-                    self.wfile.write(chunk); left -= len(chunk)
-        except (BrokenPipeError, ConnectionResetError):
-            pass
-
-    def route(self, method):
-        self.guard()
-        u = urllib.parse.urlparse(self.path); path = urllib.parse.unquote(u.path); qs = urllib.parse.parse_qs(u.query)
-        if method == "GET" and path in ("/", "/index.html"):
-            return self.serve_file(os.path.join(WEB_DIR, "index.html"))
-        m = re.match(r"/files/(out|work)/(.+)$", path)
-        if method == "GET" and m:
-            root = os.path.realpath(file_roots()[m.group(1)]); p = os.path.realpath(os.path.join(root, m.group(2)))
-            if not p.startswith(root + os.sep) or not os.path.isfile(p):
-                raise ApiError("không có file", 404)
-            return self.serve_file(p)
-        if not path.startswith("/api/"):
-            raise ApiError("không tìm thấy", 404)
-        if method == "GET":
-            if path == "/api/elements": return self.send_json(api_elements())
-            if path == "/api/config": return self.send_json(read_json(CONFIG))
-            if path == "/api/voices": return self.send_json(api_voices(qs.get("refresh", ["0"])[0] == "1"))
-            if path == "/api/auto": return self.send_json(AUTO.status())
-            if path == "/api/jobs": return self.send_json(dict(jobs=JOBS.list()))
-            if (m := re.match(r"/api/jobs/(\d+)$", path)): return self.send_json(JOBS.log(m.group(1), int(qs.get("from", ["0"])[0])))
-            if (m := re.match(r"/api/element/(\d+)$", path)): return self.send_json(read_json(get_path(int(m.group(1)))))
-            if (m := re.match(r"/api/outputs/(\d+)$", path)): return self.send_json(api_outputs(int(m.group(1))))
-            if (m := re.match(r"/api/narration/(\d+)$", path)): return self.send_json(api_narration(int(m.group(1))))
-            if (m := re.match(r"/api/script/(\d+)$", path)): return self.send_json(api_script(int(m.group(1))))
-        else:
-            b = self.body()
-            if method == "PUT" and (m := re.match(r"/api/element/(\d+)$", path)): return self.send_json(save_element(int(m.group(1)), b))
-            if method == "PUT" and path == "/api/config": return self.send_json(api_config_put(b))
-            if method == "POST":
-                if path == "/api/element/new": return self.send_json(new_element(b))
-                if path == "/api/jobs":
-                    args = build_args(b)
-                    title = f"{b['cmd']} {b.get('target', 'all')} [{b.get('lang', 'all')}]" + (" · không giọng" if b.get("no_voice") else "")
-                    return self.send_json(dict(id=JOBS.add(title, args)))
-                if path == "/api/check":
-                    rc, out, err = run_sync(["check", str(b.get("target", "all")), "--lang", "all"])
-                    return self.send_json(dict(ok=rc == 0, lines=(out + err).strip().split("\n")))
-                if (m := re.match(r"/api/jobs/(\d+)/cancel$", path)):
-                    JOBS.cancel(m.group(1)); return self.send_json(dict(ok=True))
-                if (m := re.match(r"/api/open_folder/(\d+)$", path)):
-                    return self.send_json(api_open_folder(int(m.group(1))))
-                if path == "/api/voice_preview":
-                    return self.send_json(api_voice_preview(b))
-                if path == "/api/pick_folder":
-                    return self.send_json(api_pick_folder())
-                if path == "/api/auto/trigger":
-                    return self.send_json(AUTO.trigger())
-                if path == "/api/auto/toggle":
-                    return self.send_json(AUTO.set_enabled(bool(b.get("enabled", True))))
-        raise ApiError("không tìm thấy", 404)
-
-    def handle_any(self, method):
-        try:
-            self.route(method)
-        except ApiError as e:
-            self.send_json(dict(error=str(e)), e.code)
-        except Exception as e:
-            self.send_json(dict(error=f"lỗi máy chủ: {e}"), 500)
-
-    def do_GET(self): self.handle_any("GET")
-    def do_POST(self): self.handle_any("POST")
-    def do_PUT(self): self.handle_any("PUT")
-
-
-def serve(port=8787, open_browser=True):
-    for d in (get_out_dir(), WORK_DIR):
-        os.makedirs(d, exist_ok=True)
-    AUTO.start()
-    srv = None
-    for p in range(port, port + 20):
-        try:
-            srv = ThreadingHTTPServer(("127.0.0.1", p), Handler)
-            port = p
-            break
-        except OSError:
-            continue
-    if srv is None:
-        raise RuntimeError(f"Không tìm được cổng trống từ {port} đến {port + 19}")
-    url = f"http://127.0.0.1:{port}/"
-    print(f"Bảng điều khiển: {url}   (Ctrl+C để dừng)", flush=True)
-    if open_browser:
-        threading.Timer(0.6, lambda: webbrowser.open(url)).start()
-    try:
-        srv.serve_forever()
-    except KeyboardInterrupt:
-        pass
-    finally:
-        JOBS.stop_all(); srv.server_close()
-
-
-if __name__ == "__main__":
-    import argparse
-    ap = argparse.ArgumentParser(description="Hoá Học 30 Giây — Web Server")
-    ap.add_argument("--port", type=int, default=8787)
-    ap.add_argument("--no-browser", action="store_true")
-    a = ap.parse_args()
-    serve(a.port, not a.no_browser)
+    return dict(url=f"/creator/files/work/voice_preview/{key}.mp3", voice=voice, rate=rate)

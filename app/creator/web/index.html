@@ -137,10 +137,11 @@ const EDGE_VOICES = ["vi-VN-HoaiMyNeural", "vi-VN-NamMinhNeural", "en-US-AndrewN
 const state = { els: [], z: null, tab: "overview", cur: null, dirty: false, narr: null, jobs: [], openJob: null, logs: {}, seen: null, filter: "all", q: "" };
 
 async function api(url, method, body) {
+  const fullUrl = url.startsWith("/api/") ? "/api/creator/" + url.slice(5) : url;
   const opt = { method: method || (body ? "POST" : "GET") };
   if (body !== undefined) { opt.headers = { "Content-Type": "application/json" }; opt.body = JSON.stringify(body); }
-  const r = await fetch(url, opt); const t = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(t.error || r.statusText);
+  const r = await fetch(fullUrl, opt); const t = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(t.error || t.detail || r.statusText);
   return t;
 }
 function toast(msg, bad) {

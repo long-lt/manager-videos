@@ -9,3 +9,7 @@ google-api-python-client>=2.150,<3.0
 google-auth>=2.35,<3.0
 google-auth-httplib2>=0.2,<1.0
 httplib2>=0.22,<1.0
+pillow>=10.0
+numpy>=1.26
+fonttools>=4.50
+edge-tts>=6.1

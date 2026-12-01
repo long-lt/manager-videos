@@ -58,10 +58,16 @@ function statusBadge(status) { return `<span class="job-status ${escapeHtml(stat
 function showSection(name) {
   document.querySelectorAll('.page-section').forEach(el => el.classList.toggle('active', el.id === `section-${name}`));
   document.querySelectorAll('.nav-item').forEach(el => el.classList.toggle('active', el.dataset.nav === name));
-  const headings = {overview:'Tổng quan',videos:'Thư viện video',publish:'Tạo lịch đăng',accounts:'Tài khoản',history:'Lịch sử đăng'};
+  const headings = {overview:'Tổng quan',creator:'Tạo video',videos:'Thư viện video',publish:'Tạo lịch đăng',accounts:'Tài khoản',history:'Lịch sử đăng'};
   $('page-heading').textContent = headings[name] || 'Shorts Manager';
   if (location.hash !== `#${name}`) history.replaceState(null, '', `#${name}`);
   if (name === 'publish') renderTargets();
+  if (name === 'creator') {
+    const frame = $('creator-frame');
+    if (frame && !frame.getAttribute('src')) {
+      frame.setAttribute('src', '/creator/');
+    }
+  }
 }
 
 document.querySelectorAll('[data-nav]').forEach(el => el.addEventListener('click', e => { e.preventDefault(); showSection(el.dataset.nav); }));
