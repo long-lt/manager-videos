@@ -1,0 +1,192 @@
+{
+ "z": 16,
+ "symbol": "S",
+ "name_vi": "Lưu huỳnh",
+ "name_en": "Sulfur",
+ "mass": "32.06",
+ "neutrons": 16,
+ "shells": [
+  2,
+  8,
+  6
+ ],
+ "group": 16,
+ "period": 3,
+ "type_vi": "phi kim, rắn",
+ "type_en": "nonmetal, solid",
+ "intro": {
+  "formula": [
+   [
+    "sulfur",
+    "yellow"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ tên Latin sulfur."
+ },
+ "captions": {
+  "atom": "16 proton, 16 nơtron, 16 electron",
+  "table": "Phi kim thuộc nhóm 16",
+  "compound": "Lưu huỳnh thường tạo phân tử vòng gồm 8 nguyên tử S₈",
+  "reaction": "Lưu huỳnh cháy trong oxi với ngọn lửa xanh"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "S8",
+  "big": "S₈",
+  "top": "VÒNG PHÂN TỬ S₈",
+  "formula": [
+   [
+    "8S",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "S₈",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "8 liên kết cộng hóa trị đơn tạo thành vòng"
+   ],
+   [
+    "CẤU TRÚC",
+    "blue",
+    "8 nguyên tử S nối thành vòng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu vàng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "S8"
+   ],
+   [
+    8,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    8,
+    "SO2"
+   ]
+  ],
+  "note": "+ ngọn lửa xanh",
+  "rows": [
+   [
+    "PHI KIM",
+    "pink",
+    "lưu huỳnh  S₈"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "lưu huỳnh đioxit  SO₂"
+   ]
+  ],
+  "seo": "Lưu huỳnh cháy trong oxi tạo lưu huỳnh đioxit với ngọn lửa xanh: S₈ + 8O₂ → 8SO₂."
+ },
+ "facts": [
+  [
+   "MÀU SẮC",
+   "lưu huỳnh nguyên chất thường có màu vàng"
+  ],
+  [
+   "PROTEIN",
+   "có trong hai amino acid cysteine và methionine"
+  ],
+  [
+   "MƯA AXIT",
+   "SO₂ trong khí quyển có thể góp phần tạo mưa axit"
+  ]
+ ],
+ "next": {
+  "name_vi": "Clo",
+  "symbol": "Cl",
+  "name_en": "Chlorine"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Latin word sulfur."
+  },
+  "captions": {
+   "atom": "16 protons, 16 neutrons, 16 electrons",
+   "table": "A nonmetal in group 16",
+   "compound": "Sulfur commonly forms ring-shaped S₈ molecules",
+   "reaction": "Sulfur burns in oxygen with a blue flame"
+  },
+  "compound": {
+   "top": "S₈ RING MOLECULE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "8 single covalent bonds form a ring"
+    ],
+    [
+     "STRUCTURE",
+     "blue",
+     "8 sulfur atoms joined in a ring"
+    ],
+    [
+     "STATE",
+     "purple",
+     "yellow solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ blue flame",
+   "rows": [
+    [
+     "NONMETAL",
+     "pink",
+     "sulfur  S₈"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "sulfur dioxide  SO₂"
+    ]
+   ],
+   "seo": "Sulfur burns in oxygen with a blue flame, forming sulfur dioxide: S₈ + 8O₂ → 8SO₂."
+  },
+  "facts": [
+   [
+    "COLOR",
+    "pure sulfur is commonly yellow"
+   ],
+   [
+    "PROTEINS",
+    "found in the amino acids cysteine and methionine"
+   ],
+   [
+    "ACID RAIN",
+    "atmospheric SO₂ can contribute to acid rain"
+   ]
+  ]
+ }
+}

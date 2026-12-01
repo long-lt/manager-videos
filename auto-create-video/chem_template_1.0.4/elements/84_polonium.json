@@ -1,0 +1,203 @@
+{
+ "z": 84,
+ "symbol": "Po",
+ "name_vi": "Poloni",
+ "name_en": "Polonium",
+ "mass": "(209)",
+ "neutrons": 125,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  6
+ ],
+ "group": 16,
+ "period": 6,
+ "type_vi": "kim loại sau chuyển tiếp phóng xạ, rắn",
+ "type_en": "radioactive post-transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Polonia",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo Poland (Ba Lan), quê hương của Marie Curie."
+ },
+ "captions": {
+  "atom": "84 proton, 125 nơtron, 84 electron",
+  "table": "thuộc nhóm 16, chu kỳ 6",
+  "compound": "tạo hợp chất poloni đioxit",
+  "reaction": "+ phương trình biểu diễn sự tạo poloni đioxit; đây là chất phóng xạ nguy hiểm."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "PoO2",
+  "big": "PoO₂",
+  "top": "POLONI ĐIOXIT",
+  "formula": [
+   [
+    "Po",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "PoO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit của poloni(IV)"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Po : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn; mọi thao tác cần kiểm soát phóng xạ"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Po"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "PoO2"
+   ]
+  ],
+  "note": "+ phương trình biểu diễn sự tạo poloni đioxit; đây là chất phóng xạ nguy hiểm.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "poloni  Po"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "poloni đioxit  PoO₂"
+   ]
+  ],
+  "seo": "+ phương trình biểu diễn sự tạo poloni đioxit; đây là chất phóng xạ nguy hiểm. Phương trình minh họa: Po + O₂ → PoO₂."
+ },
+ "facts": [
+  [
+   "PHÓNG XẠ",
+   "poloni không có đồng vị bền; Po-209 là đồng vị tham chiếu"
+  ],
+  [
+   "NGUỒN NHIỆT",
+   "một số đồng vị poloni tỏa nhiệt khi phân rã alpha"
+  ],
+  [
+   "AN TOÀN",
+   "poloni rất độc do phát xạ alpha nếu xâm nhập vào cơ thể"
+  ]
+ ],
+ "next": {
+  "name_vi": "Astatin",
+  "symbol": "At",
+  "name_en": "Astatine"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Poland, the homeland of Marie Curie."
+  },
+  "captions": {
+   "atom": "84 protons, 125 neutrons, 84 electrons",
+   "table": "group 16, period 6",
+   "compound": "forms poloni đioxit",
+   "reaction": "+ represents formation of polonium dioxide; the substance is dangerously radioactive."
+  },
+  "compound": {
+   "top": "POLONIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "polonium(IV) oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Po : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid; all handling requires radiological controls"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ represents formation of polonium dioxide; the substance is dangerously radioactive.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "polonium  Po"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Polonium compound  PoO₂"
+    ]
+   ],
+   "seo": "+ represents formation of polonium dioxide; the substance is dangerously radioactive. Illustrative equation: Po + O₂ → PoO₂."
+  },
+  "facts": [
+   [
+    "RADIOACTIVE",
+    "polonium has no stable isotopes; Po-209 is a reference nuclide"
+   ],
+   [
+    "HEAT SOURCE",
+    "some polonium isotopes release heat through alpha decay"
+   ],
+   [
+    "SAFETY",
+    "polonium is extremely hazardous if alpha-emitting material enters the body"
+   ]
+  ]
+ }
+}

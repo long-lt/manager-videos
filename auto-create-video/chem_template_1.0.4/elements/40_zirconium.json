@@ -1,0 +1,210 @@
+{
+  "z": 40,
+  "symbol": "Zr",
+  "name_vi": "Zirconi",
+  "name_en": "Zirconium",
+  "mass": "91.224",
+  "neutrons": 50,
+  "shells": [
+    2,
+    8,
+    18,
+    10,
+    2
+  ],
+  "group": 4,
+  "period": 5,
+  "type_vi": "kim loại chuyển tiếp, rắn",
+  "type_en": "transition metal, solid",
+  "intro": {
+    "formula": [
+      [
+        "zircon",
+        "pink"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "ium",
+        "blue"
+      ]
+    ],
+    "caption": "Tên lấy từ khoáng vật zircon; tên khoáng vật có gốc Ba Tư “zargun”"
+  },
+  "captions": {
+    "atom": "40 proton, 50 nơtron, 40 electron",
+    "table": "Nhóm 4, chu kỳ 5",
+    "compound": "Zirconi đioxit ZrO₂ là vật liệu gốm bền nhiệt",
+    "reaction": "Zirconi phản ứng với oxi tạo zirconi đioxit"
+  },
+  "compound": {
+    "kind": "ionic",
+    "mol": "ZrO2",
+    "big": "ZrO₂",
+    "top": "ZIRCONI ĐIOXIT",
+    "formula": [
+      [
+        "Zr",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "O₂",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "ZrO₂",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "mạng tinh thể oxit bền"
+      ],
+      [
+        "TỈ LỆ",
+        "blue",
+        "1 Zr : 2 O"
+      ],
+      [
+        "TRẠNG THÁI",
+        "purple",
+        "chất rắn gốm màu trắng"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        1,
+        "atom:Zr"
+      ],
+      [
+        1,
+        "O2"
+      ]
+    ],
+    "products": [
+      [
+        1,
+        "ZrO2"
+      ]
+    ],
+    "note": "+ tạo lớp oxit bền",
+    "rows": [
+      [
+        "KIM LOẠI",
+        "pink",
+        "zirconi  Zr"
+      ],
+      [
+        "OXI",
+        "orange",
+        "O₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "zirconi đioxit  ZrO₂"
+      ]
+    ],
+    "seo": "Zirconi phản ứng với oxi khi đun nóng, tạo zirconi đioxit ZrO₂: Zr + O₂ → ZrO₂."
+  },
+  "facts": [
+    [
+      "CHỐNG ĂN MÒN",
+      "có khả năng chống ăn mòn tốt"
+    ],
+    [
+      "CÔNG NGHIỆP HẠT NHÂN",
+      "hợp kim zirconi dùng làm vỏ bọc nhiên liệu hạt nhân"
+    ],
+    [
+      "GỐM KỸ THUẬT",
+      "ZrO₂ dùng trong gốm và vật liệu chịu nhiệt"
+    ]
+  ],
+  "next": {
+    "name_vi": "Niobi",
+    "symbol": "Nb",
+    "name_en": "Niobium"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named after the mineral zircon; the mineral name traces to Persian “zargun”"
+    },
+    "captions": {
+      "atom": "40 protons, 50 neutrons, 40 electrons",
+      "table": "Group 4, period 5",
+      "compound": "Zirconium dioxide ZrO₂ is a heat-resistant ceramic material",
+      "reaction": "Zirconium reacts with oxygen to form zirconium dioxide"
+    },
+    "compound": {
+      "top": "ZIRCONIUM DIOXIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "stable oxide crystal lattice"
+        ],
+        [
+          "RATIO",
+          "blue",
+          "1 Zr : 2 O"
+        ],
+        [
+          "STATE",
+          "purple",
+          "white ceramic solid"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ forms a stable oxide layer",
+      "rows": [
+        [
+          "METAL",
+          "pink",
+          "zirconium  Zr"
+        ],
+        [
+          "OXYGEN",
+          "orange",
+          "O₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "zirconium dioxide  ZrO₂"
+        ]
+      ],
+      "seo": "When heated, zirconium reacts with oxygen to form zirconium dioxide ZrO₂: Zr + O₂ → ZrO₂."
+    },
+    "facts": [
+      [
+        "CORROSION RESISTANCE",
+        "has excellent corrosion resistance"
+      ],
+      [
+        "NUCLEAR INDUSTRY",
+        "zirconium alloys are used for nuclear fuel cladding"
+      ],
+      [
+        "TECHNICAL CERAMICS",
+        "ZrO₂ is used in ceramics and heat-resistant materials"
+      ]
+    ]
+  }
+}

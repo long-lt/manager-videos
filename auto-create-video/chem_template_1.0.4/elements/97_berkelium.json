@@ -1,0 +1,204 @@
+{
+ "z": 97,
+ "symbol": "Bk",
+ "name_vi": "Berkeli",
+ "name_en": "Berkelium",
+ "mass": "(247)",
+ "neutrons": 150,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  27,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Berkeley",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ thành phố Berkeley, California, nơi nguyên tố được phát hiện."
+ },
+ "captions": {
+  "atom": "97 proton, 150 nơtron, 97 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất berkeli đioxit",
+  "reaction": "+ hợp chất oxit của berkeli được nghiên cứu ở quy mô vi lượng."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "BkO2",
+  "big": "BkO₂",
+  "top": "BERKELI ĐIOXIT",
+  "formula": [
+   [
+    "Bk",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "BkO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit actinide"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Bk : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn được nghiên cứu ở lượng rất nhỏ"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Bk"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "BkO2"
+   ]
+  ],
+  "note": "+ hợp chất oxit của berkeli được nghiên cứu ở quy mô vi lượng.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "berkeli  Bk"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "berkeli đioxit  BkO₂"
+   ]
+  ],
+  "seo": "+ hợp chất oxit của berkeli được nghiên cứu ở quy mô vi lượng. Phương trình minh họa: Bk + O₂ → BkO₂."
+ },
+ "facts": [
+  [
+   "TỔNG HỢP",
+   "được tạo ra tại Berkeley năm 1949"
+  ],
+  [
+   "ĐỒNG VỊ",
+   "Bk-249 là đồng vị quan trọng trong tổng hợp nguyên tố nặng hơn"
+  ],
+  [
+   "ĐỘ HIẾM",
+   "chỉ tạo được lượng rất nhỏ; tính chất được nghiên cứu bằng hóa học vi lượng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Californi",
+  "symbol": "Cf",
+  "name_en": "Californium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Berkeley, California, where it was discovered."
+  },
+  "captions": {
+   "atom": "97 protons, 150 neutrons, 97 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms berkeli đioxit",
+   "reaction": "+ berkelium oxides are studied on a micro-scale."
+  },
+  "compound": {
+   "top": "BERKELIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "actinide oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Bk : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid studied in very small quantities"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ berkelium oxides are studied on a micro-scale.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "berkelium  Bk"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Berkelium compound  BkO₂"
+    ]
+   ],
+   "seo": "+ berkelium oxides are studied on a micro-scale. Illustrative equation: Bk + O₂ → BkO₂."
+  },
+  "facts": [
+   [
+    "SYNTHETIC",
+    "first synthesized at Berkeley in 1949"
+   ],
+   [
+    "ISOTOPES",
+    "berkelium-249 is important in synthesizing heavier elements"
+   ],
+   [
+    "SCARCITY",
+    "only tiny amounts can be produced; properties are studied by microchemistry"
+   ]
+  ]
+ }
+}

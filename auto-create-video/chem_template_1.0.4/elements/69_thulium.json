@@ -1,0 +1,203 @@
+{
+ "z": 69,
+ "symbol": "Tm",
+ "name_vi": "Thuli",
+ "name_en": "Thulium",
+ "mass": "168.93422",
+ "neutrons": 99,
+ "shells": [
+  2,
+  8,
+  18,
+  31,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Thule",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ “Thule”, tên cổ chỉ vùng cực Bắc xa xôi."
+ },
+ "captions": {
+  "atom": "69 proton, 99 nơtron, 69 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất thuli oxit",
+  "reaction": "+ thuli tạo oxit khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Tm2O3",
+  "big": "Tm₂O₃",
+  "top": "THULI OXIT",
+  "formula": [
+   [
+    "4Tm",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Tm₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Tm : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng ngà"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Tm"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Tm2O3"
+   ]
+  ],
+  "note": "+ thuli tạo oxit khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "thuli  Tm"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "thuli oxit  Tm₂O₃"
+   ]
+  ],
+  "seo": "+ thuli tạo oxit khi bị oxi hóa. Phương trình minh họa: 4Tm + 3O₂ → 2Tm₂O₃."
+ },
+ "facts": [
+  [
+   "TIA X",
+   "Tm-170 từng được dùng trong một số nguồn tia X di động"
+  ],
+  [
+   "LASER",
+   "laser thuli phát ở vùng hồng ngoại khoảng 2 micromet"
+  ],
+  [
+   "HIẾM",
+   "là một trong các nguyên tố đất hiếm có độ phong phú thấp"
+  ]
+ ],
+ "next": {
+  "name_vi": "Ytterbi",
+  "symbol": "Yb",
+  "name_en": "Ytterbium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after “Thule”, an ancient name for the far north."
+  },
+  "captions": {
+   "atom": "69 protons, 99 neutrons, 69 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms thuli oxit",
+   "reaction": "+ thulium forms an oxide when oxidized."
+  },
+  "compound": {
+   "top": "THULIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Tm : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "off-white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ thulium forms an oxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "thulium  Tm"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Thulium compound  Tm₂O₃"
+    ]
+   ],
+   "seo": "+ thulium forms an oxide when oxidized. Illustrative equation: 4Tm + 3O₂ → 2Tm₂O₃."
+  },
+  "facts": [
+   [
+    "X-RAY SOURCES",
+    "Tm-170 has been used in some portable X-ray sources"
+   ],
+   [
+    "LASERS",
+    "thulium lasers emit in the infrared near 2 micrometres"
+   ],
+   [
+    "RARE EARTH",
+    "one of the less abundant rare-earth elements"
+   ]
+  ]
+ }
+}

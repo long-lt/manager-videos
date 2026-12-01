@@ -1,0 +1,203 @@
+{
+ "z": 63,
+ "symbol": "Eu",
+ "name_vi": "Europi",
+ "name_en": "Europium",
+ "mass": "151.964",
+ "neutrons": 90,
+ "shells": [
+  2,
+  8,
+  18,
+  25,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Europa",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo châu Âu (Europe)."
+ },
+ "captions": {
+  "atom": "63 proton, 90 nơtron, 63 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất europi(iii) oxit",
+  "reaction": "+ europi bị oxi hóa tạo europi(III) oxit."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Eu2O3",
+  "big": "Eu₂O₃",
+  "top": "EUROPI(III) OXIT",
+  "formula": [
+   [
+    "4Eu",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Eu₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit ion của europi(III)"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Eu : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "bột rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Eu"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Eu2O3"
+   ]
+  ],
+  "note": "+ europi bị oxi hóa tạo europi(III) oxit.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "europi  Eu"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "europi(iii) oxit  Eu₂O₃"
+   ]
+  ],
+  "seo": "+ europi bị oxi hóa tạo europi(III) oxit. Phương trình minh họa: 4Eu + 3O₂ → 2Eu₂O₃."
+ },
+ "facts": [
+  [
+   "MÀU ĐỎ",
+   "Eu³⁺ tạo phát xạ đỏ trong nhiều phosphor màn hình và đèn"
+  ],
+  [
+   "MÀU XANH",
+   "Eu²⁺ có thể tạo phát xạ xanh trong một số vật liệu phát quang"
+  ],
+  [
+   "TIỀN EURO",
+   "một số đặc tính phát quang được dùng để chống làm giả tiền giấy euro"
+  ]
+ ],
+ "next": {
+  "name_vi": "Gadolini",
+  "symbol": "Gd",
+  "name_en": "Gadolinium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the continent of Europe."
+  },
+  "captions": {
+   "atom": "63 protons, 90 neutrons, 63 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms europi(iii) oxit",
+   "reaction": "+ europium oxidizes to form europium(III) oxide."
+  },
+  "compound": {
+   "top": "EUROPIUM(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic europium(III) oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Eu : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid powder"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ europium oxidizes to form europium(III) oxide.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "europium  Eu"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Europium compound  Eu₂O₃"
+    ]
+   ],
+   "seo": "+ europium oxidizes to form europium(III) oxide. Illustrative equation: 4Eu + 3O₂ → 2Eu₂O₃."
+  },
+  "facts": [
+   [
+    "RED PHOSPHOR",
+    "Eu³⁺ emits red light in many display and lamp phosphors"
+   ],
+   [
+    "BLUE PHOSPHOR",
+    "Eu²⁺ can emit blue light in some luminescent materials"
+   ],
+   [
+    "EURO BANKNOTES",
+    "its luminescence is used in anti-counterfeiting features on euro banknotes"
+   ]
+  ]
+ }
+}

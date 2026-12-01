@@ -1,0 +1,203 @@
+{
+ "z": 75,
+ "symbol": "Re",
+ "name_vi": "Rheni",
+ "name_en": "Rhenium",
+ "mass": "186.207",
+ "neutrons": 112,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  13,
+  2
+ ],
+ "group": 7,
+ "period": 6,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Rhenus",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ “Rhenus”, tên Latin của sông Rhine."
+ },
+ "captions": {
+  "atom": "75 proton, 112 nơtron, 75 electron",
+  "table": "thuộc nhóm 7, chu kỳ 6",
+  "compound": "tạo hợp chất rheni hepta oxit",
+  "reaction": "+ rheni tạo heptaoxit ở trạng thái oxi hóa cao khi đốt trong oxi."
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "Re2O7",
+  "big": "Re₂O₇",
+  "top": "RHENI HEPTA OXIT",
+  "formula": [
+   [
+    "4Re",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "7O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Re₂O₇",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit phân tử có tính axit"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Re : 7 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu vàng nhạt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Re"
+   ],
+   [
+    7,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Re2O7"
+   ]
+  ],
+  "note": "+ rheni tạo heptaoxit ở trạng thái oxi hóa cao khi đốt trong oxi.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "rheni  Re"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "rheni hepta oxit  Re₂O₇"
+   ]
+  ],
+  "seo": "+ rheni tạo heptaoxit ở trạng thái oxi hóa cao khi đốt trong oxi. Phương trình minh họa: 4Re + 7O₂ → 2Re₂O₇."
+ },
+ "facts": [
+  [
+   "ĐỘNG CƠ PHẢN LỰC",
+   "rheni được thêm vào siêu hợp kim cho cánh tuabin chịu nhiệt"
+  ],
+  [
+   "XÚC TÁC",
+   "rheni-platin là xúc tác trong một số quá trình lọc dầu"
+  ],
+  [
+   "HIẾM",
+   "rheni là một trong những nguyên tố kim loại hiếm trong vỏ Trái Đất"
+  ]
+ ],
+ "next": {
+  "name_vi": "Osmi",
+  "symbol": "Os",
+  "name_en": "Osmium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after “Rhenus”, the Latin name for the Rhine River."
+  },
+  "captions": {
+   "atom": "75 protons, 112 neutrons, 75 electrons",
+   "table": "group 7, period 6",
+   "compound": "forms rheni hepta oxit",
+   "reaction": "+ rhenium can form the high-oxidation-state heptoxide when burned in oxygen."
+  },
+  "compound": {
+   "top": "RHENIUM HEPTOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "molecular acidic oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Re : 7 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "pale-yellow solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ rhenium can form the high-oxidation-state heptoxide when burned in oxygen.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "rhenium  Re"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Rhenium compound  Re₂O₇"
+    ]
+   ],
+   "seo": "+ rhenium can form the high-oxidation-state heptoxide when burned in oxygen. Illustrative equation: 4Re + 7O₂ → 2Re₂O₇."
+  },
+  "facts": [
+   [
+    "JET ENGINES",
+    "rhenium is added to superalloys for heat-resistant turbine blades"
+   ],
+   [
+    "CATALYSTS",
+    "rhenium-platinum catalysts are used in some petroleum-refining processes"
+   ],
+   [
+    "RARE METAL",
+    "rhenium is one of the rarer metals in Earth’s crust"
+   ]
+  ]
+ }
+}

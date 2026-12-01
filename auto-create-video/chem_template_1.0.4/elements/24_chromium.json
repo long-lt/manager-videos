@@ -1,0 +1,201 @@
+{
+ "z": 24,
+ "symbol": "Cr",
+ "name_vi": "Crom",
+ "name_en": "Chromium",
+ "mass": "51.996",
+ "neutrons": 28,
+ "shells": [
+  2,
+  8,
+  13,
+  1
+ ],
+ "group": 6,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "chroma",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ tiếng Hy Lạp chroma, nghĩa là màu sắc."
+ },
+ "captions": {
+  "atom": "24 proton, 28 nơtron, 24 electron",
+  "table": "Kim loại chuyển tiếp thuộc nhóm 6",
+  "compound": "Cr₂O₃ là crom(III) oxit, có màu xanh lục",
+  "reaction": "Crom phản ứng với oxi khi đun nóng, tạo crom(III) oxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Cr2O3",
+  "big": "Cr₂O₃",
+  "top": "CROM(III) OXIT",
+  "formula": [
+   [
+    "4Cr",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Cr₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng oxit bền"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "2 Cr : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu xanh lục"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Cr"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Cr2O3"
+   ]
+  ],
+  "note": "+ tạo lớp oxit bền bảo vệ bề mặt",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "crom  Cr"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "crom(III) oxit  Cr₂O₃"
+   ]
+  ],
+  "seo": "Crom phản ứng với oxi khi đun nóng tạo crom(III) oxit Cr₂O₃: 4Cr + 3O₂ → 2Cr₂O₃. Lớp oxit rất mỏng trên bề mặt giúp crom chống ăn mòn."
+ },
+ "facts": [
+  [
+   "THÉP KHÔNG GỈ",
+   "crom giúp thép tăng khả năng chống ăn mòn"
+  ],
+  [
+   "MẠ KIM LOẠI",
+   "lớp mạ crom tạo bề mặt sáng và cứng"
+  ],
+  [
+   "MÀU SẮC",
+   "nhiều hợp chất crom có màu đặc trưng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Mangan",
+  "symbol": "Mn",
+  "name_en": "Manganese"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Greek word chroma, meaning color."
+  },
+  "captions": {
+   "atom": "24 protons, 28 neutrons, 24 electrons",
+   "table": "A transition metal in group 6",
+   "compound": "Cr₂O₃ is chromium(III) oxide, which is green",
+   "reaction": "Chromium reacts with oxygen when heated to form chromium(III) oxide"
+  },
+  "compound": {
+   "top": "CHROMIUM(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "stable oxide lattice"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Cr : 3 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "green solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms a stable protective oxide layer",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "chromium  Cr"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "chromium(III) oxide  Cr₂O₃"
+    ]
+   ],
+   "seo": "When heated, chromium reacts with oxygen to form chromium(III) oxide Cr₂O₃: 4Cr + 3O₂ → 2Cr₂O₃. A very thin oxide layer on the surface helps chromium resist corrosion."
+  },
+  "facts": [
+   [
+    "STAINLESS STEEL",
+    "chromium helps steel resist corrosion"
+   ],
+   [
+    "METAL PLATING",
+    "chrome plating creates a bright, hard surface"
+   ],
+   [
+    "COLORS",
+    "many chromium compounds have distinctive colors"
+   ]
+  ]
+ }
+}

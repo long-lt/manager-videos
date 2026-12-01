@@ -1,0 +1,203 @@
+{
+ "z": 59,
+ "symbol": "Pr",
+ "name_vi": "Praseodymi",
+ "name_en": "Praseodymium",
+ "mass": "140.90766",
+ "neutrons": 82,
+ "shells": [
+  2,
+  8,
+  18,
+  21,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "prasios didymos",
+    "pink"
+   ]
+  ],
+  "caption": "Tên có gốc Hy Lạp “prasios didymos”, nghĩa là cặp song sinh xanh lục."
+ },
+ "captions": {
+  "atom": "59 proton, 82 nơtron, 59 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất praseodymi oxit",
+  "reaction": "+ tạo oxit hỗn hợp Pr₆O₁₁ khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Pr6O11",
+  "big": "Pr₆O₁₁",
+  "top": "PRASEODYMI OXIT",
+  "formula": [
+   [
+    "12Pr",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "11O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Pr₆O₁₁",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit hỗn hợp của praseodymi"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 6 Pr : 11 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "bột rắn sẫm màu"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    12,
+    "atom:Pr"
+   ],
+   [
+    11,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Pr6O11"
+   ]
+  ],
+  "note": "+ tạo oxit hỗn hợp Pr₆O₁₁ khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "praseodymi  Pr"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "praseodymi oxit  Pr₆O₁₁"
+   ]
+  ],
+  "seo": "+ tạo oxit hỗn hợp Pr₆O₁₁ khi bị oxi hóa. Phương trình minh họa: 12Pr + 11O₂ → 2Pr₆O₁₁."
+ },
+ "facts": [
+  [
+   "NAM CHÂM",
+   "hợp kim praseodymi có thể dùng trong nam châm hiệu năng cao"
+  ],
+  [
+   "KÍNH MÀU",
+   "một số hợp chất praseodymi tạo màu vàng-xanh cho thủy tinh"
+  ],
+  [
+   "ĐÈN CHIẾU",
+   "được dùng trong một số vật liệu phát sáng và đèn chuyên dụng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Neodymi",
+  "symbol": "Nd",
+  "name_en": "Neodymium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name derives from Greek “prasios didymos”, meaning green twin."
+  },
+  "captions": {
+   "atom": "59 protons, 82 neutrons, 59 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms praseodymi oxit",
+   "reaction": "+ forms mixed oxide Pr₆O₁₁ on oxidation."
+  },
+  "compound": {
+   "top": "PRASEODYMIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "mixed-valence praseodymium oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "6 Pr : 11 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "dark solid powder"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms mixed oxide Pr₆O₁₁ on oxidation.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "praseodymium  Pr"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Praseodymium compound  Pr₆O₁₁"
+    ]
+   ],
+   "seo": "+ forms mixed oxide Pr₆O₁₁ on oxidation. Illustrative equation: 12Pr + 11O₂ → 2Pr₆O₁₁."
+  },
+  "facts": [
+   [
+    "MAGNETS",
+    "praseodymium alloys can be used in high-performance magnets"
+   ],
+   [
+    "COLORED GLASS",
+    "some praseodymium compounds color glass yellow-green"
+   ],
+   [
+    "LIGHTING",
+    "used in some luminescent materials and specialty lamps"
+   ]
+  ]
+ }
+}

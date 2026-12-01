@@ -1,0 +1,182 @@
+{
+ "z": 99,
+ "symbol": "Es",
+ "name_vi": "Einsteini",
+ "name_en": "Einsteinium",
+ "mass": "(252)",
+ "neutrons": 153,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  29,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, chưa xác định",
+ "type_en": "radioactive actinide metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Einstein",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh nhà vật lý Albert Einstein."
+ },
+ "captions": {
+  "atom": "99 proton, 153 nơtron, 99 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Es",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Einsteini chỉ có ở lượng cực nhỏ; dữ liệu hóa học khối lượng lớn và phản ứng tạo oxit không đủ để mô tả như thí nghiệm thông thường.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Einsteini chỉ có ở lượng cực nhỏ; dữ liệu hóa học khối lượng lớn và phản ứng tạo oxit không đủ để mô tả như thí nghiệm thông thường."
+ },
+ "facts": [
+  [
+   "TỔNG HỢP",
+   "được nhận diện trong mảnh vụn thử nghiệm nhiệt hạch năm 1952"
+  ],
+  [
+   "ĐỒNG VỊ",
+   "Es-252 là đồng vị tham chiếu phổ biến trong dữ liệu nguyên tố"
+  ],
+  [
+   "VI LƯỢNG",
+   "nghiên cứu hóa học cần thiết bị chuyên biệt và lượng vật chất cực nhỏ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Fermi",
+  "symbol": "Fm",
+  "name_en": "Fermium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named in honor of physicist Albert Einstein."
+  },
+  "captions": {
+   "atom": "99 protons, 153 neutrons, 99 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Einsteinium is available only in minute amounts; bulk chemistry and oxide-forming reactions cannot be treated as ordinary experiments.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Einsteinium is available only in minute amounts; bulk chemistry and oxide-forming reactions cannot be treated as ordinary experiments."
+  },
+  "facts": [
+   [
+    "SYNTHETIC",
+    "identified in debris from a 1952 thermonuclear test"
+   ],
+   [
+    "ISOTOPES",
+    "Es-252 is a commonly cited reference isotope"
+   ],
+   [
+    "MICRO-SCALE",
+    "chemical studies require specialized equipment and extremely small samples"
+   ]
+  ]
+ }
+}

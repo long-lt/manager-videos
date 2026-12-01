@@ -1,0 +1,204 @@
+{
+ "z": 95,
+ "symbol": "Am",
+ "name_vi": "Americi",
+ "name_en": "Americium",
+ "mass": "(243)",
+ "neutrons": 148,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  25,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Americas",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo châu Mỹ (the Americas)."
+ },
+ "captions": {
+  "atom": "95 proton, 148 nơtron, 95 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất americi đioxit",
+  "reaction": "+ americi tạo americi đioxit khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "AmO2",
+  "big": "AmO₂",
+  "top": "AMERICI ĐIOXIT",
+  "formula": [
+   [
+    "Am",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "AmO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit actinide"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Am : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Am"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "AmO2"
+   ]
+  ],
+  "note": "+ americi tạo americi đioxit khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "americi  Am"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "americi đioxit  AmO₂"
+   ]
+  ],
+  "seo": "+ americi tạo americi đioxit khi bị oxi hóa. Phương trình minh họa: Am + O₂ → AmO₂."
+ },
+ "facts": [
+  [
+   "ĐẦU BÁO KHÓI",
+   "Am-241 được dùng trong nhiều đầu báo khói ion hóa"
+  ],
+  [
+   "PHÓNG XẠ",
+   "Am-241 phát hạt alpha và có chu kỳ bán rã khoảng 432 năm"
+  ],
+  [
+   "NGUỒN NƠTRON",
+   "một số nguồn Am-Be tạo nơtron cho thiết bị đo chuyên dụng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Curi",
+  "symbol": "Cm",
+  "name_en": "Curium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the Americas."
+  },
+  "captions": {
+   "atom": "95 protons, 148 neutrons, 95 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms americi đioxit",
+   "reaction": "+ americium forms americium dioxide when oxidized."
+  },
+  "compound": {
+   "top": "AMERICIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "actinide oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Am : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "black solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ americium forms americium dioxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "americium  Am"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Americium compound  AmO₂"
+    ]
+   ],
+   "seo": "+ americium forms americium dioxide when oxidized. Illustrative equation: Am + O₂ → AmO₂."
+  },
+  "facts": [
+   [
+    "SMOKE DETECTORS",
+    "Am-241 is used in many ionization smoke detectors"
+   ],
+   [
+    "RADIOACTIVE",
+    "Am-241 emits alpha particles and has a half-life of about 432 years"
+   ],
+   [
+    "NEUTRON SOURCES",
+    "some Am-Be sources provide neutrons for specialized instruments"
+   ]
+  ]
+ }
+}

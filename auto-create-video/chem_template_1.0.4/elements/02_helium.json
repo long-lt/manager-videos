@@ -1,0 +1,195 @@
+{
+ "z": 2,
+ "symbol": "He",
+ "name_vi": "Heli",
+ "name_en": "Helium",
+ "mass": "4.0026",
+ "neutrons": 2,
+ "shells": [
+  2
+ ],
+ "group": 18,
+ "period": 1,
+ "type_vi": "khí hiếm",
+ "type_en": "noble gas",
+ "intro": {
+  "formula": [
+   [
+    "helios",
+    "yellow"
+   ]
+  ],
+  "caption": "Gốc Hy Lạp “helios”: Mặt Trời"
+ },
+ "captions": {
+  "atom": "2 proton, 2 nơtron, 2 electron",
+  "table": "Khí hiếm đầu tiên trong bảng",
+  "compound": "Vỏ đã đầy nên He không bắt cặp",
+  "reaction": "He không phản ứng với oxi"
+ },
+ "compound": {
+  "kind": "none",
+  "big": "TRƠ",
+  "top": "VỎ ĐÃ ĐẦY ELECTRON",
+  "formula": [
+   [
+    "He",
+    "yellow"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "He",
+    "yellow"
+   ],
+   [
+    " ≠ ",
+    "dim"
+   ],
+   [
+    "He₂",
+    "dim"
+   ]
+  ],
+  "rows": [
+   [
+    "LỚP VỎ",
+    "yellow",
+    "đã đủ 2 electron"
+   ],
+   [
+    "LIÊN KẾT",
+    "blue",
+    "không tạo liên kết"
+   ],
+   [
+    "DẠNG TỒN TẠI",
+    "purple",
+    "đơn nguyên tử"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [
+   [
+    1,
+    "atom:He"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [],
+  "note": "",
+  "result": "KHÔNG PHẢN ỨNG",
+  "rows": [
+   [
+    "CHẤT 1",
+    "yellow",
+    "heli  He"
+   ],
+   [
+    "CHẤT 2",
+    "orange",
+    "oxi  O₂"
+   ],
+   [
+    "KẾT QUẢ",
+    "blue",
+    "không phản ứng"
+   ]
+  ],
+  "seo": "Heli là khí hiếm, không phản ứng với oxi."
+ },
+ "facts": [
+  [
+   "KHỐI LƯỢNG",
+   "nhẹ thứ hai"
+  ],
+  [
+   "BÓNG BAY",
+   "nhẹ hơn không khí"
+  ],
+  [
+   "PHÁT HIỆN",
+   "trên Mặt Trời (1868)"
+  ]
+ ],
+ "next": {
+  "name_vi": "Liti",
+  "symbol": "Li",
+  "name_en": "Lithium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Greek “helios”: the Sun"
+  },
+  "captions": {
+   "atom": "2 protons, 2 neutrons, 2 electrons",
+   "table": "First noble gas in the table",
+   "compound": "Full shell, so He doesn't pair up",
+   "reaction": "He doesn't react with oxygen"
+  },
+  "compound": {
+   "top": "FULL ELECTRON SHELL",
+   "rows": [
+    [
+     "SHELL",
+     "yellow",
+     "full, 2 electrons"
+    ],
+    [
+     "BOND",
+     "blue",
+     "forms no bonds"
+    ],
+    [
+     "FORM",
+     "purple",
+     "single atoms"
+    ]
+   ],
+   "big": "INERT"
+  },
+  "reaction": {
+   "note": "",
+   "rows": [
+    [
+     "SUBSTANCE 1",
+     "yellow",
+     "helium  He"
+    ],
+    [
+     "SUBSTANCE 2",
+     "orange",
+     "oxygen  O₂"
+    ],
+    [
+     "RESULT",
+     "blue",
+     "no reaction"
+    ]
+   ],
+   "seo": "Helium is a noble gas and does not react with oxygen.",
+   "result": "NO REACTION"
+  },
+  "facts": [
+   [
+    "MASS",
+    "second lightest"
+   ],
+   [
+    "BALLOONS",
+    "lighter than air"
+   ],
+   [
+    "DISCOVERY",
+    "on the Sun (1868)"
+   ]
+  ]
+ }
+}

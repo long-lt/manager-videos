@@ -1,0 +1,206 @@
+{
+ "z": 50,
+ "symbol": "Sn",
+ "name_vi": "Thiếc",
+ "name_en": "Tin",
+ "mass": "118.710",
+ "neutrons": 70,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  4
+ ],
+ "group": 14,
+ "period": 5,
+ "type_vi": "kim loại sau chuyển tiếp, rắn",
+ "type_en": "post-transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "stann",
+    "pink"
+   ],
+   [
+    "um",
+    "blue"
+   ]
+  ],
+  "caption": "Ký hiệu Sn bắt nguồn từ tên Latin “stannum”"
+ },
+ "captions": {
+  "atom": "50 proton, 70 nơtron, 50 electron",
+  "table": "Đứng đầu nhóm 14, chu kỳ 5",
+  "compound": "Thiếc tạo thiếc đioxit SnO₂ khi phản ứng với oxi",
+  "reaction": "Thiếc được dùng để tráng thép và chế tạo hợp kim hàn"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "SnO2",
+  "big": "SnO₂",
+  "top": "THIẾC(IV) ĐIOXIT",
+  "formula": [
+   [
+    "Sn",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "SnO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "SỐ OXI HÓA",
+    "pink",
+    "thiếc có số oxi hóa +4"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "1 Sn : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng hoặc không màu"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Sn"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "SnO2"
+   ]
+  ],
+  "note": "+ tạo thiếc đioxit bền",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "thiếc  Sn"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "thiếc đioxit  SnO₂"
+   ]
+  ],
+  "seo": "Thiếc phản ứng với oxi khi đun nóng, tạo thiếc đioxit SnO₂: Sn + O₂ → SnO₂."
+ },
+ "facts": [
+  [
+   "MẠ THIẾC",
+   "lớp thiếc bảo vệ thép trong một số loại hộp thực phẩm"
+  ],
+  [
+   "HỢP KIM ĐỒNG",
+   "thiếc kết hợp với đồng tạo đồng thiếc (bronze)"
+  ],
+  [
+   "THIẾC HÀN",
+   "nhiều hợp kim thiếc được dùng trong hàn điện tử"
+  ]
+ ],
+ "next": {
+  "name_vi": "Antimon",
+  "symbol": "Sb",
+  "name_en": "Antimony"
+ },
+ "en": {
+  "intro": {
+   "caption": "The symbol Sn comes from the Latin name “stannum”"
+  },
+  "captions": {
+   "atom": "50 protons, 70 neutrons, 50 electrons",
+   "table": "Top of group 14, period 5",
+   "compound": "Tin forms tin dioxide SnO₂ when it reacts with oxygen",
+   "reaction": "Tin is used to coat steel and make solder alloys"
+  },
+  "compound": {
+   "top": "TIN(IV) DIOXIDE",
+   "rows": [
+    [
+     "OXIDATION STATE",
+     "pink",
+     "tin is in the +4 state"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "1 Sn : 2 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white or colorless solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms stable tin dioxide",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "tin  Sn"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "tin dioxide  SnO₂"
+    ]
+   ],
+   "seo": "Tin reacts with oxygen when heated, forming tin dioxide SnO₂: Sn + O₂ → SnO₂."
+  },
+  "facts": [
+   [
+    "TIN PLATING",
+    "tin coating protects steel in some food cans"
+   ],
+   [
+    "BRONZE",
+    "tin combines with copper to form bronze"
+   ],
+   [
+    "SOLDER",
+    "many tin alloys are used in electronic solder"
+   ]
+  ]
+ }
+}

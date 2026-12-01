@@ -1,0 +1,182 @@
+{
+ "z": 87,
+ "symbol": "Fr",
+ "name_vi": "Franxi",
+ "name_en": "Francium",
+ "mass": "(223)",
+ "neutrons": 136,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  8,
+  1
+ ],
+ "group": 1,
+ "period": 7,
+ "type_vi": "kim loại kiềm phóng xạ, chưa xác định",
+ "type_en": "radioactive alkali metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "France",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo nước Pháp (France)."
+ },
+ "captions": {
+  "atom": "87 proton, 136 nơtron, 87 electron",
+  "table": "thuộc nhóm 1, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Fr",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Franxi cực kỳ hiếm và phóng xạ; tính chất hóa học chỉ được suy ra một phần từ vị trí nhóm 1 và thí nghiệm ở mức nguyên tử.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Franxi cực kỳ hiếm và phóng xạ; tính chất hóa học chỉ được suy ra một phần từ vị trí nhóm 1 và thí nghiệm ở mức nguyên tử."
+ },
+ "facts": [
+  [
+   "NHÓM 1",
+   "được dự đoán có tính chất kim loại kiềm rất hoạt động"
+  ],
+  [
+   "PHÓNG XẠ",
+   "không có đồng vị bền; Fr-223 là đồng vị tham chiếu"
+  ],
+  [
+   "HIẾM",
+   "chỉ tồn tại lượng vết tự nhiên trong chuỗi phân rã phóng xạ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Radi",
+  "symbol": "Ra",
+  "name_en": "Radium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after France."
+  },
+  "captions": {
+   "atom": "87 protons, 136 neutrons, 87 electrons",
+   "table": "group 1, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Francium is extremely rare and radioactive; its chemistry is inferred largely from group-1 trends and atom-scale experiments.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Francium is extremely rare and radioactive; its chemistry is inferred largely from group-1 trends and atom-scale experiments."
+  },
+  "facts": [
+   [
+    "GROUP 1",
+    "predicted to behave as a highly reactive alkali metal"
+   ],
+   [
+    "RADIOACTIVE",
+    "has no stable isotopes; Fr-223 is a reference nuclide"
+   ],
+   [
+    "RARE",
+    "occurs naturally only in trace amounts in radioactive decay chains"
+   ]
+  ]
+ }
+}

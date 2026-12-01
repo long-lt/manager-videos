@@ -1,0 +1,210 @@
+{
+ "z": 43,
+ "symbol": "Tc",
+ "name_vi": "Tecneti",
+ "name_en": "Technetium",
+ "mass": "(97)",
+ "neutrons": 54,
+ "shells": [
+  2,
+  8,
+  18,
+  13,
+  2
+ ],
+ "group": 7,
+ "period": 5,
+ "type_vi": "kim loại chuyển tiếp phóng xạ, rắn",
+ "type_en": "radioactive transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "technētos",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “technētos”, nghĩa là nhân tạo"
+ },
+ "captions": {
+  "atom": "43 proton, 54 nơtron, 43 electron (đồng vị Tc-97)",
+  "table": "Đứng đầu nhóm 7, chu kỳ 5",
+  "compound": "Tecneti tạo tecneti đioxit TcO₂ khi phản ứng với oxi",
+  "reaction": "Tecneti là nguyên tố phóng xạ, không có đồng vị bền"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "TcO2",
+  "big": "TcO₂",
+  "top": "TECNETI(IV) ĐIOXIT",
+  "formula": [
+   [
+    "Tc",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "TcO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "SỐ OXI HÓA",
+    "pink",
+    "tecneti có số oxi hóa +4"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "1 Tc : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Tc"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "TcO2"
+   ]
+  ],
+  "note": "+ tạo tecneti đioxit; chỉ nghiên cứu trong điều kiện kiểm soát",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "tecneti  Tc"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "tecneti đioxit  TcO₂"
+   ]
+  ],
+  "seo": "Tecneti có thể bị oxi hóa tạo tecneti đioxit TcO₂: Tc + O₂ → TcO₂."
+ },
+ "facts": [
+  [
+   "PHÓNG XẠ",
+   "không có đồng vị bền; khối lượng tham chiếu dùng Tc-97"
+  ],
+  [
+   "Y HỌC HẠT NHÂN",
+   "Tc-99m được dùng trong chẩn đoán hình ảnh"
+  ],
+  [
+   "LỊCH SỬ",
+   "nguyên tố đầu tiên được tạo ra nhân tạo"
+  ]
+ ],
+ "next": {
+  "name_vi": "Rutheni",
+  "symbol": "Ru",
+  "name_en": "Ruthenium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Greek “technētos”, meaning artificial"
+  },
+  "captions": {
+   "atom": "43 protons, 54 neutrons, 43 electrons (isotope Tc-97)",
+   "table": "Top of group 7, period 5",
+   "compound": "Technetium forms technetium dioxide TcO₂ when it reacts with oxygen",
+   "reaction": "Technetium is radioactive and has no stable isotopes"
+  },
+  "compound": {
+   "top": "TECHNETIUM(IV) DIOXIDE",
+   "rows": [
+    [
+     "OXIDATION STATE",
+     "pink",
+     "technetium is in the +4 state"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "1 Tc : 2 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "black solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms technetium dioxide; handled only under controlled conditions",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "technetium  Tc"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "technetium dioxide  TcO₂"
+    ]
+   ],
+   "seo": "Technetium can be oxidized to technetium dioxide TcO₂: Tc + O₂ → TcO₂."
+  },
+  "facts": [
+   [
+    "RADIOACTIVE",
+    "has no stable isotopes; reference mass uses Tc-97"
+   ],
+   [
+    "NUCLEAR MEDICINE",
+    "Tc-99m is used in diagnostic imaging"
+   ],
+   [
+    "HISTORY",
+    "the first element produced artificially"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "z": 1,
+ "symbol": "H",
+ "name_vi": "Hiđro",
+ "name_en": "Hydrogen",
+ "mass": "1.008",
+ "neutrons": 0,
+ "shells": [
+  1
+ ],
+ "group": 1,
+ "period": 1,
+ "type_vi": "phi kim, khí",
+ "type_en": "nonmetal, gas",
+ "intro": {
+  "formula": [
+   [
+    "hydro",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "gen",
+    "blue"
+   ]
+  ],
+  "caption": "Gốc Hy Lạp: “sinh ra nước”"
+ },
+ "captions": {
+  "atom": "1 proton + 1 electron, không nơtron",
+  "table": "Góc trên bên trái của bảng",
+  "compound": "Hai nguyên tử dùng chung electron",
+  "reaction": "Cháy trong oxi tạo ra nước"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "H2",
+  "big": "H₂",
+  "top": "ELECTRON DÙNG CHUNG",
+  "formula": [
+   [
+    "H",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "H",
+    "pink"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "H₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "đơn, cộng hoá trị"
+   ],
+   [
+    "DÙNG CHUNG",
+    "blue",
+    "2 electron"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "khí ở nhiệt độ phòng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "H2"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "H2O"
+   ]
+  ],
+  "note": "+ năng lượng",
+  "rows": [
+   [
+    "NHIÊN LIỆU",
+    "pink",
+    "hiđro  H₂"
+   ],
+   [
+    "CHẤT OXI HOÁ",
+    "orange",
+    "oxi  O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "nước  H₂O"
+   ]
+  ],
+  "seo": "Hiđro cháy trong oxi tạo ra nước: 2H₂ + O₂ → 2H₂O."
+ },
+ "facts": [
+  [
+   "KHỐI LƯỢNG",
+   "nguyên tố nhẹ nhất"
+  ],
+  [
+   "VŨ TRỤ",
+   "≈75% vật chất thường"
+  ],
+  [
+   "MẶT TRỜI",
+   "nhiên liệu của Mặt Trời"
+  ]
+ ],
+ "next": {
+  "name_vi": "Heli",
+  "symbol": "He",
+  "name_en": "Helium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Greek roots: “water-former”"
+  },
+  "captions": {
+   "atom": "1 proton + 1 electron, no neutron",
+   "table": "Top-left corner of the table",
+   "compound": "Two atoms share electrons",
+   "reaction": "Burns in oxygen to make water"
+  },
+  "compound": {
+   "top": "SHARED ELECTRONS",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "single, covalent"
+    ],
+    [
+     "SHARED",
+     "blue",
+     "2 electrons"
+    ],
+    [
+     "STATE",
+     "purple",
+     "gas at room temperature"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ energy",
+   "rows": [
+    [
+     "FUEL",
+     "pink",
+     "hydrogen  H₂"
+    ],
+    [
+     "OXIDIZER",
+     "orange",
+     "oxygen  O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "water  H₂O"
+    ]
+   ],
+   "seo": "Hydrogen burns in oxygen to make water: 2H₂ + O₂ → 2H₂O."
+  },
+  "facts": [
+   [
+    "MASS",
+    "lightest element"
+   ],
+   [
+    "UNIVERSE",
+    "≈75% of ordinary matter"
+   ],
+   [
+    "SUN",
+    "fuel of the Sun"
+   ]
+  ]
+ }
+}

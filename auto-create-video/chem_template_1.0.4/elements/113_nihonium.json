@@ -1,0 +1,182 @@
+{
+ "z": 113,
+ "symbol": "Nh",
+ "name_vi": "Nihoni",
+ "name_en": "Nihonium",
+ "mass": "(286)",
+ "neutrons": 173,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  18,
+  3
+ ],
+ "group": 13,
+ "period": 7,
+ "type_vi": "kim loại sau chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic post-transition metal, radioactive, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Nihon",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ “Nihon”, cách gọi Nhật Bản trong tiếng Nhật."
+ },
+ "captions": {
+  "atom": "113 proton, 173 nơtron, 113 electron",
+  "table": "thuộc nhóm 13, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Nh",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Nihoni chỉ tồn tại trong thời gian ngắn ở mức nguyên tử; các hợp chất khối lượng lớn chưa được tạo ra để khảo sát.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Nihoni chỉ tồn tại trong thời gian ngắn ở mức nguyên tử; các hợp chất khối lượng lớn chưa được tạo ra để khảo sát."
+ },
+ "facts": [
+  [
+   "ĐỊA DANH",
+   "vinh danh Nhật Bản; là nguyên tố đầu tiên được đặt tên ở châu Á"
+  ],
+  [
+   "NHÓM 13",
+   "được xếp cùng bo, nhôm, gali, indi và tali"
+  ],
+  [
+   "TỔNG HỢP",
+   "được tạo tại RIKEN, Nhật Bản"
+  ]
+ ],
+ "next": {
+  "name_vi": "Flerovi",
+  "symbol": "Fl",
+  "name_en": "Flerovium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from “Nihon”, a Japanese name for Japan."
+  },
+  "captions": {
+   "atom": "113 protons, 173 neutrons, 113 electrons",
+   "table": "group 13, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Nihonium exists only briefly at the atomic scale; bulk compounds have not been produced for study.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Nihonium exists only briefly at the atomic scale; bulk compounds have not been produced for study."
+  },
+  "facts": [
+   [
+    "PLACE NAME",
+    "honors Japan; it is the first element named in Asia"
+   ],
+   [
+    "GROUP 13",
+    "placed with boron, aluminium, gallium, indium and thallium"
+   ],
+   [
+    "SYNTHESIS",
+    "synthesized at RIKEN in Japan"
+   ]
+  ]
+ }
+}

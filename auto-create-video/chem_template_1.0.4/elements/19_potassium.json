@@ -1,0 +1,213 @@
+{
+ "z": 19,
+ "symbol": "K",
+ "name_vi": "Kali",
+ "name_en": "Potassium",
+ "mass": "39.098",
+ "neutrons": 20,
+ "shells": [
+  2,
+  8,
+  8,
+  1
+ ],
+ "group": 1,
+ "period": 4,
+ "type_vi": "kim loại kiềm, rắn",
+ "type_en": "alkali metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "potash",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "-ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ potash; kí hiệu K bắt nguồn từ tên Latin kalium."
+ },
+ "captions": {
+  "atom": "19 proton, 20 nơtron, 19 electron",
+  "table": "Kim loại kiềm, thuộc nhóm 1 và chu kì 4",
+  "compound": "K nhường 1 electron cho Cl, tạo kali clorua KCl",
+  "reaction": "Kali phản ứng mạnh với nước, tạo hiđro và kali hiđroxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "KCl",
+  "big": "KCl",
+  "top": "ELECTRON ĐƯỢC TRAO ĐỔI",
+  "formula": [
+   [
+    "K",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "Cl",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "KCl",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion"
+   ],
+   [
+    "TRAO ĐỔI",
+    "blue",
+    "K nhường 1e, Cl nhận 1e"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "tinh thể rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:K"
+   ],
+   [
+    2,
+    "H2O"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "KOH"
+   ],
+   [
+    1,
+    "H2"
+   ]
+  ],
+  "note": "+ tỏa nhiều nhiệt, giải phóng H₂",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "kali  K"
+   ],
+   [
+    "NƯỚC",
+    "orange",
+    "H₂O"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "kali hiđroxit + hiđro"
+   ]
+  ],
+  "seo": "Kali phản ứng rất mạnh với nước, tạo kali hiđroxit và khí hiđro: 2K + 2H₂O → 2KOH + H₂. Phản ứng tỏa nhiều nhiệt."
+ },
+ "facts": [
+  [
+   "CƠ THỂ",
+   "ion K⁺ cần thiết cho hoạt động thần kinh và cơ"
+  ],
+  [
+   "TẾ BÀO",
+   "nồng độ K⁺ bên trong tế bào thường cao hơn bên ngoài"
+  ],
+  [
+   "THỰC PHẨM",
+   "chuối, khoai tây và nhiều thực phẩm cung cấp kali"
+  ]
+ ],
+ "next": {
+  "name_vi": "Canxi",
+  "symbol": "Ca",
+  "name_en": "Calcium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from potash; the symbol K comes from the Latin name kalium."
+  },
+  "captions": {
+   "atom": "19 protons, 20 neutrons, 19 electrons",
+   "table": "An alkali metal in group 1 and period 4",
+   "compound": "K transfers 1 electron to Cl, forming potassium chloride, KCl",
+   "reaction": "Potassium reacts vigorously with water, forming hydrogen and potassium hydroxide"
+  },
+  "compound": {
+   "top": "ELECTRON TRANSFER",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bond"
+    ],
+    [
+     "TRANSFER",
+     "blue",
+     "K gives 1e; Cl receives 1e"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white crystalline solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ releases H₂ and much heat",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "potassium  K"
+    ],
+    [
+     "WATER",
+     "orange",
+     "H₂O"
+    ],
+    [
+     "PRODUCTS",
+     "blue",
+     "potassium hydroxide + hydrogen"
+    ]
+   ],
+   "seo": "Potassium reacts vigorously with water to form potassium hydroxide and hydrogen gas: 2K + 2H₂O → 2KOH + H₂. The reaction releases considerable heat."
+  },
+  "facts": [
+   [
+    "BODY",
+    "K⁺ ions are essential for nerve and muscle function"
+   ],
+   [
+    "CELLS",
+    "potassium concentration is usually higher inside cells than outside"
+   ],
+   [
+    "FOOD",
+    "bananas, potatoes, and many other foods provide potassium"
+   ]
+  ]
+ }
+}

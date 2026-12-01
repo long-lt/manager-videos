@@ -1,0 +1,205 @@
+{
+ "z": 30,
+ "symbol": "Zn",
+ "name_vi": "Kẽm",
+ "name_en": "Zinc",
+ "mass": "65.38",
+ "neutrons": 34,
+ "shells": [
+  2,
+  8,
+  18,
+  2
+ ],
+ "group": 12,
+ "period": 4,
+ "type_vi": "kim loại khối d, rắn",
+ "type_en": "d-block metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Zink",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi zinc bắt nguồn từ từ Zink trong tiếng Đức."
+ },
+ "captions": {
+  "atom": "30 proton, 34 nơtron, 30 electron",
+  "table": "Kim loại khối d thuộc nhóm 12",
+  "compound": "ZnO là kẽm oxit, chất rắn màu trắng",
+  "reaction": "Kẽm phản ứng với axit clohiđric, giải phóng khí hiđro"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "ZnO",
+  "big": "ZnO",
+  "top": "KẼM OXIT",
+  "formula": [
+   [
+    "2Zn",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2ZnO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng tinh thể oxit"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "1 Zn : 1 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Zn"
+   ],
+   [
+    2,
+    "HCl"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "ZnCl2"
+   ],
+   [
+    1,
+    "H2"
+   ]
+  ],
+  "note": "+ giải phóng khí hiđro",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "kẽm  Zn"
+   ],
+   [
+    "AXIT",
+    "orange",
+    "axit clohiđric  HCl"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "kẽm clorua + hiđro"
+   ]
+  ],
+  "seo": "Kẽm phản ứng với axit clohiđric tạo kẽm clorua và khí hiđro: Zn + 2HCl → ZnCl₂ + H₂."
+ },
+ "facts": [
+  [
+   "MẠ KẼM",
+   "phủ kẽm giúp bảo vệ thép khỏi ăn mòn"
+  ],
+  [
+   "ĐỒNG THAU",
+   "kẽm kết hợp với đồng tạo hợp kim đồng thau"
+  ],
+  [
+   "CƠ THỂ",
+   "kẽm là nguyên tố vi lượng thiết yếu đối với cơ thể"
+  ]
+ ],
+ "next": {
+  "name_vi": "Gali",
+  "symbol": "Ga",
+  "name_en": "Gallium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name zinc comes from the German word Zink."
+  },
+  "captions": {
+   "atom": "30 protons, 34 neutrons, 30 electrons",
+   "table": "A group 12 d-block metal",
+   "compound": "ZnO is zinc oxide, a white solid",
+   "reaction": "Zinc reacts with hydrochloric acid, releasing hydrogen gas"
+  },
+  "compound": {
+   "top": "ZINC OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "crystalline oxide lattice"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Zn : 1 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ releases hydrogen gas",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "zinc  Zn"
+    ],
+    [
+     "ACID",
+     "orange",
+     "hydrochloric acid  HCl"
+    ],
+    [
+     "PRODUCTS",
+     "blue",
+     "zinc chloride + hydrogen"
+    ]
+   ],
+   "seo": "Zinc reacts with hydrochloric acid to form zinc chloride and hydrogen gas: Zn + 2HCl → ZnCl₂ + H₂."
+  },
+  "facts": [
+   [
+    "GALVANIZING",
+    "a zinc coating helps protect steel from corrosion"
+   ],
+   [
+    "BRASS",
+    "zinc combines with copper to form brass"
+   ],
+   [
+    "BODY",
+    "zinc is an essential trace element for the human body"
+   ]
+  ]
+ }
+}

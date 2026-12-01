@@ -1,0 +1,201 @@
+{
+ "z": 28,
+ "symbol": "Ni",
+ "name_vi": "Niken",
+ "name_en": "Nickel",
+ "mass": "58.693",
+ "neutrons": 30,
+ "shells": [
+  2,
+  8,
+  16,
+  2
+ ],
+ "group": 10,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "kupfernickel",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi liên hệ với tiếng Đức kupfernickel, tên cổ của một loại quặng bị nhầm là chứa đồng."
+ },
+ "captions": {
+  "atom": "28 proton, 30 nơtron, 28 electron",
+  "table": "Kim loại chuyển tiếp thuộc nhóm 10",
+  "compound": "NiO là niken(II) oxit, thường có màu xanh lục",
+  "reaction": "Niken phản ứng với oxi khi đun nóng, tạo niken(II) oxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "NiO",
+  "big": "NiO",
+  "top": "NIKEN(II) OXIT",
+  "formula": [
+   [
+    "2Ni",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2NiO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng tinh thể oxit"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "1 Ni : 1 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu xanh lục"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Ni"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "NiO"
+   ]
+  ],
+  "note": "+ tạo niken(II) oxit",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "niken  Ni"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "niken(II) oxit  NiO"
+   ]
+  ],
+  "seo": "Niken phản ứng với oxi khi đun nóng tạo niken(II) oxit NiO: 2Ni + O₂ → 2NiO."
+ },
+ "facts": [
+  [
+   "THÉP KHÔNG GỈ",
+   "niken là thành phần của nhiều loại thép không gỉ"
+  ],
+  [
+   "MẠ KIM LOẠI",
+   "dùng để mạ giúp bề mặt sáng và chống ăn mòn"
+  ],
+  [
+   "HỢP KIM",
+   "hợp kim niken chịu nhiệt và ăn mòn tốt"
+  ]
+ ],
+ "next": {
+  "name_vi": "Đồng",
+  "symbol": "Cu",
+  "name_en": "Copper"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name is linked to the German kupfernickel, an old name for an ore once mistaken for copper ore."
+  },
+  "captions": {
+   "atom": "28 protons, 30 neutrons, 28 electrons",
+   "table": "A transition metal in group 10",
+   "compound": "NiO is nickel(II) oxide, usually green",
+   "reaction": "Nickel reacts with oxygen when heated to form nickel(II) oxide"
+  },
+  "compound": {
+   "top": "NICKEL(II) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "crystalline oxide lattice"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Ni : 1 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "green solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms nickel(II) oxide",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "nickel  Ni"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "nickel(II) oxide  NiO"
+    ]
+   ],
+   "seo": "When heated, nickel reacts with oxygen to form nickel(II) oxide NiO: 2Ni + O₂ → 2NiO."
+  },
+  "facts": [
+   [
+    "STAINLESS STEEL",
+    "nickel is an ingredient in many stainless steels"
+   ],
+   [
+    "PLATING",
+    "used to plate surfaces for shine and corrosion resistance"
+   ],
+   [
+    "ALLOYS",
+    "nickel alloys can resist heat and corrosion"
+   ]
+  ]
+ }
+}

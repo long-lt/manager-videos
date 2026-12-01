@@ -1,0 +1,203 @@
+{
+ "z": 66,
+ "symbol": "Dy",
+ "name_vi": "Dysprosi",
+ "name_en": "Dysprosium",
+ "mass": "162.500",
+ "neutrons": 98,
+ "shells": [
+  2,
+  8,
+  18,
+  28,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "dysprositos",
+    "pink"
+   ]
+  ],
+  "caption": "Tên từ tiếng Hy Lạp “dysprositos”, nghĩa là khó đạt được."
+ },
+ "captions": {
+  "atom": "66 proton, 98 nơtron, 66 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất dysprosi oxit",
+  "reaction": "+ dysprosi tạo oxit khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Dy2O3",
+  "big": "Dy₂O₃",
+  "top": "DYSPROSI OXIT",
+  "formula": [
+   [
+    "4Dy",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Dy₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Dy : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Dy"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Dy2O3"
+   ]
+  ],
+  "note": "+ dysprosi tạo oxit khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "dysprosi  Dy"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "dysprosi oxit  Dy₂O₃"
+   ]
+  ],
+  "seo": "+ dysprosi tạo oxit khi bị oxi hóa. Phương trình minh họa: 4Dy + 3O₂ → 2Dy₂O₃."
+ },
+ "facts": [
+  [
+   "NAM CHÂM",
+   "được thêm vào nam châm Nd-Fe-B để cải thiện khả năng chịu nhiệt"
+  ],
+  [
+   "TỪ TÍNH",
+   "có tính từ mạnh và đặc tính từ giảo đáng chú ý"
+  ],
+  [
+   "LÒ PHẢN ỨNG",
+   "một số hợp chất dysprosi được nghiên cứu làm chất hấp thụ nơtron"
+  ]
+ ],
+ "next": {
+  "name_vi": "Holmi",
+  "symbol": "Ho",
+  "name_en": "Holmium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek “dysprositos”, meaning hard to get."
+  },
+  "captions": {
+   "atom": "66 protons, 98 neutrons, 66 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms dysprosi oxit",
+   "reaction": "+ dysprosium forms an oxide when oxidized."
+  },
+  "compound": {
+   "top": "DYSPROSIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Dy : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ dysprosium forms an oxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "dysprosium  Dy"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Dysprosium compound  Dy₂O₃"
+    ]
+   ],
+   "seo": "+ dysprosium forms an oxide when oxidized. Illustrative equation: 4Dy + 3O₂ → 2Dy₂O₃."
+  },
+  "facts": [
+   [
+    "MAGNETS",
+    "added to Nd-Fe-B magnets to improve high-temperature performance"
+   ],
+   [
+    "MAGNETIC",
+    "has strong magnetic behavior and notable magnetostriction"
+   ],
+   [
+    "REACTORS",
+    "some dysprosium compounds are studied as neutron absorbers"
+   ]
+  ]
+ }
+}

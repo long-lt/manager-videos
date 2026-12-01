@@ -1,0 +1,203 @@
+{
+ "z": 81,
+ "symbol": "Tl",
+ "name_vi": "Tali",
+ "name_en": "Thallium",
+ "mass": "204.38",
+ "neutrons": 124,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  3
+ ],
+ "group": 13,
+ "period": 6,
+ "type_vi": "kim loại sau chuyển tiếp, rắn",
+ "type_en": "post-transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "thallos",
+    "pink"
+   ]
+  ],
+  "caption": "Tên từ tiếng Hy Lạp “thallos”, nghĩa là chồi xanh."
+ },
+ "captions": {
+  "atom": "81 proton, 124 nơtron, 81 electron",
+  "table": "thuộc nhóm 13, chu kỳ 6",
+  "compound": "tạo hợp chất tali(iii) oxit",
+  "reaction": "+ tali có thể tạo oxit ở trạng thái oxi hóa +3; hợp chất tali rất độc."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Tl2O3",
+  "big": "Tl₂O₃",
+  "top": "TALI(III) OXIT",
+  "formula": [
+   [
+    "4Tl",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Tl₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Tl : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu nâu đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Tl"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Tl2O3"
+   ]
+  ],
+  "note": "+ tali có thể tạo oxit ở trạng thái oxi hóa +3; hợp chất tali rất độc.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "tali  Tl"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "tali(iii) oxit  Tl₂O₃"
+   ]
+  ],
+  "seo": "+ tali có thể tạo oxit ở trạng thái oxi hóa +3; hợp chất tali rất độc. Phương trình minh họa: 4Tl + 3O₂ → 2Tl₂O₃."
+ },
+ "facts": [
+  [
+   "ĐỘC TÍNH",
+   "tali và nhiều hợp chất của nó cực độc"
+  ],
+  [
+   "QUANG HỌC",
+   "một số tinh thể chứa tali được dùng trong thiết bị quang học đặc biệt"
+  ],
+  [
+   "PHỔ PHÁT XẠ",
+   "vạch phổ màu xanh lục giúp nhận diện tali"
+  ]
+ ],
+ "next": {
+  "name_vi": "Chì",
+  "symbol": "Pb",
+  "name_en": "Lead"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek “thallos”, meaning green shoot."
+  },
+  "captions": {
+   "atom": "81 protons, 124 neutrons, 81 electrons",
+   "table": "group 13, period 6",
+   "compound": "forms tali(iii) oxit",
+   "reaction": "+ thallium can form an oxide in the +3 oxidation state; thallium compounds are highly toxic."
+  },
+  "compound": {
+   "top": "THALLIUM(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Tl : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "dark-brown to black solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ thallium can form an oxide in the +3 oxidation state; thallium compounds are highly toxic.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "thallium  Tl"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Thallium compound  Tl₂O₃"
+    ]
+   ],
+   "seo": "+ thallium can form an oxide in the +3 oxidation state; thallium compounds are highly toxic. Illustrative equation: 4Tl + 3O₂ → 2Tl₂O₃."
+  },
+  "facts": [
+   [
+    "TOXICITY",
+    "thallium and many of its compounds are highly toxic"
+   ],
+   [
+    "OPTICS",
+    "some thallium-containing crystals are used in specialized optical devices"
+   ],
+   [
+    "SPECTRUM",
+    "a green spectral line helps identify thallium"
+   ]
+  ]
+ }
+}

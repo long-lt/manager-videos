@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Shorts Manager</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span class="play"></span></div>
+        <div><strong>Shorts Manager</strong><small>LOCAL PUBLISHING DESK</small></div>
+      </div>
+      <nav class="nav">
+        <a class="nav-item active" href="#overview" data-nav="overview"><span class="nav-icon">◫</span> Tổng quan</a>
+        <a class="nav-item" href="#videos" data-nav="videos"><span class="nav-icon">▣</span> Thư viện video</a>
+        <a class="nav-item" href="#publish" data-nav="publish"><span class="nav-icon">↗</span> Tạo lịch đăng</a>
+        <a class="nav-item" href="#accounts" data-nav="accounts"><span class="nav-icon">◎</span> Tài khoản</a>
+        <a class="nav-item" href="#history" data-nav="history"><span class="nav-icon">◷</span> Lịch sử</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="local-pill"><span class="pulse"></span> Đang chạy trên máy này</div>
+        <div class="sidebar-note">Video và thông tin xác thực được lưu cục bộ. Không gửi dữ liệu tới server bên ngoài của Shorts Manager.</div>
+        <div class="version">MVP 0.1.0</div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">WORKSPACE / LOCAL</div>
+          <h1 id="page-heading">Tổng quan</h1>
+        </div>
+        <div class="top-actions">
+          <span class="system-time" id="system-time">Giờ máy tính</span>
+          <button class="button button-secondary auto-loop-btn" type="button" id="open-auto-loop"><span class="auto-dot" id="auto-loop-dot"></span> <span id="auto-loop-btn-label">Tự động: TẮT</span></button>
+          <button class="button button-primary" id="quick-publish">＋ Tạo lịch đăng</button>
+        </div>
+      </header>
+
+      <div class="yt-limit-alert hidden" id="youtube-limit-alert" role="alert"></div>
+
+      <section class="page-section active" id="section-overview">
+        <div class="welcome-row">
+          <div>
+            <h2>Chào mừng đến với Shorts Manager</h2>
+            <p>Quản lý video ngắn và phân phối tới các kênh của bạn từ một nơi.</p>
+          </div>
+          <div class="welcome-chip"><span class="dot-green"></span> Local-first workspace</div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><div class="stat-label">VIDEO TRONG THƯ VIỆN</div><div class="stat-value" id="stat-videos">0</div><div class="stat-foot">Tệp đã nhập vào ứng dụng</div></div>
+          <div class="stat-card"><div class="stat-label">TÀI KHOẢN KẾT NỐI</div><div class="stat-value" id="stat-accounts">0</div><div class="stat-foot">YouTube · TikTok · Facebook</div></div>
+          <div class="stat-card"><div class="stat-label">LỊCH ĐĂNG CHỜ</div><div class="stat-value" id="stat-pending">0</div><div class="stat-foot">Đang chờ đến giờ chạy</div></div>
+          <div class="stat-card"><div class="stat-label">JOB LỖI / MỘT PHẦN</div><div class="stat-value" id="stat-failed">0</div><div class="stat-foot">Có thể kiểm tra và retry</div></div>
+        </div>
+        <div class="content-grid overview-grid">
+          <div class="panel">
+            <div class="panel-heading"><div><h3>Hoạt động gần đây</h3><p>Trạng thái các lịch đăng mới nhất</p></div><button class="text-button" data-goto="history">Xem tất cả →</button></div>
+            <div id="recent-jobs" class="empty-state"><div class="empty-icon">◷</div><strong>Chưa có hoạt động</strong><span>Tạo lịch đăng đầu tiên để bắt đầu.</span></div>
+          </div>
+          <div class="panel quick-panel">
+            <div class="panel-heading"><div><h3>Bắt đầu nhanh</h3><p>Thiết lập lần đầu trong vài bước</p></div></div>
+            <button class="quick-link" data-goto="accounts"><span class="quick-icon violet">◎</span><span><b>Kết nối tài khoản</b><small>Thêm một hoặc nhiều kênh/Page</small></span><i>→</i></button>
+            <button class="quick-link" data-goto="videos"><span class="quick-icon blue">▣</span><span><b>Thêm video</b><small>Đưa video vào thư viện cục bộ</small></span><i>→</i></button>
+            <button class="quick-link" data-goto="publish"><span class="quick-icon orange">↗</span><span><b>Lên lịch đăng</b><small>Chọn video, tài khoản và thời gian</small></span><i>→</i></button>
+            <div class="tip-box"><b>💡 Lưu ý</b><span>TikTok trong MVP sẽ đưa video vào Inbox dưới dạng bản nháp. Bạn cần mở TikTok để kiểm tra và hoàn tất đăng.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="section-videos">
+        <div class="library-search-bar">
+          <span class="search-icon">⌕</span>
+          <input type="search" id="video-search" placeholder="Tìm kiếm video, tiêu đề, hashtag...">
+        </div>
+
+        <div class="library-hero">
+          <div class="library-hero-left">
+            <div class="library-hero-icon" aria-hidden="true">▶</div>
+            <div>
+              <h2>Thư viện video</h2>
+              <p id="library-subtitle">Quản lý video theo từng thư mục kênh, theo dõi trạng thái đăng và lên lịch nhanh.</p>
+            </div>
+          </div>
+          <div class="library-head-actions">
+            <button class="button button-primary button-pill" type="button" id="open-upload">＋ Nhập video</button>
+            <button class="button button-outline button-pill" type="button" id="rescan-all-folders">↻ Quét thư viện</button>
+            <button class="button button-outline button-pill" type="button" id="toggle-add-folder">📁 Thêm thư mục</button>
+            <button class="button button-outline button-pill hidden" type="button" id="link-selected-channel-folder">🔗 Gắn thư mục</button>
+            <button class="button button-outline button-pill hidden" type="button" id="remove-selected-folder">✕ Gỡ liên kết</button>
+            <button class="button button-outline button-pill" type="button" id="open-videos-root" title="Mở thư mục videos/ trong Finder">↗ Mở videos/</button>
+          </div>
+        </div>
+
+        <div class="panel folder-panel hidden" id="folder-panel">
+          <div class="panel-heading"><div><h3>Liên kết thư mục chứa video</h3><p>Chọn thư mục chứa video, hình thumbnail (<code>.jpg/.png/.webp</code>) và file <code>publish.md</code>. Thư mục con trong <code>videos/</code> cũng tự động gắn theo từng kênh.</p></div><button class="icon-button" type="button" id="close-add-folder" aria-label="Đóng">×</button></div>
+          <form id="folder-form" class="folder-form">
+            <input id="video-folder-path" type="text" placeholder="/Users/tenban/Desktop/thu-muc-video" autocomplete="off" required>
+            <button class="button button-secondary" type="button" id="browse-folder">Chọn thư mục…</button>
+            <button class="button button-primary" type="submit" id="add-folder-submit">＋ Thêm &amp; Quét</button>
+          </form>
+        </div>
+
+        <div class="panel upload-panel" id="upload-panel">
+          <div class="panel-heading"><div><h3>Nhập video mới</h3><p>Hỗ trợ MP4, MOV, M4V và WEBM.</p></div><button class="icon-button" id="close-upload" aria-label="Đóng">×</button></div>
+          <form id="upload-form" class="form-grid">
+            <label class="field full"><span>Chọn video</span><input id="video-file" type="file" name="file" accept="video/mp4,video/quicktime,video/webm,.m4v" required></label>
+            <label class="field"><span>Tiêu đề mặc định</span><input id="video-title" type="text" placeholder="VD: 5 mẹo làm việc hiệu quả"></label>
+            <label class="field"><span>Hashtag / Tags (phân cách bằng dấu phẩy)</span><input id="video-tags" type="text" placeholder="shorts, tips, productivity"></label>
+            <label class="field full"><span>Mô tả mặc định</span><textarea id="video-description" rows="2" placeholder="Nội dung mô tả hoặc caption..."></textarea></label>
+            <div class="form-actions full"><span class="muted" id="upload-hint">Tệp được lưu trong thư mục dữ liệu cục bộ.</span><button class="button button-primary" type="submit" id="upload-submit">Tải vào thư viện</button></div>
+          </form>
+        </div>
+
+        <div class="library-workspace">
+          <aside class="library-sidebar-col">
+            <div class="panel library-sidebar">
+              <div class="library-sidebar-head">
+                <h3>Thư mục &amp; Kênh</h3>
+                <span class="sidebar-count-pill" id="folder-count-badge">0</span>
+              </div>
+              <div class="platform-filter-pills" id="library-platform-filters">
+                <button type="button" class="platform-filter-pill active" data-platform-filter="all">Tất cả <span id="pf-count-all">0</span></button>
+                <button type="button" class="platform-filter-pill youtube" data-platform-filter="youtube">YT <span id="pf-count-youtube">0</span></button>
+                <button type="button" class="platform-filter-pill facebook" data-platform-filter="facebook">FB <span id="pf-count-facebook">0</span></button>
+                <button type="button" class="platform-filter-pill tiktok" data-platform-filter="tiktok">TT <span id="pf-count-tiktok">0</span></button>
+              </div>
+              <div id="video-folders-list" class="folder-nav-list"></div>
+            </div>
+
+            <div class="library-cta-card">
+              <div class="cta-top">
+                <div>
+                  <h4>Tạo lịch đăng tự động</h4>
+                  <p>Tiết kiệm thời gian, đăng video đều đặn</p>
+                </div>
+                <span class="cta-rocket" aria-hidden="true">🚀</span>
+              </div>
+              <button class="button button-primary button-wide" type="button" id="library-cta-publish">Tạo lịch đăng →</button>
+            </div>
+          </aside>
+
+          <div class="library-main-col">
+            <div class="library-toolbar-v2">
+              <div class="status-filter-pills-v2" id="video-status-filters">
+                <button type="button" class="status-pill-v2 active" data-status-filter="all">Tất cả</button>
+                <button type="button" class="status-pill-v2" data-status-filter="unpublished">Chưa đăng</button>
+                <button type="button" class="status-pill-v2" data-status-filter="scheduled">Chờ lịch</button>
+                <button type="button" class="status-pill-v2" data-status-filter="published">Đã đăng</button>
+                <button type="button" class="status-pill-v2" data-status-filter="failed">Lỗi đăng</button>
+              </div>
+              <div class="library-toolbar-right">
+                <button class="button button-outline retry-failed-btn hidden" type="button" id="retry-all-failed-btn" title="Xếp lịch đăng lại toàn bộ video lỗi, giãn đều theo chu kỳ từng kênh">↻ Xếp lại video lỗi</button>
+                <button class="button button-outline batch-trigger-btn" type="button" id="batch-select-unpublished" title="Chọn nhanh tất cả video chưa đăng để đăng hàng loạt">☑ Chọn chưa đăng</button>
+                <label class="sort-select-wrap">
+                  <span>⇅</span>
+                  <select id="video-sort" aria-label="Sắp xếp video">
+                    <option value="folder">Sắp xếp: Thứ tự thư mục</option>
+                    <option value="newest">Sắp xếp: Mới nhất</option>
+                    <option value="title">Sắp xếp: Tiêu đề A–Z</option>
+                    <option value="size">Sắp xếp: Dung lượng lớn</option>
+                  </select>
+                </label>
+                <div class="view-toggle-v2" role="group" aria-label="Chế độ xem">
+                  <button type="button" class="view-btn active" id="view-grid-btn" title="Chế độ lưới">⊞</button>
+                  <button type="button" class="view-btn" id="view-list-btn" title="Chế độ danh sách">☰</button>
+                </div>
+              </div>
+            </div>
+            <div id="batch-action-bar" class="batch-action-bar hidden">
+              <div class="batch-bar-left">
+                <strong id="batch-selected-count">Đã chọn 0 video</strong>
+                <button class="text-button" type="button" id="batch-select-all">Chọn tất cả đang hiện</button>
+                <button class="text-button" type="button" id="batch-clear-selection">Bỏ chọn</button>
+              </div>
+              <button class="button button-primary button-pill" type="button" id="open-batch-publish">✈ Đăng hàng loạt →</button>
+            </div>
+            <div id="video-grid" class="video-grid-v2">
+              <div class="empty-state"><div class="empty-icon">▣</div><strong>Chưa có video</strong><span>Thêm thư mục video hoặc nhập file lẻ vào thư viện.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="section-accounts">
+        <div class="section-intro"><div><h2>Tài khoản & kênh</h2><p>Kết nối nhiều tài khoản Google, Facebook Page và TikTok. Token được mã hóa trước khi lưu vào máy.</p></div><div class="account-section-actions"><button class="button button-primary" id="open-youtube-oauth">Đăng nhập Google (YouTube)</button><button class="button button-secondary" id="toggle-youtube-oauth">OAuth YouTube</button><button class="button button-facebook" id="open-facebook-oauth">Đăng nhập Facebook (Page)</button><button class="button button-secondary" id="toggle-facebook-oauth">OAuth Facebook</button><button class="button button-secondary" id="open-account">＋ Nhập token tay</button></div></div>
+        <div class="panel oauth-config-panel hidden" id="youtube-oauth-panel">
+          <div class="panel-heading"><div><h3>Cấu hình OAuth YouTube</h3><p>Điền một lần nếu chưa có trong <code>.env</code>. Client Secret chỉ được lưu mã hóa sau khi kết nối thành công. <a href="https://console.cloud.google.com/auth/clients" target="_blank" rel="noopener noreferrer">Mở Google Cloud Console → Clients</a></p></div><button class="icon-button" id="close-youtube-oauth" aria-label="Đóng">×</button></div>
+          <form id="youtube-oauth-form" class="form-grid">
+            <label class="field"><span>Client ID</span><input id="yt-client-id" autocomplete="off" placeholder="...apps.googleusercontent.com"></label>
+            <label class="field"><span>Client Secret</span><input id="yt-client-secret" type="password" autocomplete="off"></label>
+            <label class="field"><span>Loại OAuth client</span><select id="yt-client-type"><option value="desktop">Desktop app</option><option value="web">Web application</option></select><small class="field-hint" id="oauth-redirect-hint" title="Bấm để sao chép"></small></label>
+            <label class="field"><span>Quyền riêng tư mặc định</span><select id="yt-privacy"><option value="private">Private</option><option value="unlisted">Unlisted</option><option value="public">Public</option></select></label>
+            <div class="form-actions full"><span class="muted">Để trống cả Client ID và Secret nếu đã cấu hình trong <code>.env</code> hoặc đã có kênh YouTube.</span><button class="button button-primary" type="submit" id="youtube-oauth-submit">Đăng nhập Google</button></div>
+          </form>
+        </div>
+        <div class="panel oauth-config-panel hidden" id="facebook-oauth-panel">
+          <div class="panel-heading"><div><h3>Cấu hình OAuth Facebook</h3><p>Điền một lần nếu chưa có trong <code>.env</code> (<code>FACEBOOK_APP_ID</code>, <code>FACEBOOK_APP_SECRET</code>). App Secret chỉ được lưu mã hóa sau khi kết nối thành công. <a href="https://developers.facebook.com/apps/" target="_blank" rel="noopener noreferrer">Mở Meta for Developers → Apps</a></p></div><button class="icon-button" id="close-facebook-oauth" aria-label="Đóng">×</button></div>
+          <form id="facebook-oauth-form" class="form-grid">
+            <label class="field"><span>Meta App ID</span><input id="fb-app-id" autocomplete="off" placeholder="VD: 123456789012345"></label>
+            <label class="field"><span>Meta App Secret</span><input id="fb-app-secret" type="password" autocomplete="off"></label>
+            <label class="field full"><span>Graph API Version</span><input id="fb-api-version" autocomplete="off" placeholder="v27.0" value="v27.0"><small class="field-hint" id="fb-oauth-redirect-hint" title="Bấm để sao chép">Valid OAuth Redirect URI: https://localhost:8766/api/accounts/facebook/oauth/callback · bấm để sao chép</small></label>
+            <div class="form-actions full"><span class="muted">Thêm Redirect URI trên vào <b>Facebook Login → Settings → Valid OAuth Redirect URIs</b>. Để trống App ID/Secret nếu đã điền trong <code>.env</code>.</span><button class="button button-facebook" type="submit" id="facebook-oauth-submit">Đăng nhập Facebook</button></div>
+          </form>
+        </div>
+        <div class="notice notice-info"><span class="notice-icon">ⓘ</span><div><b>Quyền truy cập API</b><p>Bạn cần tự tạo ứng dụng developer và cấp quyền API tương ứng. Tool không thu thập mật khẩu nền tảng. Hãy chỉ sử dụng token của tài khoản bạn có quyền quản lý.</p></div></div>
+        <div class="notice notice-info hidden" id="youtube-channel-preview" aria-live="polite">
+          <div><b>Google trả về nhiều kênh</b><p id="youtube-preview-owner"></p><ul id="youtube-channel-list"></ul><p>Google chỉ cấp quyền cho một kênh mỗi lần đăng nhập. Hãy chọn kênh đích trong màn hình Google rồi kết nối lại.</p><button class="button button-secondary" id="youtube-retry" type="button">Kết nối lại và chọn kênh</button></div>
+        </div>
+        <div class="panel oauth-config-panel hidden" id="facebook-page-picker" aria-live="polite">
+          <div class="panel-heading"><div><h3>Chọn Facebook Page để kết nối</h3><p id="facebook-picker-owner">Chọn một hoặc nhiều Page bạn muốn đăng Reels.</p></div><button class="icon-button" id="close-facebook-picker" aria-label="Đóng">×</button></div>
+          <div id="facebook-page-list" class="fb-page-list"></div>
+          <div class="form-actions"><button class="text-button" type="button" id="fb-select-all-pages">Chọn tất cả</button><button class="button button-facebook" type="button" id="fb-connect-selected">Kết nối các Page đã chọn</button></div>
+        </div>
+        <div class="account-groups" id="account-groups"><div class="empty-state"><div class="empty-icon">◎</div><strong>Chưa kết nối tài khoản</strong><span>Thêm YouTube, TikTok hoặc Facebook Page để bắt đầu.</span></div></div>
+        <div class="panel account-form-panel" id="account-form-panel">
+          <div class="panel-heading"><div><h3>Kết nối tài khoản mới</h3><p>Nhập thông tin API từ Developer Console tương ứng.</p></div><button class="icon-button" id="close-account" aria-label="Đóng">×</button></div>
+          <form id="account-form" class="form-grid">
+            <label class="field"><span>Nền tảng</span><select id="account-platform"><option value="tiktok">TikTok</option><option value="facebook">Facebook Page / Reels</option></select></label>
+            <label class="field"><span>Tên hiển thị</span><input id="account-name" required maxlength="120" placeholder="VD: Kênh Shorts chính"></label>
+            <div id="account-fields" class="full"></div>
+            <div class="form-actions full"><span class="muted" id="account-hint">Thông tin bí mật được mã hóa trên thiết bị.</span><button type="submit" class="button button-primary" id="account-submit">Lưu tài khoản</button></div>
+          </form>
+          <div class="credential-help" id="credential-help"></div>
+        </div>
+      </section>
+
+      <section class="page-section" id="section-publish">
+        <div class="section-intro"><div><h2>Tạo lịch đăng</h2><p>Một video có thể được gửi đến nhiều tài khoản trong cùng một job.</p></div></div>
+        <div class="publish-layout">
+          <div class="panel">
+            <div class="panel-heading"><div><h3>Thông tin nội dung</h3><p>Chọn video và nội dung dùng cho các nền tảng đã chọn.</p></div><span class="step-number">01</span></div>
+            <form id="publish-form" class="form-grid">
+              <label class="field full"><span>Video cần đăng</span><select id="publish-video" required><option value="">Chọn video trong thư viện</option></select></label>
+              <div id="selected-video-preview" class="selected-video-preview full hidden"></div>
+              <div id="thumbnail-picker-field" class="field full hidden"><span>Ảnh thumbnail (mặc định bản dọc V)</span><div id="thumbnail-options" class="thumbnail-options"></div></div>
+              <label class="field full"><span>Tiêu đề</span><input id="publish-title" maxlength="100" placeholder="Lấy tiêu đề mặc định từ video nếu để trống"><div id="title-options-wrap" class="title-options hidden"></div></label>
+              <label class="field full"><span>Mô tả / Caption</span><textarea id="publish-description" rows="4" placeholder="Nội dung mô tả cho các nền tảng..."></textarea></label>
+              <label class="field full"><span>Tags / Từ khóa (phân cách bằng dấu phẩy)</span><input id="publish-tags" placeholder="Lấy tags mặc định từ video / publish.md nếu để trống"></label>
+              <div class="field full"><span>Thời gian đăng</span><div class="schedule-options schedule-options-3"><label class="radio-card"><input type="radio" name="schedule-mode" value="now" checked><span><b>Đăng ngay</b><small>Upload và đăng ngay khi xác nhận</small></span></label><label class="radio-card"><input type="radio" name="schedule-mode" value="youtube"><span><b>Lên lịch trên YouTube</b><small>Upload ngay, YouTube tự công khai đúng giờ (tắt máy được)</small></span></label><label class="radio-card"><input type="radio" name="schedule-mode" value="later"><span><b>Lên lịch cục bộ</b><small>Worker trên máy chờ đến giờ mới upload</small></span></label></div></div>
+              <label class="field full hidden" id="schedule-field"><span id="schedule-field-label">Ngày và giờ đăng (giờ địa phương)</span><input id="schedule-at" type="datetime-local"></label>
+            </form>
+          </div>
+          <div class="panel target-panel">
+            <div class="panel-heading"><div><h3>Tài khoản đích</h3><p>Chọn một hoặc nhiều kênh để đăng.</p></div><span class="step-number">02</span></div>
+            <div class="target-bulk"><span class="muted">Chọn nhanh theo tài khoản Google</span><div><button class="text-button" type="button" id="select-all-targets">Chọn tất cả</button><button class="text-button" type="button" id="clear-all-targets">Bỏ chọn</button></div></div>
+            <div id="target-accounts" class="target-list"><div class="empty-inline">Chưa có tài khoản. Hãy kết nối tài khoản trước.</div></div>
+            <div class="target-summary" id="target-summary">Chưa chọn tài khoản</div>
+            <div class="publish-note"><b>Trước khi đăng</b><ul><li>Một tài khoản tạo một tác vụ đăng riêng.</li><li>Lỗi ở một tài khoản không chặn các tài khoản còn lại.</li><li>TikTok sẽ được upload vào Inbox để bạn hoàn tất trong ứng dụng.</li></ul></div>
+            <button class="button button-primary button-wide" type="button" id="submit-publish">Xác nhận tạo lịch đăng <span>→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="section-history">
+        <div class="section-intro"><div><h2>Lịch sử đăng</h2><p>Theo dõi trạng thái riêng của từng tài khoản nhận video.</p></div><button class="button button-secondary" id="refresh-history">↻ Làm mới</button></div>
+        <div class="panel"><div class="panel-heading"><div><h3>Tất cả job</h3><p>Tối đa 100 job gần đây</p></div><div class="filter-pills"><span class="filter-pill active">Tất cả</span></div></div><div id="jobs-list" class="jobs-list"><div class="empty-state"><div class="empty-icon">◷</div><strong>Chưa có lịch đăng</strong><span>Các lần đăng sẽ xuất hiện ở đây.</span></div></div></div>
+      </section>
+
+      <footer class="footer"><span>Shorts Manager <b>·</b> Dữ liệu lưu cục bộ</span><span id="storage-path"></span></footer>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <div class="modal-backdrop hidden" id="confirm-modal"><div class="modal"><div class="modal-icon">↗</div><h3>Xác nhận tạo lịch đăng?</h3><p id="confirm-text">Video sẽ được đưa vào hàng đợi để xử lý.</p><div id="confirm-video-picker" class="confirm-video-picker hidden"></div><div class="modal-actions"><button class="button button-secondary" id="confirm-cancel">Quay lại</button><button class="button button-primary" id="confirm-okay">Xác nhận</button></div></div></div>
+  <div class="modal-backdrop hidden" id="channel-settings-modal">
+    <div class="modal settings-modal">
+      <div class="modal-icon">⚙</div>
+      <h3>Cài đặt kênh</h3>
+      <p id="channel-settings-name"></p>
+      <div class="form-grid settings-grid">
+        <label class="field full"><span>Tên hiển thị kênh (VD: YT Atom Unpacked, FB Atom Unpacked)</span><input id="channel-display-name" maxlength="120" placeholder="VD: FB Atom Unpacked"></label>
+        <label class="field full"><span>Ngôn ngữ video (lọc tự động thư mục con <code>en/</code> hoặc <code>vi/</code>)</span><select id="channel-language"><option value="">Tất cả ngôn ngữ</option><option value="en">English (EN)</option><option value="vi">Tiếng Việt (VI)</option></select></label>
+        <label class="field" id="channel-privacy-field"><span>Quyền riêng tư</span><select id="channel-privacy"><option value="private">Private</option><option value="unlisted">Unlisted</option><option value="public">Public</option></select></label>
+        <label class="field" id="channel-category-field"><span>Category ID</span><input id="channel-category" inputmode="numeric" placeholder="22"></label>
+        <label class="field full checkbox-field" id="channel-notify-field"><input id="channel-notify" type="checkbox"><span>Thông báo cho subscriber khi có video mới</span></label>
+        <label class="field full hidden" id="channel-fb-version-field"><span>Graph API Version</span><input id="channel-fb-version" placeholder="v27.0"></label>
+      </div>
+      <div class="modal-actions"><button class="button button-secondary" id="channel-settings-cancel">Quay lại</button><button class="button button-primary" id="channel-settings-save">Lưu cài đặt</button></div>
+    </div>
+  </div>
+  <div class="modal-backdrop hidden" id="channel-folder-modal">
+    <div class="modal settings-modal folder-modal">
+      <div class="modal-icon">📁</div>
+      <h3>Thư mục video của kênh</h3>
+      <p id="channel-folder-account-name"></p>
+      <div class="form-grid settings-grid">
+        <label class="field full"><span>Chọn thư mục có sẵn trong <code>videos/</code></span><select id="channel-folder-select"><option value="">— Chọn thư mục có sẵn —</option></select></label>
+        <label class="field full"><span>Hoặc tạo thư mục mới trong <code>videos/</code></span><input id="channel-folder-new-name" placeholder="VD: Atom Unpacked"></label>
+        <label class="field full"><span>Hoặc đường dẫn thư mục bất kỳ trên máy</span><div class="inline-path-row"><input id="channel-folder-custom-path" placeholder="/Users/.../thu-muc-kenh"><button class="button button-secondary" type="button" id="channel-folder-browse">Chọn…</button></div></label>
+      </div>
+      <div class="modal-actions"><button class="button button-secondary" type="button" id="channel-folder-open-finder">Mở Finder</button><button class="button button-secondary" type="button" id="channel-folder-cancel">Đóng</button><button class="button button-primary" type="button" id="channel-folder-save">Liên kết &amp; Quét</button></div>
+    </div>
+  </div>
+  <div class="modal-backdrop hidden" id="disconnect-account-modal">
+    <div class="modal settings-modal">
+      <div class="modal-icon">⚠</div>
+      <h3>Ngắt kết nối kênh này?</h3>
+      <p id="disconnect-account-text">Lịch sử đăng cũ vẫn được giữ nguyên.</p>
+      <label class="field full checkbox-field hidden" id="disconnect-delete-folder-wrap" style="margin-top:14px">
+        <input id="disconnect-delete-folder" type="checkbox">
+        <span id="disconnect-delete-folder-label">Xóa luôn thư mục video này trên đĩa (không thể hoàn tác)</span>
+      </label>
+      <div class="modal-actions"><button class="button button-secondary" type="button" id="disconnect-cancel">Quay lại</button><button class="button button-danger" type="button" id="disconnect-confirm">Ngắt kết nối</button></div>
+    </div>
+  </div>
+  <div class="modal-backdrop hidden" id="video-detail-modal">
+    <div class="modal video-detail-modal">
+      <div class="video-detail-head">
+        <div>
+          <h3 id="vd-title">Chi tiết video</h3>
+          <p id="vd-meta"></p>
+        </div>
+        <button class="icon-button" type="button" id="vd-close" aria-label="Đóng">×</button>
+      </div>
+      <div class="video-detail-body">
+        <div class="vd-media-col">
+          <div class="vd-player-wrap"><video id="vd-player" controls playsinline preload="metadata"></video></div>
+          <div id="vd-thumbs" class="vd-thumbs"></div>
+          <div id="vd-files" class="vd-box"></div>
+        </div>
+        <div class="vd-info-col">
+          <div id="vd-titles-box" class="vd-box"></div>
+          <div id="vd-desc-box" class="vd-box"></div>
+          <div id="vd-tags-box" class="vd-box"></div>
+          <div id="vd-history-box" class="vd-box"></div>
+          <div id="vd-folder-box" class="vd-box"></div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button class="button button-danger" type="button" id="vd-delete-btn">🗑 Xóa video</button>
+        <button class="button button-secondary" type="button" id="vd-close-btn">Đóng</button>
+        <button class="button button-outline" type="button" id="vd-custom-publish-btn">⚙ Tùy chỉnh lịch</button>
+        <button class="button button-primary" type="button" id="vd-publish-btn">✈ Đăng ngay</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-backdrop hidden" id="batch-publish-modal">
+    <div class="modal batch-modal">
+      <div class="video-detail-head">
+        <div>
+          <h3>Đăng hàng loạt theo thứ tự</h3>
+          <p id="batch-modal-subtitle">Sắp xếp thứ tự video, chọn khoảng cách giờ và kênh đích.</p>
+        </div>
+        <button class="icon-button" type="button" id="batch-close" aria-label="Đóng">×</button>
+      </div>
+      <div class="batch-modal-body">
+        <div class="batch-queue-col">
+          <div class="batch-col-head">
+            <h4 id="batch-queue-heading">Thứ tự đăng (0 video)</h4>
+            <span class="muted">Dùng ↑ ↓ để đổi thứ tự</span>
+          </div>
+          <div id="batch-queue-list" class="batch-queue-list"></div>
+        </div>
+        <div class="batch-config-col">
+          <div class="field">
+            <span>Kênh đích</span>
+            <div id="batch-target-accounts" class="batch-accounts-list"></div>
+          </div>
+          <div class="field">
+            <span>Chế độ đăng</span>
+            <div class="batch-mode-list">
+              <label class="radio-card"><input type="radio" name="batch-mode" value="youtube"><span><b>Lên lịch trên YouTube</b><small>Upload ngay, YouTube tự công khai đúng giờ</small></span></label>
+              <label class="radio-card"><input type="radio" name="batch-mode" value="later" checked><span><b>Lên lịch cục bộ</b><small>Worker trên máy chờ đến giờ (dùng cho YT, FB, TikTok)</small></span></label>
+              <label class="radio-card"><input type="radio" name="batch-mode" value="now"><span><b>Đăng ngay nối tiếp</b><small>Tải lên ngay lập tức lần lượt theo thứ tự</small></span></label>
+            </div>
+          </div>
+          <div id="batch-time-fields" class="batch-time-fields">
+            <label class="field">
+              <span id="batch-start-label">Thời gian đăng video #1 (giờ địa phương)</span>
+              <input id="batch-start-at" type="datetime-local">
+            </label>
+            <div class="field">
+              <span>Khoảng cách giữa mỗi video</span>
+              <div class="batch-interval-row">
+                <input id="batch-interval-val" type="number" min="0" max="720" value="1">
+                <select id="batch-interval-unit">
+                  <option value="1">Phút</option>
+                  <option value="60" selected>Giờ</option>
+                  <option value="1440">Ngày</option>
+                </select>
+              </div>
+              <div class="batch-quick-intervals">
+                <button type="button" class="mini-button" data-batch-preset="30:1">30 phút</button>
+                <button type="button" class="mini-button" data-batch-preset="1:60">1 giờ</button>
+                <button type="button" class="mini-button" data-batch-preset="3:60">3 giờ</button>
+                <button type="button" class="mini-button" data-batch-preset="6:60">6 giờ</button>
+                <button type="button" class="mini-button" data-batch-preset="1:1440">1 ngày</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button class="button button-secondary" type="button" id="batch-cancel">Quay lại</button>
+        <button class="button button-primary" type="button" id="batch-submit">Xác nhận đăng hàng loạt →</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-backdrop hidden" id="auto-loop-modal">
+    <div class="modal auto-loop-modal">
+      <div class="video-detail-head">
+        <div>
+          <h3>Tự động quét &amp; lập lịch (Auto-Loop)</h3>
+          <p>Tự động quét video mới, lên lịch theo chu kỳ riêng từng kênh, sau đó nghỉ rồi lặp lại.</p>
+        </div>
+        <button class="icon-button" type="button" id="auto-loop-close" aria-label="Đóng">×</button>
+      </div>
+      <div class="auto-loop-body">
+        <div class="auto-loop-top-row">
+          <label class="auto-toggle-card">
+            <input type="checkbox" id="auto-loop-enabled">
+            <span><b>Bật chế độ tự động lặp (Auto-Loop)</b><small>Khi bật, hệ thống tự quét thư mục và lập lịch video mới chưa đăng rồi nghỉ theo chu kỳ.</small></span>
+          </label>
+          <div class="field auto-sleep-field">
+            <span>Thời gian nghỉ sau mỗi vòng (phút)</span>
+            <input id="auto-loop-sleep" type="number" min="1" max="10080" value="120">
+            <div class="batch-quick-intervals">
+              <button type="button" class="mini-button" data-sleep-preset="30">30p</button>
+              <button type="button" class="mini-button" data-sleep-preset="60">1 giờ</button>
+              <button type="button" class="mini-button" data-sleep-preset="120">2 giờ</button>
+              <button type="button" class="mini-button" data-sleep-preset="240">4 giờ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="auto-loop-status-box" id="auto-loop-status-box"></div>
+
+        <div class="field">
+          <span>Chu kỳ đăng riêng cho từng kênh (phút giữa mỗi video)</span>
+          <div id="auto-loop-channels" class="auto-channels-list"></div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button class="button button-secondary" type="button" id="auto-loop-run-now">▶ Chạy ngay 1 vòng</button>
+        <button class="button button-secondary" type="button" id="auto-loop-cancel">Đóng</button>
+        <button class="button button-primary" type="button" id="auto-loop-save">Lưu cấu hình</button>
+      </div>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

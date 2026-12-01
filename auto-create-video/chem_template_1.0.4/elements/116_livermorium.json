@@ -1,0 +1,182 @@
+{
+ "z": 116,
+ "symbol": "Lv",
+ "name_vi": "Livermori",
+ "name_en": "Livermorium",
+ "mass": "(293)",
+ "neutrons": 177,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  18,
+  6
+ ],
+ "group": 16,
+ "period": 7,
+ "type_vi": "kim loại sau chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic post-transition metal, radioactive, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Livermore",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ thành phố Livermore, California."
+ },
+ "captions": {
+  "atom": "116 proton, 177 nơtron, 116 electron",
+  "table": "thuộc nhóm 16, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Lv",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Livermori rất không bền và chỉ được tạo ở mức nguyên tử; tính chất vật lý và hóa học vẫn chủ yếu là dự đoán.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Livermori rất không bền và chỉ được tạo ở mức nguyên tử; tính chất vật lý và hóa học vẫn chủ yếu là dự đoán."
+ },
+ "facts": [
+  [
+   "ĐỊA DANH",
+   "vinh danh thành phố Livermore và Phòng thí nghiệm Lawrence Livermore"
+  ],
+  [
+   "NHÓM 16",
+   "được xếp dưới oxi, lưu huỳnh, selen, telua và poloni"
+  ],
+  [
+   "DỰ ĐOÁN",
+   "được dự đoán có tính chất khác các nguyên tố nhẹ cùng nhóm do hiệu ứng tương đối tính"
+  ]
+ ],
+ "next": {
+  "name_vi": "Tennessine",
+  "symbol": "Ts",
+  "name_en": "Tennessine"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Livermore, California."
+  },
+  "captions": {
+   "atom": "116 protons, 177 neutrons, 116 electrons",
+   "table": "group 16, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Livermorium is highly unstable and produced atom by atom; its physical and chemical properties remain largely predicted.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Livermorium is highly unstable and produced atom by atom; its physical and chemical properties remain largely predicted."
+  },
+  "facts": [
+   [
+    "PLACE NAME",
+    "honors Livermore and Lawrence Livermore National Laboratory"
+   ],
+   [
+    "GROUP 16",
+    "placed below oxygen, sulfur, selenium, tellurium and polonium"
+   ],
+   [
+    "PREDICTIONS",
+    "predicted to differ from lighter group members due to relativistic effects"
+   ]
+  ]
+ }
+}

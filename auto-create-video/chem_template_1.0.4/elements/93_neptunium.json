@@ -1,0 +1,204 @@
+{
+ "z": 93,
+ "symbol": "Np",
+ "name_vi": "Neptuni",
+ "name_en": "Neptunium",
+ "mass": "(237)",
+ "neutrons": 144,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  22,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Neptune",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo hành tinh Neptune, tiếp sau Uranus trong hệ Mặt Trời."
+ },
+ "captions": {
+  "atom": "93 proton, 144 nơtron, 93 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất neptuni đioxit",
+  "reaction": "+ neptuni có thể tạo neptuni đioxit khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "NpO2",
+  "big": "NpO₂",
+  "top": "NEPTUNI ĐIOXIT",
+  "formula": [
+   [
+    "Np",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "NpO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit actinide"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Np : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn; thao tác trong cơ sở chuyên dụng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Np"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "NpO2"
+   ]
+  ],
+  "note": "+ neptuni có thể tạo neptuni đioxit khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "neptuni  Np"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "neptuni đioxit  NpO₂"
+   ]
+  ],
+  "seo": "+ neptuni có thể tạo neptuni đioxit khi bị oxi hóa. Phương trình minh họa: Np + O₂ → NpO₂."
+ },
+ "facts": [
+  [
+   "NGUYÊN TỐ NHÂN TẠO",
+   "được tạo ra lần đầu trong phản ứng hạt nhân năm 1940"
+  ],
+  [
+   "TIỀN CHẤT",
+   "Np-237 có thể bắt nơtron để tạo Np-238 rồi phân rã thành Pu-238"
+  ],
+  [
+   "PHÓNG XẠ",
+   "Np-237 là đồng vị có chu kỳ bán rã dài nhất được biết đến của neptuni"
+  ]
+ ],
+ "next": {
+  "name_vi": "Plutoni",
+  "symbol": "Pu",
+  "name_en": "Plutonium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Neptune, the planet beyond Uranus."
+  },
+  "captions": {
+   "atom": "93 protons, 144 neutrons, 93 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms neptuni đioxit",
+   "reaction": "+ neptunium can form neptunium dioxide when oxidized."
+  },
+  "compound": {
+   "top": "NEPTUNIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "actinide oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Np : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid; handled in specialized facilities"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ neptunium can form neptunium dioxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "neptunium  Np"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Neptunium compound  NpO₂"
+    ]
+   ],
+   "seo": "+ neptunium can form neptunium dioxide when oxidized. Illustrative equation: Np + O₂ → NpO₂."
+  },
+  "facts": [
+   [
+    "SYNTHETIC",
+    "first produced in a nuclear reaction in 1940"
+   ],
+   [
+    "NUCLEAR TRANSFORMATIONS",
+    "Np-237 can capture a neutron to form Np-238, which decays to Pu-238"
+   ],
+   [
+    "RADIOACTIVE",
+    "Np-237 is the longest-lived known isotope of neptunium"
+   ]
+  ]
+ }
+}

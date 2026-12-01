@@ -1,0 +1,182 @@
+{
+ "z": 105,
+ "symbol": "Db",
+ "name_vi": "Dubni",
+ "name_en": "Dubnium",
+ "mass": "(268)",
+ "neutrons": 163,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  11,
+  2
+ ],
+ "group": 5,
+ "period": 7,
+ "type_vi": "kim loại chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic radioactive transition metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Dubna",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ Dubna, thành phố nghiên cứu hạt nhân ở Nga."
+ },
+ "captions": {
+  "atom": "105 proton, 163 nơtron, 105 electron",
+  "table": "thuộc nhóm 5, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Db",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Dubni chỉ được nghiên cứu ở quy mô nguyên tử; chưa có dữ liệu phản ứng hóa học khối lượng lớn được xác nhận.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Dubni chỉ được nghiên cứu ở quy mô nguyên tử; chưa có dữ liệu phản ứng hóa học khối lượng lớn được xác nhận."
+ },
+ "facts": [
+  [
+   "ĐỊA DANH",
+   "vinh danh thành phố Dubna"
+  ],
+  [
+   "NHÓM 5",
+   "được đặt dưới vanadi, niobi và tantali trong nhóm 5"
+  ],
+  [
+   "PHÓNG XẠ",
+   "các đồng vị đều không bền và phân rã nhanh"
+  ]
+ ],
+ "next": {
+  "name_vi": "Seaborgi",
+  "symbol": "Sg",
+  "name_en": "Seaborgium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Dubna, a nuclear-research city in Russia."
+  },
+  "captions": {
+   "atom": "105 protons, 163 neutrons, 105 electrons",
+   "table": "group 5, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Dubnium is studied only at the atomic scale; no confirmed bulk chemical reaction data exist.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Dubnium is studied only at the atomic scale; no confirmed bulk chemical reaction data exist."
+  },
+  "facts": [
+   [
+    "PLACE NAME",
+    "honors the city of Dubna"
+   ],
+   [
+    "GROUP 5",
+    "placed below vanadium, niobium and tantalum in group 5"
+   ],
+   [
+    "RADIOACTIVE",
+    "all isotopes are unstable and decay rapidly"
+   ]
+  ]
+ }
+}

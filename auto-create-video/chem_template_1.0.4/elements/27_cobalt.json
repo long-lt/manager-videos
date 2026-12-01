@@ -1,0 +1,201 @@
+{
+ "z": 27,
+ "symbol": "Co",
+ "name_vi": "Coban",
+ "name_en": "Cobalt",
+ "mass": "58.933",
+ "neutrons": 32,
+ "shells": [
+  2,
+  8,
+  15,
+  2
+ ],
+ "group": 9,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "kobold",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ tiếng Đức kobold, chỉ một sinh vật tinh quái trong truyền thuyết."
+ },
+ "captions": {
+  "atom": "27 proton, 32 nơtron, 27 electron",
+  "table": "Kim loại chuyển tiếp thuộc nhóm 9",
+  "compound": "CoCl₂ là coban(II) clorua; dạng khan màu xanh, dạng ngậm nước màu hồng",
+  "reaction": "Coban phản ứng với khí clo tạo coban(II) clorua"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "CoCl2",
+  "big": "CoCl₂",
+  "top": "COBAN(II) CLORUA",
+  "formula": [
+   [
+    "Co",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "Cl₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "CoCl₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion"
+   ],
+   [
+    "MÀU SẮC",
+    "blue",
+    "dạng khan xanh; dạng ngậm nước hồng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "tinh thể rắn"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Co"
+   ],
+   [
+    1,
+    "Cl2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "CoCl2"
+   ]
+  ],
+  "note": "+ tạo coban(II) clorua",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "coban  Co"
+   ],
+   [
+    "HALOGEN",
+    "orange",
+    "clo  Cl₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "coban(II) clorua  CoCl₂"
+   ]
+  ],
+  "seo": "Coban phản ứng với khí clo khi được đun nóng, tạo coban(II) clorua CoCl₂: Co + Cl₂ → CoCl₂."
+ },
+ "facts": [
+  [
+   "PIN SẠC",
+   "một số loại pin lithium-ion sử dụng hợp chất coban"
+  ],
+  [
+   "NAM CHÂM",
+   "coban là một trong các kim loại có tính sắt từ"
+  ],
+  [
+   "SẮC TỐ",
+   "hợp chất coban tạo màu xanh trong thủy tinh và gốm"
+  ]
+ ],
+ "next": {
+  "name_vi": "Niken",
+  "symbol": "Ni",
+  "name_en": "Nickel"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the German word kobold, referring to a mischievous spirit in folklore."
+  },
+  "captions": {
+   "atom": "27 protons, 32 neutrons, 27 electrons",
+   "table": "A transition metal in group 9",
+   "compound": "CoCl₂ is cobalt(II) chloride; the anhydrous form is blue and the hydrated form is pink",
+   "reaction": "Cobalt reacts with chlorine gas to form cobalt(II) chloride"
+  },
+  "compound": {
+   "top": "COBALT(II) CHLORIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bonding"
+    ],
+    [
+     "COLOR",
+     "blue",
+     "blue when anhydrous; pink when hydrated"
+    ],
+    [
+     "STATE",
+     "purple",
+     "crystalline solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms cobalt(II) chloride",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "cobalt  Co"
+    ],
+    [
+     "HALOGEN",
+     "orange",
+     "chlorine  Cl₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "cobalt(II) chloride  CoCl₂"
+    ]
+   ],
+   "seo": "When heated, cobalt reacts with chlorine gas to form cobalt(II) chloride CoCl₂: Co + Cl₂ → CoCl₂."
+  },
+  "facts": [
+   [
+    "RECHARGEABLE BATTERIES",
+    "some lithium-ion batteries use cobalt compounds"
+   ],
+   [
+    "MAGNETS",
+    "cobalt is one of the ferromagnetic metals"
+   ],
+   [
+    "PIGMENTS",
+    "cobalt compounds produce blue colors in glass and ceramics"
+   ]
+  ]
+ }
+}

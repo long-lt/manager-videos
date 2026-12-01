@@ -1,0 +1,203 @@
+{
+ "z": 76,
+ "symbol": "Os",
+ "name_vi": "Osmi",
+ "name_en": "Osmium",
+ "mass": "190.23",
+ "neutrons": 116,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  14,
+  2
+ ],
+ "group": 8,
+ "period": 6,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "osme",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “osme”, nghĩa là mùi."
+ },
+ "captions": {
+  "atom": "76 proton, 116 nơtron, 76 electron",
+  "table": "thuộc nhóm 8, chu kỳ 6",
+  "compound": "tạo hợp chất osmi tetra oxit",
+  "reaction": "+ OsO₄ là sản phẩm oxi hóa đặc biệt; hợp chất cực độc và chỉ thao tác trong điều kiện kiểm soát."
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "OsO4",
+  "big": "OsO₄",
+  "top": "OSMI TETRA OXIT",
+  "formula": [
+   [
+    "Os",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "2O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "OsO₄",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "hợp chất phân tử cộng hóa trị"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Os : 4 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn dễ bay hơi, rất độc"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Os"
+   ],
+   [
+    2,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "OsO4"
+   ]
+  ],
+  "note": "+ OsO₄ là sản phẩm oxi hóa đặc biệt; hợp chất cực độc và chỉ thao tác trong điều kiện kiểm soát.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "osmi  Os"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "osmi tetra oxit  OsO₄"
+   ]
+  ],
+  "seo": "+ OsO₄ là sản phẩm oxi hóa đặc biệt; hợp chất cực độc và chỉ thao tác trong điều kiện kiểm soát. Phương trình minh họa: Os + 2O₂ → OsO₄."
+ },
+ "facts": [
+  [
+   "MẬT ĐỘ",
+   "osmi thuộc nhóm nguyên tố có mật độ cao nhất"
+  ],
+  [
+   "HÓA HỌC HỮU CƠ",
+   "OsO₄ được dùng trong một số phản ứng oxi hóa chuyên biệt"
+  ],
+  [
+   "ĐỘC TÍNH",
+   "osmi tetroxit gây nguy hiểm nghiêm trọng khi tiếp xúc"
+  ]
+ ],
+ "next": {
+  "name_vi": "Iridi",
+  "symbol": "Ir",
+  "name_en": "Iridium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek “osme”, meaning smell."
+  },
+  "captions": {
+   "atom": "76 protons, 116 neutrons, 76 electrons",
+   "table": "group 8, period 6",
+   "compound": "forms osmi tetra oxit",
+   "reaction": "+ OsO₄ is a specialized oxidation product; it is highly toxic and handled under strict controls."
+  },
+  "compound": {
+   "top": "OSMIUM TETROXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "covalent molecular compound"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Os : 4 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "volatile, highly toxic solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ OsO₄ is a specialized oxidation product; it is highly toxic and handled under strict controls.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "osmium  Os"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Osmium compound  OsO₄"
+    ]
+   ],
+   "seo": "+ OsO₄ is a specialized oxidation product; it is highly toxic and handled under strict controls. Illustrative equation: Os + 2O₂ → OsO₄."
+  },
+  "facts": [
+   [
+    "DENSITY",
+    "osmium is among the densest known elements"
+   ],
+   [
+    "ORGANIC CHEMISTRY",
+    "OsO₄ is used in certain specialized oxidation reactions"
+   ],
+   [
+    "TOXICITY",
+    "osmium tetroxide is extremely hazardous on exposure"
+   ]
+  ]
+ }
+}

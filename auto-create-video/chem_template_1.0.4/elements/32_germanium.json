@@ -1,0 +1,209 @@
+{
+  "z": 32,
+  "symbol": "Ge",
+  "name_vi": "Germani",
+  "name_en": "Germanium",
+  "mass": "72.630",
+  "neutrons": 42,
+  "shells": [
+    2,
+    8,
+    18,
+    4
+  ],
+  "group": 14,
+  "period": 4,
+  "type_vi": "á kim, rắn",
+  "type_en": "metalloid, solid",
+  "intro": {
+    "formula": [
+      [
+        "Germania",
+        "pink"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "ium",
+        "blue"
+      ]
+    ],
+    "caption": "Tên lấy từ “Germania”, tên La-tinh của nước Đức"
+  },
+  "captions": {
+    "atom": "32 proton, 42 nơtron, 32 electron",
+    "table": "Nhóm 14, cùng nhóm với cacbon và silic",
+    "compound": "Germani đioxit GeO₂ là oxit bền của germani",
+    "reaction": "Germani phản ứng với oxi tạo germani đioxit"
+  },
+  "compound": {
+    "kind": "covalent",
+    "mol": "GeO2",
+    "big": "GeO₂",
+    "top": "GERMANI ĐIOXIT",
+    "formula": [
+      [
+        "Ge",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "O₂",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "GeO₂",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "mạng liên kết cộng hóa trị"
+      ],
+      [
+        "TỈ LỆ",
+        "blue",
+        "1 Ge : 2 O"
+      ],
+      [
+        "ỨNG DỤNG",
+        "purple",
+        "vật liệu quang học và thủy tinh đặc biệt"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        1,
+        "atom:Ge"
+      ],
+      [
+        1,
+        "O2"
+      ]
+    ],
+    "products": [
+      [
+        1,
+        "GeO2"
+      ]
+    ],
+    "note": "+ tạo germani đioxit",
+    "rows": [
+      [
+        "Á KIM",
+        "pink",
+        "germani  Ge"
+      ],
+      [
+        "OXI",
+        "orange",
+        "O₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "germani đioxit  GeO₂"
+      ]
+    ],
+    "seo": "Germani phản ứng với oxi khi đun nóng, tạo germani đioxit GeO₂: Ge + O₂ → GeO₂."
+  },
+  "facts": [
+    [
+      "BÁN DẪN",
+      "là chất bán dẫn, từng được dùng trong transistor"
+    ],
+    [
+      "QUANG HỌC",
+      "Ge và hợp chất được dùng trong thấu kính hồng ngoại"
+    ],
+    [
+      "TÍNH CHẤT",
+      "á kim màu xám bạc, giòn"
+    ]
+  ],
+  "next": {
+    "name_vi": "Asen",
+    "symbol": "As",
+    "name_en": "Arsenic"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named from “Germania”, the Latin name for Germany"
+    },
+    "captions": {
+      "atom": "32 protons, 42 neutrons, 32 electrons",
+      "table": "Group 14, in the same group as carbon and silicon",
+      "compound": "Germanium dioxide GeO₂ is a stable oxide of germanium",
+      "reaction": "Germanium reacts with oxygen to form germanium dioxide"
+    },
+    "compound": {
+      "top": "GERMANIUM DIOXIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "covalent network"
+        ],
+        [
+          "RATIO",
+          "blue",
+          "1 Ge : 2 O"
+        ],
+        [
+          "USES",
+          "purple",
+          "optical materials and specialty glass"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ forms germanium dioxide",
+      "rows": [
+        [
+          "METALLOID",
+          "pink",
+          "germanium  Ge"
+        ],
+        [
+          "OXYGEN",
+          "orange",
+          "O₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "germanium dioxide  GeO₂"
+        ]
+      ],
+      "seo": "When heated, germanium reacts with oxygen to form germanium dioxide GeO₂: Ge + O₂ → GeO₂."
+    },
+    "facts": [
+      [
+        "SEMICONDUCTOR",
+        "a semiconductor once widely used in transistors"
+      ],
+      [
+        "OPTICS",
+        "germanium and its compounds are used in infrared optics"
+      ],
+      [
+        "PROPERTY",
+        "a brittle, silvery-gray metalloid"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "z": 38,
+  "symbol": "Sr",
+  "name_vi": "Stronti",
+  "name_en": "Strontium",
+  "mass": "87.62",
+  "neutrons": 50,
+  "shells": [
+    2,
+    8,
+    18,
+    8,
+    2
+  ],
+  "group": 2,
+  "period": 5,
+  "type_vi": "kim loại kiềm thổ, rắn",
+  "type_en": "alkaline earth metal, solid",
+  "intro": {
+    "formula": [
+      [
+        "Strontian",
+        "pink"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "ium",
+        "blue"
+      ]
+    ],
+    "caption": "Tên lấy từ Strontian, một ngôi làng ở Scotland"
+  },
+  "captions": {
+    "atom": "38 proton, 50 nơtron, 38 electron",
+    "table": "Nhóm 2, kim loại kiềm thổ",
+    "compound": "Stronti oxit SrO là oxit của stronti",
+    "reaction": "Stronti phản ứng với oxi tạo stronti oxit"
+  },
+  "compound": {
+    "kind": "ionic",
+    "mol": "SrO",
+    "big": "SrO",
+    "top": "STRONTI OXIT",
+    "formula": [
+      [
+        "2Sr",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "O₂",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "2SrO",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "liên kết ion"
+      ],
+      [
+        "TỈ LỆ",
+        "blue",
+        "1 Sr : 1 O"
+      ],
+      [
+        "TRẠNG THÁI",
+        "purple",
+        "chất rắn màu trắng"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        2,
+        "atom:Sr"
+      ],
+      [
+        1,
+        "O2"
+      ]
+    ],
+    "products": [
+      [
+        2,
+        "SrO"
+      ]
+    ],
+    "note": "+ tạo stronti oxit",
+    "rows": [
+      [
+        "KIM LOẠI",
+        "pink",
+        "stronti  Sr"
+      ],
+      [
+        "OXI",
+        "orange",
+        "O₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "stronti oxit  SrO"
+      ]
+    ],
+    "seo": "Stronti phản ứng với oxi khi đun nóng, tạo stronti oxit SrO: 2Sr + O₂ → 2SrO."
+  },
+  "facts": [
+    [
+      "PHÁO HOA",
+      "muối stronti tạo màu đỏ rực trong pháo hoa"
+    ],
+    [
+      "TÍNH CHẤT",
+      "kim loại mềm, màu bạc, dễ bị oxi hóa"
+    ],
+    [
+      "ỨNG DỤNG",
+      "một số hợp chất dùng trong gốm và nam châm ferrite"
+    ]
+  ],
+  "next": {
+    "name_vi": "Ytri",
+    "symbol": "Y",
+    "name_en": "Yttrium"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named after Strontian, a village in Scotland"
+    },
+    "captions": {
+      "atom": "38 protons, 50 neutrons, 38 electrons",
+      "table": "Group 2, an alkaline earth metal",
+      "compound": "Strontium oxide SrO is an oxide of strontium",
+      "reaction": "Strontium reacts with oxygen to form strontium oxide"
+    },
+    "compound": {
+      "top": "STRONTIUM OXIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "ionic bond"
+        ],
+        [
+          "RATIO",
+          "blue",
+          "1 Sr : 1 O"
+        ],
+        [
+          "STATE",
+          "purple",
+          "white solid"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ forms strontium oxide",
+      "rows": [
+        [
+          "METAL",
+          "pink",
+          "strontium  Sr"
+        ],
+        [
+          "OXYGEN",
+          "orange",
+          "O₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "strontium oxide  SrO"
+        ]
+      ],
+      "seo": "When heated, strontium reacts with oxygen to form strontium oxide SrO: 2Sr + O₂ → 2SrO."
+    },
+    "facts": [
+      [
+        "FIREWORKS",
+        "strontium salts produce a bright red color in fireworks"
+      ],
+      [
+        "PROPERTY",
+        "a soft, silvery metal that oxidizes readily"
+      ],
+      [
+        "USES",
+        "some compounds are used in ceramics and ferrite magnets"
+      ]
+    ]
+  }
+}

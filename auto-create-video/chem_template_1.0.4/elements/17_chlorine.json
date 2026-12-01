@@ -1,0 +1,200 @@
+{
+ "z": 17,
+ "symbol": "Cl",
+ "name_vi": "Clo",
+ "name_en": "Chlorine",
+ "mass": "35.45",
+ "neutrons": 18,
+ "shells": [
+  2,
+  8,
+  7
+ ],
+ "group": 17,
+ "period": 3,
+ "type_vi": "phi kim, khí",
+ "type_en": "nonmetal, gas",
+ "intro": {
+  "formula": [
+   [
+    "chloros",
+    "green"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ tiếng Hy Lạp chloros, nghĩa là xanh lục nhạt."
+ },
+ "captions": {
+  "atom": "17 proton, 18 nơtron, 17 electron",
+  "table": "Halogen thuộc nhóm 17",
+  "compound": "Hai nguyên tử Cl liên kết cộng hóa trị tạo phân tử Cl₂",
+  "reaction": "Clo phản ứng với natri tạo muối natri clorua"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "Cl2",
+  "big": "Cl₂",
+  "top": "PHÂN TỬ CLO",
+  "formula": [
+   [
+    "Cl",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "Cl",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "Cl₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "1 liên kết cộng hóa trị đơn"
+   ],
+   [
+    "DÙNG CHUNG",
+    "blue",
+    "2 electron"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "khí vàng lục, độc"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Na"
+   ],
+   [
+    1,
+    "Cl2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "NaCl"
+   ]
+  ],
+  "note": "+ tạo muối trắng",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "natri  Na"
+   ],
+   [
+    "HALOGEN",
+    "orange",
+    "clo  Cl₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "natri clorua  NaCl"
+   ]
+  ],
+  "seo": "Natri phản ứng với khí clo tạo natri clorua: 2Na + Cl₂ → 2NaCl."
+ },
+ "facts": [
+  [
+   "KHỬ TRÙNG",
+   "được dùng để khử trùng nước trong quy trình được kiểm soát"
+  ],
+  [
+   "MUỐI ĂN",
+   "ion clorua là một phần của hợp chất NaCl"
+  ],
+  [
+   "DỊCH VỊ",
+   "axit clohiđric HCl có trong dịch vị dạ dày"
+  ]
+ ],
+ "next": {
+  "name_vi": "Argon",
+  "symbol": "Ar",
+  "name_en": "Argon"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Greek word chloros, meaning pale green."
+  },
+  "captions": {
+   "atom": "17 protons, 18 neutrons, 17 electrons",
+   "table": "A halogen in group 17",
+   "compound": "Two Cl atoms form a covalent Cl₂ molecule",
+   "reaction": "Chlorine reacts with sodium to form sodium chloride"
+  },
+  "compound": {
+   "top": "CHLORINE MOLECULE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "1 single covalent bond"
+    ],
+    [
+     "SHARED",
+     "blue",
+     "2 electrons"
+    ],
+    [
+     "STATE",
+     "purple",
+     "toxic yellow-green gas"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms a white salt",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "sodium  Na"
+    ],
+    [
+     "HALOGEN",
+     "orange",
+     "chlorine  Cl₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "sodium chloride  NaCl"
+    ]
+   ],
+   "seo": "Sodium reacts with chlorine gas to form sodium chloride: 2Na + Cl₂ → 2NaCl."
+  },
+  "facts": [
+   [
+    "DISINFECTION",
+    "used to disinfect water in controlled treatment processes"
+   ],
+   [
+    "TABLE SALT",
+    "chloride ions are part of sodium chloride, NaCl"
+   ],
+   [
+    "STOMACH ACID",
+    "hydrochloric acid, HCl, is present in gastric juice"
+   ]
+  ]
+ }
+}

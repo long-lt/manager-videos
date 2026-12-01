@@ -1,0 +1,207 @@
+{
+ "z": 7,
+ "symbol": "N",
+ "name_vi": "Nitơ",
+ "name_en": "Nitrogen",
+ "mass": "14.007",
+ "neutrons": 7,
+ "shells": [
+  2,
+  5
+ ],
+ "group": 15,
+ "period": 2,
+ "type_vi": "phi kim, khí",
+ "type_en": "nonmetal, gas",
+ "intro": {
+  "formula": [
+   [
+    "nitron",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "genes",
+    "blue"
+   ]
+  ],
+  "caption": "Nghĩa gốc: “tạo ra diêm tiêu”"
+ },
+ "captions": {
+  "atom": "7 proton, 7 nơtron, 7 electron",
+  "table": "Đứng đầu nhóm 15",
+  "compound": "Liên kết ba làm N₂ rất bền",
+  "reaction": "Tổng hợp amoniac làm phân đạm"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "N2",
+  "big": "N₂",
+  "top": "ELECTRON DÙNG CHUNG",
+  "formula": [
+   [
+    "N",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "N",
+    "pink"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "N₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "1 liên kết ba"
+   ],
+   [
+    "DÙNG CHUNG",
+    "blue",
+    "6 electron"
+   ],
+   [
+    "ĐỘ BỀN",
+    "purple",
+    "rất bền, khó phá vỡ"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "N2"
+   ],
+   [
+    3,
+    "H2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "NH3"
+   ]
+  ],
+  "note": "nhiệt độ và áp suất cao, có xúc tác",
+  "rows": [
+   [
+    "NITƠ",
+    "pink",
+    "N₂"
+   ],
+   [
+    "HIĐRO",
+    "orange",
+    "H₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "amoniac  NH₃"
+   ]
+  ],
+  "seo": "Nitơ và hiđro tạo amoniac, nguyên liệu làm phân đạm: N₂ + 3H₂ → 2NH₃ (nhiệt độ và áp suất cao, có xúc tác)."
+ },
+ "facts": [
+  [
+   "KHÔNG KHÍ",
+   "chiếm ≈78% thể tích"
+  ],
+  [
+   "NITƠ LỎNG",
+   "sôi ở ≈ −196 °C"
+  ],
+  [
+   "SỰ SỐNG",
+   "có trong protein và DNA"
+  ]
+ ],
+ "next": {
+  "name_vi": "Oxi",
+  "symbol": "O",
+  "name_en": "Oxygen"
+ },
+ "en": {
+  "intro": {
+   "caption": "Meaning: “saltpeter-former”"
+  },
+  "captions": {
+   "atom": "7 protons, 7 neutrons, 7 electrons",
+   "table": "Top of group 15",
+   "compound": "The triple bond makes N₂ very stable",
+   "reaction": "Ammonia synthesis for fertilizer"
+  },
+  "compound": {
+   "top": "SHARED ELECTRONS",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "1 triple bond"
+    ],
+    [
+     "SHARED",
+     "blue",
+     "6 electrons"
+    ],
+    [
+     "STABILITY",
+     "purple",
+     "very stable, hard to break"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "high temperature and pressure, catalyst",
+   "rows": [
+    [
+     "NITROGEN",
+     "pink",
+     "N₂"
+    ],
+    [
+     "HYDROGEN",
+     "orange",
+     "H₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "ammonia  NH₃"
+    ]
+   ],
+   "seo": "Nitrogen and hydrogen make ammonia, a raw material for fertilizer: N₂ + 3H₂ → 2NH₃ (high temperature and pressure, with a catalyst)."
+  },
+  "facts": [
+   [
+    "AIR",
+    "≈78% by volume"
+   ],
+   [
+    "LIQUID N₂",
+    "boils at ≈ −196 °C"
+   ],
+   [
+    "LIFE",
+    "found in proteins and DNA"
+   ]
+  ]
+ }
+}

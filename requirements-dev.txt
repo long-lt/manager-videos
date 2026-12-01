@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8,<9
+# TestClient uses httpx in older Starlette releases and prefers httpx2 in current releases.
+httpx>=0.27,<1
+httpx2>=2,<3

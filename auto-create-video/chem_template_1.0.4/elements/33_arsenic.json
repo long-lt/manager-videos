@@ -1,0 +1,201 @@
+{
+  "z": 33,
+  "symbol": "As",
+  "name_vi": "Asen",
+  "name_en": "Arsenic",
+  "mass": "74.921595",
+  "neutrons": 42,
+  "shells": [
+    2,
+    8,
+    18,
+    5
+  ],
+  "group": 15,
+  "period": 4,
+  "type_vi": "á kim, rắn",
+  "type_en": "metalloid, solid",
+  "intro": {
+    "formula": [
+      [
+        "arsenikon",
+        "pink"
+      ]
+    ],
+    "caption": "Tên bắt nguồn từ từ “arsenikon” trong tiếng Hy Lạp cổ"
+  },
+  "captions": {
+    "atom": "33 proton, 42 nơtron, 33 electron",
+    "table": "Nhóm 15, chu kỳ 4",
+    "compound": "Asen trioxit As₂O₃ là một hợp chất của asen",
+    "reaction": "Asen cháy trong oxi tạo asen trioxit"
+  },
+  "compound": {
+    "kind": "covalent",
+    "mol": "As2O3",
+    "big": "As₂O₃",
+    "top": "ASEN TRIOXIT",
+    "formula": [
+      [
+        "4As",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "3O₂",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "2As₂O₃",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "hợp chất có cấu trúc cộng hóa trị"
+      ],
+      [
+        "TỈ LỆ",
+        "blue",
+        "2 As : 3 O"
+      ],
+      [
+        "LƯU Ý",
+        "purple",
+        "hợp chất asen trioxit rất độc"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        4,
+        "atom:As"
+      ],
+      [
+        3,
+        "O2"
+      ]
+    ],
+    "products": [
+      [
+        2,
+        "As2O3"
+      ]
+    ],
+    "note": "+ tạo asen trioxit",
+    "rows": [
+      [
+        "Á KIM",
+        "pink",
+        "asen  As"
+      ],
+      [
+        "OXI",
+        "orange",
+        "O₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "asen trioxit  As₂O₃"
+      ]
+    ],
+    "seo": "Asen phản ứng với oxi khi đun nóng, tạo asen trioxit As₂O₃: 4As + 3O₂ → 2As₂O₃. Asen và nhiều hợp chất của nó có độc tính cao."
+  },
+  "facts": [
+    [
+      "ĐỘC TÍNH",
+      "asen và nhiều hợp chất asen rất độc"
+    ],
+    [
+      "DẠNG BỀN",
+      "asen xám là dạng bền phổ biến ở điều kiện thường"
+    ],
+    [
+      "BÁN DẪN",
+      "được dùng trong hợp chất bán dẫn như GaAs"
+    ]
+  ],
+  "next": {
+    "name_vi": "Selen",
+    "symbol": "Se",
+    "name_en": "Selenium"
+  },
+  "en": {
+    "intro": {
+      "caption": "The name traces back to the ancient Greek word “arsenikon”"
+    },
+    "captions": {
+      "atom": "33 protons, 42 neutrons, 33 electrons",
+      "table": "Group 15, period 4",
+      "compound": "Arsenic trioxide As₂O₃ is a compound of arsenic",
+      "reaction": "Arsenic burns in oxygen to form arsenic trioxide"
+    },
+    "compound": {
+      "top": "ARSENIC TRIOXIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "compound with covalent bonding"
+        ],
+        [
+          "RATIO",
+          "blue",
+          "2 As : 3 O"
+        ],
+        [
+          "CAUTION",
+          "purple",
+          "arsenic trioxide is highly toxic"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ forms arsenic trioxide",
+      "rows": [
+        [
+          "METALLOID",
+          "pink",
+          "arsenic  As"
+        ],
+        [
+          "OXYGEN",
+          "orange",
+          "O₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "arsenic trioxide  As₂O₃"
+        ]
+      ],
+      "seo": "When heated, arsenic reacts with oxygen to form arsenic trioxide As₂O₃: 4As + 3O₂ → 2As₂O₃. Arsenic and many of its compounds are highly toxic."
+    },
+    "facts": [
+      [
+        "TOXICITY",
+        "arsenic and many arsenic compounds are highly toxic"
+      ],
+      [
+        "STABLE FORM",
+        "gray arsenic is the common stable form at room conditions"
+      ],
+      [
+        "SEMICONDUCTORS",
+        "used in semiconductor compounds such as GaAs"
+      ]
+    ]
+  }
+}

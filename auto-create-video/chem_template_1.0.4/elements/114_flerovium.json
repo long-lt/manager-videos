@@ -1,0 +1,182 @@
+{
+ "z": 114,
+ "symbol": "Fl",
+ "name_vi": "Flerovi",
+ "name_en": "Flerovium",
+ "mass": "(289)",
+ "neutrons": 175,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  18,
+  4
+ ],
+ "group": 14,
+ "period": 7,
+ "type_vi": "kim loại sau chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic post-transition metal, radioactive, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Flerov",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh Phòng thí nghiệm phản ứng hạt nhân Flerov."
+ },
+ "captions": {
+  "atom": "114 proton, 175 nơtron, 114 electron",
+  "table": "thuộc nhóm 14, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Fl",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Flerovi có ít dữ liệu hóa học thực nghiệm; tính chất kim loại và hợp chất chỉ được suy đoán từ thí nghiệm nguyên tử và mô hình lý thuyết.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Flerovi có ít dữ liệu hóa học thực nghiệm; tính chất kim loại và hợp chất chỉ được suy đoán từ thí nghiệm nguyên tử và mô hình lý thuyết."
+ },
+ "facts": [
+  [
+   "PHÒNG THÍ NGHIỆM",
+   "vinh danh Phòng thí nghiệm Flerov tại Dubna"
+  ],
+  [
+   "NHÓM 14",
+   "được xếp dưới cacbon, silic, germani, thiếc và chì"
+  ],
+  [
+   "HIỆU ỨNG TƯƠNG ĐỐI",
+   "dự đoán có thể làm thay đổi đáng kể tính chất hóa học"
+  ]
+ ],
+ "next": {
+  "name_vi": "Moscovi",
+  "symbol": "Mc",
+  "name_en": "Moscovium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the Flerov Laboratory of Nuclear Reactions."
+  },
+  "captions": {
+   "atom": "114 protons, 175 neutrons, 114 electrons",
+   "table": "group 14, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Flerovium has limited experimental chemistry; metallic and compound properties are inferred from atom-scale experiments and theory.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Flerovium has limited experimental chemistry; metallic and compound properties are inferred from atom-scale experiments and theory."
+  },
+  "facts": [
+   [
+    "LABORATORY",
+    "honors the Flerov Laboratory at Dubna"
+   ],
+   [
+    "GROUP 14",
+    "placed below carbon, silicon, germanium, tin and lead"
+   ],
+   [
+    "RELATIVISTIC EFFECTS",
+    "relativistic effects are predicted to strongly influence its chemistry"
+   ]
+  ]
+ }
+}

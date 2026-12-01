@@ -1,0 +1,201 @@
+{
+ "z": 22,
+ "symbol": "Ti",
+ "name_vi": "Titan",
+ "name_en": "Titanium",
+ "mass": "47.867",
+ "neutrons": 26,
+ "shells": [
+  2,
+  8,
+  10,
+  2
+ ],
+ "group": 4,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Titans",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi lấy theo Titans, các vị thần khổng lồ trong thần thoại Hy Lạp."
+ },
+ "captions": {
+  "atom": "22 proton, 26 nơtron, 22 electron",
+  "table": "Kim loại chuyển tiếp thuộc nhóm 4",
+  "compound": "Ti và O tạo oxit titan TiO₂ rất bền",
+  "reaction": "Titan cháy trong oxi ở nhiệt độ cao, tạo titan đioxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "TiO2",
+  "big": "TiO₂",
+  "top": "OXIT TITAN",
+  "formula": [
+   [
+    "Ti",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "TiO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng oxit có liên kết ion và cộng hóa trị"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "1 Ti : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Ti"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "TiO2"
+   ]
+  ],
+  "note": "+ tạo lớp oxit bảo vệ",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "titan  Ti"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "titan đioxit  TiO₂"
+   ]
+  ],
+  "seo": "Titan phản ứng với oxi ở nhiệt độ cao tạo titan đioxit TiO₂; lớp oxit tự nhiên giúp titan chống ăn mòn: Ti + O₂ → TiO₂."
+ },
+ "facts": [
+  [
+   "ĐỘ BỀN",
+   "bền, nhẹ và chống ăn mòn tốt"
+  ],
+  [
+   "Y HỌC",
+   "dùng trong khớp nhân tạo và cấy ghép"
+  ],
+  [
+   "SẮC TỐ",
+   "TiO₂ là sắc tố trắng trong sơn và nhiều vật liệu"
+  ]
+ ],
+ "next": {
+  "name_vi": "Vanadi",
+  "symbol": "V",
+  "name_en": "Vanadium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Titans, powerful beings in Greek mythology."
+  },
+  "captions": {
+   "atom": "22 protons, 26 neutrons, 22 electrons",
+   "table": "A transition metal in group 4",
+   "compound": "Ti and O form the very stable oxide titanium dioxide, TiO₂",
+   "reaction": "Titanium burns in oxygen at high temperature to form titanium dioxide"
+  },
+  "compound": {
+   "top": "TITANIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "oxide lattice with ionic and covalent bonding"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Ti : 2 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms a protective oxide layer",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "titanium  Ti"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "titanium dioxide  TiO₂"
+    ]
+   ],
+   "seo": "Titanium reacts with oxygen at high temperature to form titanium dioxide TiO₂; its natural oxide layer helps resist corrosion: Ti + O₂ → TiO₂."
+  },
+  "facts": [
+   [
+    "STRENGTH",
+    "strong, lightweight and highly corrosion-resistant"
+   ],
+   [
+    "MEDICINE",
+    "used in artificial joints and implants"
+   ],
+   [
+    "PIGMENT",
+    "TiO₂ is a white pigment in paints and many materials"
+   ]
+  ]
+ }
+}

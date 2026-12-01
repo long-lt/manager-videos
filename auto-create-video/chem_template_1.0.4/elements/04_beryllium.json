@@ -1,0 +1,203 @@
+{
+ "z": 4,
+ "symbol": "Be",
+ "name_vi": "Beri",
+ "name_en": "Beryllium",
+ "mass": "9.0122",
+ "neutrons": 5,
+ "shells": [
+  2,
+  2
+ ],
+ "group": 2,
+ "period": 2,
+ "type_vi": "kim loại kiềm thổ",
+ "type_en": "alkaline earth metal",
+ "intro": {
+  "formula": [
+   [
+    "beryl",
+    "green"
+   ]
+  ],
+  "caption": "Đặt theo khoáng vật beryl"
+ },
+ "captions": {
+  "atom": "4 proton, 5 nơtron, 4 electron",
+  "table": "Kim loại kiềm thổ đầu tiên",
+  "compound": "Be nhường 2 electron cho O",
+  "reaction": "Be cháy trong oxi tạo ra BeO"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "BeO",
+  "transfer": [
+   0,
+   1
+  ],
+  "big": "BeO",
+  "top": "CHUYỂN ELECTRON",
+  "formula": [
+   [
+    "Be",
+    "green"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "BeO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion"
+   ],
+   [
+    "CHO ĐI",
+    "purple",
+    "Be cho 2 electron"
+   ],
+   [
+    "TẠO RA",
+    "blue",
+    "Be²⁺ và O²⁻ hút nhau"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Be"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "BeO"
+   ]
+  ],
+  "note": "+ ánh sáng và nhiệt",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "beri  Be"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "beri oxit  BeO"
+   ]
+  ],
+  "seo": "Beri cháy trong oxi tạo beri oxit: 2Be + O₂ → 2BeO."
+ },
+ "facts": [
+  [
+   "ĐẶC ĐIỂM",
+   "nhẹ và rất cứng"
+  ],
+  [
+   "NGỌC BERYL",
+   "ngọc lục bảo có chứa beri"
+  ],
+  [
+   "LƯU Ý",
+   "bụi beri độc"
+  ]
+ ],
+ "next": {
+  "name_vi": "Bo",
+  "symbol": "B",
+  "name_en": "Boron"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the mineral beryl"
+  },
+  "captions": {
+   "atom": "4 protons, 5 neutrons, 4 electrons",
+   "table": "First alkaline earth metal",
+   "compound": "Be gives 2 electrons to O",
+   "reaction": "Be burns in oxygen to make BeO"
+  },
+  "compound": {
+   "top": "ELECTRON TRANSFER",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bond"
+    ],
+    [
+     "DONATES",
+     "purple",
+     "Be gives 2 electrons"
+    ],
+    [
+     "RESULT",
+     "blue",
+     "Be²⁺ and O²⁻ attract"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "light and heat",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "beryllium  Be"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "beryllium oxide  BeO"
+    ]
+   ],
+   "seo": "Beryllium burns in oxygen to form beryllium oxide: 2Be + O₂ → 2BeO."
+  },
+  "facts": [
+   [
+    "TRAIT",
+    "light and very hard"
+   ],
+   [
+    "BERYL GEM",
+    "emeralds contain beryllium"
+   ],
+   [
+    "CAUTION",
+    "beryllium dust is toxic"
+   ]
+  ]
+ }
+}

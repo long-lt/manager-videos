@@ -1,0 +1,203 @@
+{
+ "z": 83,
+ "symbol": "Bi",
+ "name_vi": "Bitmut",
+ "name_en": "Bismuth",
+ "mass": "208.98040",
+ "neutrons": 126,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  5
+ ],
+ "group": 15,
+ "period": 6,
+ "type_vi": "kim loại sau chuyển tiếp, rắn",
+ "type_en": "post-transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Wismut",
+    "pink"
+   ]
+  ],
+  "caption": "Tên có lịch sử từ tiếng Đức “Wismut”; nguồn gốc xa hơn chưa chắc chắn."
+ },
+ "captions": {
+  "atom": "83 proton, 126 nơtron, 83 electron",
+  "table": "thuộc nhóm 15, chu kỳ 6",
+  "compound": "tạo hợp chất bitmut(iii) oxit",
+  "reaction": "+ bitmut tạo bitmut(III) oxit khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Bi2O3",
+  "big": "Bi₂O₃",
+  "top": "BITMUT(III) OXIT",
+  "formula": [
+   [
+    "4Bi",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Bi₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Bi : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu vàng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Bi"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Bi2O3"
+   ]
+  ],
+  "note": "+ bitmut tạo bitmut(III) oxit khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "bitmut  Bi"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "bitmut(iii) oxit  Bi₂O₃"
+   ]
+  ],
+  "seo": "+ bitmut tạo bitmut(III) oxit khi bị oxi hóa. Phương trình minh họa: 4Bi + 3O₂ → 2Bi₂O₃."
+ },
+ "facts": [
+  [
+   "Ít ĐỘC HƠN",
+   "bitmut thường được xem là ít độc hơn chì trong nhiều ứng dụng tương ứng"
+  ],
+  [
+   "MỸ PHẨM",
+   "oxit bitmut oxyclorua tạo ánh nhũ trong một số mỹ phẩm"
+  ],
+  [
+   "HỢP KIM",
+   "một số hợp kim bitmut nóng chảy ở nhiệt độ thấp"
+  ]
+ ],
+ "next": {
+  "name_vi": "Poloni",
+  "symbol": "Po",
+  "name_en": "Polonium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name has a historical link to German “Wismut”; its deeper origin is uncertain."
+  },
+  "captions": {
+   "atom": "83 protons, 126 neutrons, 83 electrons",
+   "table": "group 15, period 6",
+   "compound": "forms bitmut(iii) oxit",
+   "reaction": "+ bismuth forms bismuth(III) oxide when oxidized."
+  },
+  "compound": {
+   "top": "BISMUTH(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Bi : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "yellow solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ bismuth forms bismuth(III) oxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "bismuth  Bi"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Bismuth compound  Bi₂O₃"
+    ]
+   ],
+   "seo": "+ bismuth forms bismuth(III) oxide when oxidized. Illustrative equation: 4Bi + 3O₂ → 2Bi₂O₃."
+  },
+  "facts": [
+   [
+    "LOWER TOXICITY",
+    "bismuth is generally considered less toxic than lead in many comparable uses"
+   ],
+   [
+    "COSMETICS",
+    "bismuth oxychloride gives a pearly sheen in some cosmetics"
+   ],
+   [
+    "ALLOYS",
+    "some bismuth alloys melt at relatively low temperatures"
+   ]
+  ]
+ }
+}

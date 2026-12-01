@@ -1,0 +1,200 @@
+{
+ "z": 14,
+ "symbol": "Si",
+ "name_vi": "Silic",
+ "name_en": "Silicon",
+ "mass": "28.085",
+ "neutrons": 14,
+ "shells": [
+  2,
+  8,
+  4
+ ],
+ "group": 14,
+ "period": 3,
+ "type_vi": "á kim, rắn",
+ "type_en": "metalloid, solid",
+ "intro": {
+  "formula": [
+   [
+    "silex",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ tiếng Latin silex, nghĩa là đá lửa."
+ },
+ "captions": {
+  "atom": "14 proton, 14 nơtron, 14 electron",
+  "table": "Á kim thuộc nhóm 14",
+  "compound": "Silic và oxi tạo silic đioxit SiO₂",
+  "reaction": "Silic kết hợp với oxi khi được đun nóng"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "SiO2",
+  "big": "SiO₂",
+  "top": "MẠNG CỘNG HÓA TRỊ",
+  "formula": [
+   [
+    "Si",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "SiO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết cộng hóa trị Si–O"
+   ],
+   [
+    "CẤU TRÚC",
+    "blue",
+    "mạng không gian bền vững"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn, thành phần chính của thạch anh"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Si"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "SiO2"
+   ]
+  ],
+  "note": "+ khi đun nóng",
+  "rows": [
+   [
+    "Á KIM",
+    "pink",
+    "silic  Si"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "silic đioxit  SiO₂"
+   ]
+  ],
+  "seo": "Khi được đun nóng, silic phản ứng với oxi tạo silic đioxit: Si + O₂ → SiO₂."
+ },
+ "facts": [
+  [
+   "VỎ TRÁI ĐẤT",
+   "chiếm khoảng 27,7% khối lượng, đứng thứ hai sau oxi"
+  ],
+  [
+   "THẠCH ANH",
+   "thạch anh và nhiều loại cát chứa silic đioxit SiO₂"
+  ],
+  [
+   "CÔNG NGHỆ",
+   "silic tinh khiết là vật liệu bán dẫn quan trọng trong chip và pin mặt trời"
+  ]
+ ],
+ "next": {
+  "name_vi": "Photpho",
+  "symbol": "P",
+  "name_en": "Phosphorus"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Latin word silex, meaning flint."
+  },
+  "captions": {
+   "atom": "14 protons, 14 neutrons, 14 electrons",
+   "table": "A metalloid in group 14",
+   "compound": "Silicon and oxygen form silicon dioxide, SiO₂",
+   "reaction": "Silicon combines with oxygen when heated"
+  },
+  "compound": {
+   "top": "COVALENT NETWORK",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "covalent Si–O bonds"
+    ],
+    [
+     "STRUCTURE",
+     "blue",
+     "a stable three-dimensional network"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid; a main component of quartz"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ when heated",
+   "rows": [
+    [
+     "METALLOID",
+     "pink",
+     "silicon  Si"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "silicon dioxide  SiO₂"
+    ]
+   ],
+   "seo": "When heated, silicon reacts with oxygen to form silicon dioxide: Si + O₂ → SiO₂."
+  },
+  "facts": [
+   [
+    "EARTH'S CRUST",
+    "about 27.7% by mass, second only to oxygen"
+   ],
+   [
+    "QUARTZ",
+    "quartz and many sands contain silicon dioxide, SiO₂"
+   ],
+   [
+    "TECHNOLOGY",
+    "high-purity silicon is a key semiconductor in chips and solar cells"
+   ]
+  ]
+ }
+}

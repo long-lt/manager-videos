@@ -1,0 +1,203 @@
+{
+ "z": 86,
+ "symbol": "Rn",
+ "name_vi": "Radon",
+ "name_en": "Radon",
+ "mass": "(222)",
+ "neutrons": 136,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  8
+ ],
+ "group": 18,
+ "period": 6,
+ "type_vi": "khí hiếm phóng xạ, khí",
+ "type_en": "radioactive noble gas, gas",
+ "intro": {
+  "formula": [
+   [
+    "radium emanation",
+    "pink"
+   ]
+  ],
+  "caption": "Tên radon gắn với radium; ban đầu nó được gọi là “emanation”."
+ },
+ "captions": {
+  "atom": "86 proton, 136 nơtron, 86 electron",
+  "table": "thuộc nhóm 18, chu kỳ 6",
+  "compound": "tạo hợp chất radon đifluorua",
+  "reaction": "+ radon có thể tạo hợp chất với flo trong điều kiện kiểm soát; radon là khí phóng xạ."
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "RnF2",
+  "big": "RnF₂",
+  "top": "RADON ĐIFLUORUA",
+  "formula": [
+   [
+    "Rn",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "F₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "RnF₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết cộng hóa trị; hợp chất hiếm"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Rn : 2 F"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chỉ nghiên cứu trong điều kiện đặc biệt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Rn"
+   ],
+   [
+    1,
+    "F2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "RnF2"
+   ]
+  ],
+  "note": "+ radon có thể tạo hợp chất với flo trong điều kiện kiểm soát; radon là khí phóng xạ.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "radon  Rn"
+   ],
+   [
+    "FLO",
+    "orange",
+    "F₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "radon đifluorua  RnF₂"
+   ]
+  ],
+  "seo": "+ radon có thể tạo hợp chất với flo trong điều kiện kiểm soát; radon là khí phóng xạ. Phương trình minh họa: Rn + F₂ → RnF₂."
+ },
+ "facts": [
+  [
+   "NGUỒN TỰ NHIÊN",
+   "radon sinh ra trong chuỗi phân rã phóng xạ của uranium và radium"
+  ],
+  [
+   "NHÀ Ở",
+   "radon có thể tích tụ trong nhà và là nguy cơ sức khỏe khi nồng độ cao"
+  ],
+  [
+   "PHÓNG XẠ",
+   "Rn-222 có chu kỳ bán rã khoảng 3,8 ngày"
+  ]
+ ],
+ "next": {
+  "name_vi": "Franxi",
+  "symbol": "Fr",
+  "name_en": "Francium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name radon is linked to radium; it was first called “emanation”."
+  },
+  "captions": {
+   "atom": "86 protons, 136 neutrons, 86 electrons",
+   "table": "group 18, period 6",
+   "compound": "forms radon đifluorua",
+   "reaction": "+ radon can form a fluoride under controlled conditions; radon is radioactive."
+  },
+  "compound": {
+   "top": "RADON DIFLUORIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "covalent bonding; rare compound"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Rn : 2 F ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "studied only under special conditions"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ radon can form a fluoride under controlled conditions; radon is radioactive.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "radon  Rn"
+    ],
+    [
+     "FLUORINE",
+     "orange",
+     "F₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Radon compound  RnF₂"
+    ]
+   ],
+   "seo": "+ radon can form a fluoride under controlled conditions; radon is radioactive. Illustrative equation: Rn + F₂ → RnF₂."
+  },
+  "facts": [
+   [
+    "NATURAL SOURCE",
+    "radon is produced in radioactive decay chains of uranium and radium"
+   ],
+   [
+    "BUILDINGS",
+    "radon can accumulate indoors and pose a health risk at high concentrations"
+   ],
+   [
+    "RADIOACTIVE",
+    "Rn-222 has a half-life of about 3.8 days"
+   ]
+  ]
+ }
+}

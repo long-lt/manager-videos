@@ -1,0 +1,207 @@
+{
+ "z": 8,
+ "symbol": "O",
+ "name_vi": "Oxi",
+ "name_en": "Oxygen",
+ "mass": "15.999",
+ "neutrons": 8,
+ "shells": [
+  2,
+  6
+ ],
+ "group": 16,
+ "period": 2,
+ "type_vi": "phi kim, khí",
+ "type_en": "nonmetal, gas",
+ "intro": {
+  "formula": [
+   [
+    "oxys",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "genes",
+    "blue"
+   ]
+  ],
+  "caption": "Nghĩa gốc: “tạo ra axit”"
+ },
+ "captions": {
+  "atom": "8 proton, 8 nơtron, 8 electron",
+  "table": "Đứng đầu nhóm 16",
+  "compound": "Hai O nối nhau bằng liên kết đôi",
+  "reaction": "Mg cháy trong oxi, sáng chói"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "O2",
+  "big": "O₂",
+  "top": "ELECTRON DÙNG CHUNG",
+  "formula": [
+   [
+    "O",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "1 liên kết đôi"
+   ],
+   [
+    "DÙNG CHUNG",
+    "blue",
+    "4 electron"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "khí, không màu"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Mg"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "MgO"
+   ]
+  ],
+  "note": "+ ánh sáng chói",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "magie  Mg"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "magie oxit  MgO"
+   ]
+  ],
+  "seo": "Magie cháy trong oxi với ánh sáng chói, tạo magie oxit: 2Mg + O₂ → 2MgO."
+ },
+ "facts": [
+  [
+   "KHÔNG KHÍ",
+   "chiếm ≈21% thể tích"
+  ],
+  [
+   "VỎ TRÁI ĐẤT",
+   "nhiều nhất, ≈46% khối lượng"
+  ],
+  [
+   "OZON",
+   "O₃ che tia cực tím"
+  ]
+ ],
+ "next": {
+  "name_vi": "Flo",
+  "symbol": "F",
+  "name_en": "Fluorine"
+ },
+ "en": {
+  "intro": {
+   "caption": "Meaning: “acid-former”"
+  },
+  "captions": {
+   "atom": "8 protons, 8 neutrons, 8 electrons",
+   "table": "Top of group 16",
+   "compound": "Two O atoms joined by a double bond",
+   "reaction": "Mg burns in oxygen, dazzling light"
+  },
+  "compound": {
+   "top": "SHARED ELECTRONS",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "1 double bond"
+    ],
+    [
+     "SHARED",
+     "blue",
+     "4 electrons"
+    ],
+    [
+     "STATE",
+     "purple",
+     "gas, colorless"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ dazzling light",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "magnesium  Mg"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "magnesium oxide  MgO"
+    ]
+   ],
+   "seo": "Magnesium burns in oxygen with a dazzling light, forming magnesium oxide: 2Mg + O₂ → 2MgO."
+  },
+  "facts": [
+   [
+    "AIR",
+    "≈21% by volume"
+   ],
+   [
+    "EARTH'S CRUST",
+    "most abundant, ≈46% by mass"
+   ],
+   [
+    "OZONE",
+    "O₃ blocks ultraviolet rays"
+   ]
+  ]
+ }
+}

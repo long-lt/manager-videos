@@ -1,0 +1,203 @@
+{
+ "z": 60,
+ "symbol": "Nd",
+ "name_vi": "Neodymi",
+ "name_en": "Neodymium",
+ "mass": "144.242",
+ "neutrons": 82,
+ "shells": [
+  2,
+  8,
+  18,
+  22,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "neos didymos",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ “neos didymos”, nghĩa là cặp song sinh mới."
+ },
+ "captions": {
+  "atom": "60 proton, 82 nơtron, 60 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất neodymi oxit",
+  "reaction": "+ neodymi bị oxi hóa tạo neodymi oxit."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Nd2O3",
+  "big": "Nd₂O₃",
+  "top": "NEODYMI OXIT",
+  "formula": [
+   [
+    "4Nd",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Nd₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Nd : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu xanh nhạt đến tím nhạt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Nd"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Nd2O3"
+   ]
+  ],
+  "note": "+ neodymi bị oxi hóa tạo neodymi oxit.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "neodymi  Nd"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "neodymi oxit  Nd₂O₃"
+   ]
+  ],
+  "seo": "+ neodymi bị oxi hóa tạo neodymi oxit. Phương trình minh họa: 4Nd + 3O₂ → 2Nd₂O₃."
+ },
+ "facts": [
+  [
+   "NAM CHÂM ĐẤT HIẾM",
+   "nam châm Nd-Fe-B rất mạnh và được dùng rộng rãi"
+  ],
+  [
+   "ĐỘNG CƠ",
+   "nam châm neodymi có trong nhiều động cơ và loa"
+  ],
+  [
+   "LASER",
+   "Nd:YAG là tinh thể hoạt chất trong một loại laser phổ biến"
+  ]
+ ],
+ "next": {
+  "name_vi": "Prometi",
+  "symbol": "Pm",
+  "name_en": "Promethium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from “neos didymos”, meaning new twin."
+  },
+  "captions": {
+   "atom": "60 protons, 82 neutrons, 60 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms neodymi oxit",
+   "reaction": "+ neodymium oxidizes to form neodymium oxide."
+  },
+  "compound": {
+   "top": "NEODYMIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Nd : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "pale-blue to pale-violet solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ neodymium oxidizes to form neodymium oxide.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "neodymium  Nd"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Neodymium compound  Nd₂O₃"
+    ]
+   ],
+   "seo": "+ neodymium oxidizes to form neodymium oxide. Illustrative equation: 4Nd + 3O₂ → 2Nd₂O₃."
+  },
+  "facts": [
+   [
+    "RARE-EARTH MAGNETS",
+    "Nd-Fe-B magnets are very strong and widely used"
+   ],
+   [
+    "MOTORS",
+    "neodymium magnets are used in many motors and speakers"
+   ],
+   [
+    "LASERS",
+    "Nd:YAG is the active crystal in a widely used laser"
+   ]
+  ]
+ }
+}

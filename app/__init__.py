@@ -1,0 +1,1 @@
+"""Shorts Manager local application."""

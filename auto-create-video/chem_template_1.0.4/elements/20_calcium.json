@@ -1,0 +1,209 @@
+{
+ "z": 20,
+ "symbol": "Ca",
+ "name_vi": "Canxi",
+ "name_en": "Calcium",
+ "mass": "40.078",
+ "neutrons": 20,
+ "shells": [
+  2,
+  8,
+  8,
+  2
+ ],
+ "group": 2,
+ "period": 4,
+ "type_vi": "kim loại kiềm thổ, rắn",
+ "type_en": "alkaline earth metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "calx",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "-ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ tiếng Latin calx, nghĩa là vôi."
+ },
+ "captions": {
+  "atom": "20 proton, 20 nơtron, 20 electron",
+  "table": "Kim loại kiềm thổ thuộc nhóm 2, chu kì 4",
+  "compound": "Canxi kết hợp với oxi tạo canxi oxit CaO",
+  "reaction": "Canxi cháy trong oxi tạo canxi oxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "CaO",
+  "big": "CaO",
+  "top": "ELECTRON ĐƯỢC TRAO ĐỔI",
+  "formula": [
+   [
+    "Ca",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "CaO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion"
+   ],
+   [
+    "TRAO ĐỔI",
+    "blue",
+    "Ca nhường 2e cho O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Ca"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "CaO"
+   ]
+  ],
+  "note": "+ ngọn lửa đỏ cam",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "canxi  Ca"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "canxi oxit  CaO"
+   ]
+  ],
+  "seo": "Canxi cháy trong oxi tạo canxi oxit, với ngọn lửa đỏ cam: 2Ca + O₂ → 2CaO."
+ },
+ "facts": [
+  [
+   "XƯƠNG VÀ RĂNG",
+   "chứa phần lớn lượng canxi của cơ thể"
+  ],
+  [
+   "ĐÁ VÔI",
+   "đá vôi, đá phấn và đá cẩm thạch chủ yếu chứa CaCO₃"
+  ],
+  [
+   "CƠ THỂ",
+   "ion Ca²⁺ tham gia co cơ, dẫn truyền thần kinh và đông máu"
+  ]
+ ],
+ "next": {
+  "name_vi": "Scandi",
+  "symbol": "Sc",
+  "name_en": "Scandium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Latin word calx, meaning lime."
+  },
+  "captions": {
+   "atom": "20 protons, 20 neutrons, 20 electrons",
+   "table": "An alkaline earth metal in group 2 and period 4",
+   "compound": "Calcium combines with oxygen to form calcium oxide, CaO",
+   "reaction": "Calcium burns in oxygen to form calcium oxide"
+  },
+  "compound": {
+   "top": "ELECTRON TRANSFER",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bond"
+    ],
+    [
+     "TRANSFER",
+     "blue",
+     "Ca gives 2e to O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ orange-red flame",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "calcium  Ca"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "calcium oxide  CaO"
+    ]
+   ],
+   "seo": "Calcium burns in oxygen to form calcium oxide, producing an orange-red flame: 2Ca + O₂ → 2CaO."
+  },
+  "facts": [
+   [
+    "BONES AND TEETH",
+    "contain most of the body's calcium"
+   ],
+   [
+    "LIMESTONE",
+    "limestone, chalk, and marble are mainly calcium carbonate, CaCO₃"
+   ],
+   [
+    "BODY",
+    "Ca²⁺ ions help with muscle contraction, nerve signaling, and blood clotting"
+   ]
+  ]
+ }
+}

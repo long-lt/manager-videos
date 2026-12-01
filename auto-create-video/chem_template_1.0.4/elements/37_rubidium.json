@@ -1,0 +1,206 @@
+{
+  "z": 37,
+  "symbol": "Rb",
+  "name_vi": "Rubidi",
+  "name_en": "Rubidium",
+  "mass": "85.4678",
+  "neutrons": 48,
+  "shells": [
+    2,
+    8,
+    18,
+    8,
+    1
+  ],
+  "group": 1,
+  "period": 5,
+  "type_vi": "kim loại kiềm, rắn",
+  "type_en": "alkali metal, solid",
+  "intro": {
+    "formula": [
+      [
+        "rubidus",
+        "pink"
+      ]
+    ],
+    "caption": "Tên lấy từ “rubidus” trong tiếng La-tinh, nghĩa là đỏ sẫm"
+  },
+  "captions": {
+    "atom": "37 proton, 48 nơtron, 37 electron",
+    "table": "Nhóm 1, kim loại kiềm có 1 electron lớp ngoài cùng",
+    "compound": "Rubidi clorua RbCl là hợp chất ion",
+    "reaction": "Rubidi phản ứng rất mạnh với nước, giải phóng khí hiđro"
+  },
+  "compound": {
+    "kind": "ionic",
+    "mol": "RbCl",
+    "big": "RbCl",
+    "top": "RUBIDI CLORUA",
+    "formula": [
+      [
+        "Rb",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "Cl",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "RbCl",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "liên kết ion"
+      ],
+      [
+        "TRAO ĐỔI",
+        "blue",
+        "Rb nhường 1 electron, Cl nhận 1 electron"
+      ],
+      [
+        "TRẠNG THÁI",
+        "purple",
+        "tinh thể rắn màu trắng"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        2,
+        "atom:Rb"
+      ],
+      [
+        2,
+        "H2O"
+      ]
+    ],
+    "products": [
+      [
+        2,
+        "RbOH"
+      ],
+      [
+        1,
+        "H2"
+      ]
+    ],
+    "note": "+ phản ứng rất mãnh liệt, giải phóng H₂",
+    "rows": [
+      [
+        "KIM LOẠI",
+        "pink",
+        "rubidi  Rb"
+      ],
+      [
+        "NƯỚC",
+        "orange",
+        "H₂O"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "rubidi hiđroxit + hiđro"
+      ]
+    ],
+    "seo": "Rubidi phản ứng rất mãnh liệt với nước, tạo rubidi hiđroxit và khí hiđro: 2Rb + 2H₂O → 2RbOH + H₂."
+  },
+  "facts": [
+    [
+      "KIM LOẠI KIỀM",
+      "mềm, rất dễ phản ứng với nước và không khí"
+    ],
+    [
+      "MÀU NGỌN LỬA",
+      "muối rubidi có thể tạo màu đỏ tím"
+    ],
+    [
+      "ỨNG DỤNG",
+      "được dùng trong một số chuẩn tần số và nghiên cứu nguyên tử"
+    ]
+  ],
+  "next": {
+    "name_vi": "Stronti",
+    "symbol": "Sr",
+    "name_en": "Strontium"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named from the Latin word “rubidus”, meaning deepest red"
+    },
+    "captions": {
+      "atom": "37 protons, 48 neutrons, 37 electrons",
+      "table": "Group 1, an alkali metal with 1 outer-shell electron",
+      "compound": "Rubidium chloride RbCl is an ionic compound",
+      "reaction": "Rubidium reacts very vigorously with water, releasing hydrogen gas"
+    },
+    "compound": {
+      "top": "RUBIDIUM CHLORIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "ionic bond"
+        ],
+        [
+          "TRANSFER",
+          "blue",
+          "Rb gives 1 electron; Cl receives 1 electron"
+        ],
+        [
+          "STATE",
+          "purple",
+          "white crystalline solid"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ reacts very vigorously, releasing H₂",
+      "rows": [
+        [
+          "METAL",
+          "pink",
+          "rubidium  Rb"
+        ],
+        [
+          "WATER",
+          "orange",
+          "H₂O"
+        ],
+        [
+          "PRODUCTS",
+          "blue",
+          "rubidium hydroxide + hydrogen"
+        ]
+      ],
+      "seo": "Rubidium reacts very vigorously with water to form rubidium hydroxide and hydrogen gas: 2Rb + 2H₂O → 2RbOH + H₂."
+    },
+    "facts": [
+      [
+        "ALKALI METAL",
+        "soft and highly reactive with water and air"
+      ],
+      [
+        "FLAME COLOR",
+        "rubidium salts can produce a red-violet flame"
+      ],
+      [
+        "USES",
+        "used in some frequency standards and atomic research"
+      ]
+    ]
+  }
+}

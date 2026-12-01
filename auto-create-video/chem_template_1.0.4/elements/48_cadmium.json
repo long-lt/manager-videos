@@ -1,0 +1,210 @@
+{
+ "z": 48,
+ "symbol": "Cd",
+ "name_vi": "Cadmi",
+ "name_en": "Cadmium",
+ "mass": "112.414",
+ "neutrons": 66,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  2
+ ],
+ "group": 12,
+ "period": 5,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "cadmia",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ “cadmia”, tên cổ của quặng chứa kẽm"
+ },
+ "captions": {
+  "atom": "48 proton, 66 nơtron, 48 electron",
+  "table": "Đứng đầu nhóm 12, chu kỳ 5",
+  "compound": "Cadmi cháy trong oxi tạo cadmi oxit CdO",
+  "reaction": "Cadmi và nhiều hợp chất của nó độc"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "CdO",
+  "big": "CdO",
+  "top": "CADMI OXIT",
+  "formula": [
+   [
+    "2Cd",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2CdO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng tinh thể oxit"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "1 Cd : 1 O"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "cadmi oxit độc"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Cd"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "CdO"
+   ]
+  ],
+  "note": "+ tạo cadmi oxit; hợp chất cadmi cần kiểm soát an toàn",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "cadmi  Cd"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "cadmi oxit  CdO"
+   ]
+  ],
+  "seo": "Cadmi phản ứng với oxi khi đun nóng, tạo cadmi oxit CdO: 2Cd + O₂ → 2CdO."
+ },
+ "facts": [
+  [
+   "ĐỘC TÍNH",
+   "cadmi độc, có thể gây hại thận và xương"
+  ],
+  [
+   "PIN Ni-Cd",
+   "từng được dùng rộng rãi trong pin sạc niken–cadmi"
+  ],
+  [
+   "MÀU SẮC",
+   "một số hợp chất cadmi tạo sắc tố vàng và đỏ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Indi",
+  "symbol": "In",
+  "name_en": "Indium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from “cadmia”, an old name for zinc-containing ore"
+  },
+  "captions": {
+   "atom": "48 protons, 66 neutrons, 48 electrons",
+   "table": "Top of group 12, period 5",
+   "compound": "Cadmium burns in oxygen to form cadmium oxide CdO",
+   "reaction": "Cadmium and many of its compounds are toxic"
+  },
+  "compound": {
+   "top": "CADMIUM OXIDE",
+   "rows": [
+    [
+     "BONDING",
+     "pink",
+     "oxide crystal lattice"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "1 Cd : 1 O"
+    ],
+    [
+     "CAUTION",
+     "purple",
+     "cadmium oxide is toxic"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms cadmium oxide; cadmium compounds require careful handling",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "cadmium  Cd"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "cadmium oxide  CdO"
+    ]
+   ],
+   "seo": "Cadmium reacts with oxygen when heated, forming cadmium oxide CdO: 2Cd + O₂ → 2CdO."
+  },
+  "facts": [
+   [
+    "TOXICITY",
+    "cadmium is toxic and can damage the kidneys and bones"
+   ],
+   [
+    "Ni-Cd BATTERIES",
+    "once widely used in rechargeable nickel-cadmium batteries"
+   ],
+   [
+    "PIGMENTS",
+    "some cadmium compounds produce yellow and red pigments"
+   ]
+  ]
+ }
+}

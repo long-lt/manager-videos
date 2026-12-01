@@ -1,0 +1,208 @@
+{
+ "z": 13,
+ "symbol": "Al",
+ "name_vi": "Nhôm",
+ "name_en": "Aluminium",
+ "mass": "26.982",
+ "neutrons": 14,
+ "shells": [
+  2,
+  8,
+  3
+ ],
+ "group": 13,
+ "period": 3,
+ "type_vi": "kim loại, rắn",
+ "type_en": "metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "alumen",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "-ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ tiếng Latin alumen, nghĩa là phèn."
+ },
+ "captions": {
+  "atom": "13 proton, 14 nơtron, 13 electron",
+  "table": "Kim loại thuộc nhóm 13",
+  "compound": "Nhôm kết hợp với oxi tạo nhôm oxit Al₂O₃",
+  "reaction": "Nhôm cháy trong oxi, tạo lớp nhôm oxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Al2O3",
+  "big": "Al₂O₃",
+  "top": "HỢP CHẤT NHÔM OXIT",
+  "formula": [
+   [
+    "4Al",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Al₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng tinh thể có tính ion mạnh"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "2 Al : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn rất bền"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Al"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Al2O3"
+   ]
+  ],
+  "note": "+ tạo lớp oxit bền",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "nhôm  Al"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "nhôm oxit  Al₂O₃"
+   ]
+  ],
+  "seo": "Nhôm phản ứng với oxi tạo nhôm oxit Al₂O₃; lớp oxit mỏng trên bề mặt giúp bảo vệ kim loại: 4Al + 3O₂ → 2Al₂O₃."
+ },
+ "facts": [
+  [
+   "VỎ TRÁI ĐẤT",
+   "chiếm khoảng 8,1% khối lượng, là kim loại phong phú nhất"
+  ],
+  [
+   "LỚP BẢO VỆ",
+   "màng Al₂O₃ mỏng hạn chế nhôm bị ăn mòn"
+  ],
+  [
+   "TÁI CHẾ",
+   "có thể tái chế nhiều lần với mức tiêu hao năng lượng thấp hơn sản xuất nhôm mới"
+  ]
+ ],
+ "next": {
+  "name_vi": "Silic",
+  "symbol": "Si",
+  "name_en": "Silicon"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Latin word alumen, meaning alum."
+  },
+  "captions": {
+   "atom": "13 protons, 14 neutrons, 13 electrons",
+   "table": "A metal in group 13",
+   "compound": "Aluminium combines with oxygen to form aluminium oxide, Al₂O₃",
+   "reaction": "Aluminium burns in oxygen, forming aluminium oxide"
+  },
+  "compound": {
+   "top": "ALUMINIUM OXIDE",
+   "rows": [
+    [
+     "BONDING",
+     "pink",
+     "a crystal with strong ionic character"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Al : 3 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "very stable solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms a stable oxide layer",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "aluminium  Al"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "aluminium oxide  Al₂O₃"
+    ]
+   ],
+   "seo": "Aluminium reacts with oxygen to form Al₂O₃; a thin oxide layer helps protect the metal: 4Al + 3O₂ → 2Al₂O₃."
+  },
+  "facts": [
+   [
+    "EARTH'S CRUST",
+    "about 8.1% by mass; the most abundant metal in the crust"
+   ],
+   [
+    "PROTECTIVE LAYER",
+    "a thin Al₂O₃ film helps prevent corrosion"
+   ],
+   [
+    "RECYCLING",
+    "can be recycled repeatedly using much less energy than primary production"
+   ]
+  ]
+ }
+}

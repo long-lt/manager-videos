@@ -1,0 +1,201 @@
+{
+ "z": 26,
+ "symbol": "Fe",
+ "name_vi": "Sắt",
+ "name_en": "Iron",
+ "mass": "55.845",
+ "neutrons": 30,
+ "shells": [
+  2,
+  8,
+  14,
+  2
+ ],
+ "group": 8,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "ferrum",
+    "pink"
+   ]
+  ],
+  "caption": "Kí hiệu Fe bắt nguồn từ tên Latin ferrum, nghĩa là sắt."
+ },
+ "captions": {
+  "atom": "26 proton, 30 nơtron, 26 electron",
+  "table": "Kim loại chuyển tiếp thuộc nhóm 8",
+  "compound": "Fe₂O₃ là sắt(III) oxit, thường có màu nâu đỏ",
+  "reaction": "Sắt phản ứng với oxi khi đốt nóng, tạo sắt(III) oxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Fe2O3",
+  "big": "Fe₂O₃",
+  "top": "SẮT(III) OXIT",
+  "formula": [
+   [
+    "4Fe",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Fe₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng tinh thể oxit"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "2 Fe : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu nâu đỏ"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Fe"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Fe2O3"
+   ]
+  ],
+  "note": "+ tạo oxit sắt màu nâu đỏ",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "sắt  Fe"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "sắt(III) oxit  Fe₂O₃"
+   ]
+  ],
+  "seo": "Sắt bị oxi hóa khi đun nóng trong oxi, tạo sắt(III) oxit Fe₂O₃: 4Fe + 3O₂ → 2Fe₂O₃."
+ },
+ "facts": [
+  [
+   "HEMOGLOBIN",
+   "sắt trong hemoglobin giúp vận chuyển oxy trong máu"
+  ],
+  [
+   "THÉP",
+   "sắt là thành phần chính để sản xuất thép"
+  ],
+  [
+   "TỪ TÍNH",
+   "sắt ở dạng α có tính sắt từ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Coban",
+  "symbol": "Co",
+  "name_en": "Cobalt"
+ },
+ "en": {
+  "intro": {
+   "caption": "The symbol Fe comes from the Latin name ferrum, meaning iron."
+  },
+  "captions": {
+   "atom": "26 protons, 30 neutrons, 26 electrons",
+   "table": "A transition metal in group 8",
+   "compound": "Fe₂O₃ is iron(III) oxide, commonly reddish-brown",
+   "reaction": "Iron reacts with oxygen when heated to form iron(III) oxide"
+  },
+  "compound": {
+   "top": "IRON(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "crystalline oxide lattice"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Fe : 3 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "reddish-brown solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms reddish-brown iron oxide",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "iron  Fe"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "iron(III) oxide  Fe₂O₃"
+    ]
+   ],
+   "seo": "When heated in oxygen, iron is oxidized to form iron(III) oxide Fe₂O₃: 4Fe + 3O₂ → 2Fe₂O₃."
+  },
+  "facts": [
+   [
+    "HEMOGLOBIN",
+    "iron in hemoglobin helps transport oxygen in blood"
+   ],
+   [
+    "STEEL",
+    "iron is the main ingredient used to make steel"
+   ],
+   [
+    "MAGNETISM",
+    "α-iron is ferromagnetic"
+   ]
+  ]
+ }
+}

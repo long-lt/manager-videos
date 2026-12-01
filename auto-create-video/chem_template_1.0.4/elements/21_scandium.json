@@ -1,0 +1,201 @@
+{
+ "z": 21,
+ "symbol": "Sc",
+ "name_vi": "Scandi",
+ "name_en": "Scandium",
+ "mass": "44.956",
+ "neutrons": 24,
+ "shells": [
+  2,
+  8,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Scandia",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ Scandia, tên Latin của vùng Scandinavia."
+ },
+ "captions": {
+  "atom": "21 proton, 24 nơtron, 21 electron",
+  "table": "Nguyên tố đầu tiên của dãy kim loại chuyển tiếp, nhóm 3",
+  "compound": "Sc nhường 3 electron, O nhận 2 electron trong oxit Sc₂O₃",
+  "reaction": "Scandi phản ứng với oxi khi đun nóng, tạo lớp oxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Sc2O3",
+  "big": "Sc₂O₃",
+  "top": "OXIT SCANDI",
+  "formula": [
+   [
+    "4Sc",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Sc₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng oxit có tính ion mạnh"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "2 Sc : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Sc"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Sc2O3"
+   ]
+  ],
+  "note": "+ tạo lớp oxit bền",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "scandi  Sc"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "scandi oxit  Sc₂O₃"
+   ]
+  ],
+  "seo": "Scandi phản ứng với oxi khi đun nóng, tạo scandi oxit Sc₂O₃: 4Sc + 3O₂ → 2Sc₂O₃."
+ },
+ "facts": [
+  [
+   "HỢP KIM",
+   "dùng trong hợp kim nhôm nhẹ, bền"
+  ],
+  [
+   "ĐÈN CHIẾU SÁNG",
+   "một số đèn halogen kim loại dùng hợp chất scandi"
+  ],
+  [
+   "ĐỘ PHỔ BIẾN",
+   "kim loại chuyển tiếp tương đối hiếm trong vỏ Trái Đất"
+  ]
+ ],
+ "next": {
+  "name_vi": "Titan",
+  "symbol": "Ti",
+  "name_en": "Titanium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Scandia, the Latin name for Scandinavia."
+  },
+  "captions": {
+   "atom": "21 protons, 24 neutrons, 21 electrons",
+   "table": "The first element of the transition-metal series, group 3",
+   "compound": "Sc donates 3 electrons and O accepts 2 in Sc₂O₃",
+   "reaction": "Scandium reacts with oxygen when heated, forming an oxide layer"
+  },
+  "compound": {
+   "top": "SCANDIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "oxide lattice with strong ionic character"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Sc : 3 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms a stable oxide layer",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "scandium  Sc"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "scandium oxide  Sc₂O₃"
+    ]
+   ],
+   "seo": "When heated, scandium reacts with oxygen to form scandium oxide Sc₂O₃: 4Sc + 3O₂ → 2Sc₂O₃."
+  },
+  "facts": [
+   [
+    "ALLOYS",
+    "used in lightweight, strong aluminium alloys"
+   ],
+   [
+    "LIGHTING",
+    "some metal-halide lamps use scandium compounds"
+   ],
+   [
+    "ABUNDANCE",
+    "a relatively rare transition metal in Earth’s crust"
+   ]
+  ]
+ }
+}

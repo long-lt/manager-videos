@@ -1,0 +1,203 @@
+{
+ "z": 79,
+ "symbol": "Au",
+ "name_vi": "Vàng",
+ "name_en": "Gold",
+ "mass": "196.966569",
+ "neutrons": 118,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  1
+ ],
+ "group": 11,
+ "period": 6,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "aurum",
+    "pink"
+   ]
+  ],
+  "caption": "Kí hiệu Au bắt nguồn từ tên Latin “aurum”."
+ },
+ "captions": {
+  "atom": "79 proton, 118 nơtron, 79 electron",
+  "table": "thuộc nhóm 11, chu kỳ 6",
+  "compound": "tạo hợp chất vàng(iii) clorua",
+  "reaction": "+ vàng phản ứng với clo trong điều kiện thích hợp tạo vàng(III) clorua."
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "AuCl3",
+  "big": "AuCl₃",
+  "top": "VÀNG(III) CLORUA",
+  "formula": [
+   [
+    "2Au",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3Cl₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2AuCl₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết phân cực trong hợp chất vàng(III)"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Au : 3 Cl"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu đỏ nâu"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Au"
+   ],
+   [
+    3,
+    "Cl2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "AuCl3"
+   ]
+  ],
+  "note": "+ vàng phản ứng với clo trong điều kiện thích hợp tạo vàng(III) clorua.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "vàng  Au"
+   ],
+   [
+    "CLO",
+    "orange",
+    "Cl₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "vàng(iii) clorua  AuCl₃"
+   ]
+  ],
+  "seo": "+ vàng phản ứng với clo trong điều kiện thích hợp tạo vàng(III) clorua. Phương trình minh họa: 2Au + 3Cl₂ → 2AuCl₃."
+ },
+ "facts": [
+  [
+   "ÍT PHẢN ỨNG",
+   "vàng ít bị oxi hóa trong không khí và không gỉ như sắt"
+  ],
+  [
+   "ĐIỆN TỬ",
+   "được dùng ở tiếp điểm điện tử nhờ khả năng dẫn điện và chống ăn mòn"
+  ],
+  [
+   "LỊCH SỬ",
+   "vàng được dùng làm tiền tệ và trang sức qua hàng nghìn năm"
+  ]
+ ],
+ "next": {
+  "name_vi": "Thủy ngân",
+  "symbol": "Hg",
+  "name_en": "Mercury"
+ },
+ "en": {
+  "intro": {
+   "caption": "The symbol Au comes from the Latin name “aurum”."
+  },
+  "captions": {
+   "atom": "79 protons, 118 neutrons, 79 electrons",
+   "table": "group 11, period 6",
+   "compound": "forms vàng(iii) clorua",
+   "reaction": "+ gold reacts with chlorine under suitable conditions to form gold(III) chloride."
+  },
+  "compound": {
+   "top": "GOLD(III) CHLORIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "polar bonding in gold(III) compound"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Au : 3 Cl ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "reddish-brown solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ gold reacts with chlorine under suitable conditions to form gold(III) chloride.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "gold  Au"
+    ],
+    [
+     "CHLORINE",
+     "orange",
+     "Cl₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Gold compound  AuCl₃"
+    ]
+   ],
+   "seo": "+ gold reacts with chlorine under suitable conditions to form gold(III) chloride. Illustrative equation: 2Au + 3Cl₂ → 2AuCl₃."
+  },
+  "facts": [
+   [
+    "LOW REACTIVITY",
+    "gold resists oxidation in air and does not rust like iron"
+   ],
+   [
+    "ELECTRONICS",
+    "used in electronic contacts for conductivity and corrosion resistance"
+   ],
+   [
+    "HISTORY",
+    "gold has been used for currency and jewelry for thousands of years"
+   ]
+  ]
+ }
+}

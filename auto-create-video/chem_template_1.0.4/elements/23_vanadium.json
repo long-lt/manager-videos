@@ -1,0 +1,201 @@
+{
+ "z": 23,
+ "symbol": "V",
+ "name_vi": "Vanadi",
+ "name_en": "Vanadium",
+ "mass": "50.942",
+ "neutrons": 28,
+ "shells": [
+  2,
+  8,
+  11,
+  2
+ ],
+ "group": 5,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Vanadis",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ Vanadis, một tên gọi của nữ thần Freyja trong thần thoại Bắc Âu."
+ },
+ "captions": {
+  "atom": "23 proton, 28 nơtron, 23 electron",
+  "table": "Kim loại chuyển tiếp thuộc nhóm 5",
+  "compound": "V₂O₅ là oxit vanadi(V), có vanadi ở số oxi hóa +5",
+  "reaction": "Vanadi bị oxi hóa khi đun nóng, tạo vanadi(V) oxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "V2O5",
+  "big": "V₂O₅",
+  "top": "VANADI(V) OXIT",
+  "formula": [
+   [
+    "4V",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "5O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2V₂O₅",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "SỐ OXI HÓA",
+    "pink",
+    "vanadi có số oxi hóa +5"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "2 V : 5 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn vàng cam"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:V"
+   ],
+   [
+    5,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "V2O5"
+   ]
+  ],
+  "note": "+ tạo vanadi(V) oxit",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "vanadi  V"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "vanadi(V) oxit  V₂O₅"
+   ]
+  ],
+  "seo": "Vanadi phản ứng với oxi khi đun nóng tạo vanadi(V) oxit V₂O₅: 4V + 5O₂ → 2V₂O₅. V₂O₅ còn được dùng làm chất xúc tác trong sản xuất axit sulfuric."
+ },
+ "facts": [
+  [
+   "THÉP",
+   "thêm vanadi giúp tăng độ bền của một số loại thép"
+  ],
+  [
+   "CHẤT XÚC TÁC",
+   "V₂O₅ xúc tác trong quy trình sản xuất axit sulfuric"
+  ],
+  [
+   "PIN",
+   "hệ pin dòng oxi hóa-khử vanadi dùng để lưu trữ năng lượng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Crom",
+  "symbol": "Cr",
+  "name_en": "Chromium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Vanadis, another name for the Norse goddess Freyja."
+  },
+  "captions": {
+   "atom": "23 protons, 28 neutrons, 23 electrons",
+   "table": "A transition metal in group 5",
+   "compound": "V₂O₅ is vanadium(V) oxide, with vanadium in the +5 oxidation state",
+   "reaction": "Vanadium is oxidized when heated, forming vanadium(V) oxide"
+  },
+  "compound": {
+   "top": "VANADIUM(V) OXIDE",
+   "rows": [
+    [
+     "OXIDATION STATE",
+     "pink",
+     "vanadium is in the +5 oxidation state"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 V : 5 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "yellow-orange solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms vanadium(V) oxide",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "vanadium  V"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "vanadium(V) oxide  V₂O₅"
+    ]
+   ],
+   "seo": "When heated, vanadium reacts with oxygen to form vanadium(V) oxide V₂O₅: 4V + 5O₂ → 2V₂O₅. V₂O₅ is also used as a catalyst in sulfuric acid production."
+  },
+  "facts": [
+   [
+    "STEEL",
+    "vanadium strengthens certain types of steel"
+   ],
+   [
+    "CATALYST",
+    "V₂O₅ is a catalyst in sulfuric acid production"
+   ],
+   [
+    "BATTERIES",
+    "vanadium redox-flow systems can store energy"
+   ]
+  ]
+ }
+}

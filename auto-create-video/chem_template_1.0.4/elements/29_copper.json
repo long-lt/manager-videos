@@ -1,0 +1,201 @@
+{
+ "z": 29,
+ "symbol": "Cu",
+ "name_vi": "Đồng",
+ "name_en": "Copper",
+ "mass": "63.546",
+ "neutrons": 34,
+ "shells": [
+  2,
+  8,
+  18,
+  1
+ ],
+ "group": 11,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "cuprum",
+    "pink"
+   ]
+  ],
+  "caption": "Kí hiệu Cu bắt nguồn từ tên Latin cuprum, có liên hệ với tên đảo Cyprus."
+ },
+ "captions": {
+  "atom": "29 proton, 34 nơtron, 29 electron",
+  "table": "Kim loại nhóm 11, còn gọi là kim loại tiền đúc",
+  "compound": "CuO là đồng(II) oxit, có màu đen",
+  "reaction": "Đồng phản ứng với oxi khi đun nóng, tạo đồng(II) oxit"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "CuO",
+  "big": "CuO",
+  "top": "ĐỒNG(II) OXIT",
+  "formula": [
+   [
+    "2Cu",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2CuO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng tinh thể oxit"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "1 Cu : 1 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Cu"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "CuO"
+   ]
+  ],
+  "note": "+ bề mặt đồng chuyển thành lớp oxit đen",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "đồng  Cu"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "đồng(II) oxit  CuO"
+   ]
+  ],
+  "seo": "Khi đun nóng, đồng phản ứng với oxi tạo đồng(II) oxit màu đen CuO: 2Cu + O₂ → 2CuO."
+ },
+ "facts": [
+  [
+   "DẪN ĐIỆN",
+   "đồng dẫn điện rất tốt, thường dùng làm dây điện"
+  ],
+  [
+   "HỢP KIM",
+   "đồng và kẽm tạo thành đồng thau"
+  ],
+  [
+   "MÀU SẮC",
+   "đồng mới có màu đỏ cam đặc trưng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Kẽm",
+  "symbol": "Zn",
+  "name_en": "Zinc"
+ },
+ "en": {
+  "intro": {
+   "caption": "The symbol Cu comes from the Latin name cuprum, which is linked to the island name Cyprus."
+  },
+  "captions": {
+   "atom": "29 protons, 34 neutrons, 29 electrons",
+   "table": "A group 11 metal, also called a coinage metal",
+   "compound": "CuO is copper(II) oxide, which is black",
+   "reaction": "Copper reacts with oxygen when heated to form copper(II) oxide"
+  },
+  "compound": {
+   "top": "COPPER(II) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "crystalline oxide lattice"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Cu : 1 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "black solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ the copper surface becomes coated with black oxide",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "copper  Cu"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "copper(II) oxide  CuO"
+    ]
+   ],
+   "seo": "When heated, copper reacts with oxygen to form black copper(II) oxide CuO: 2Cu + O₂ → 2CuO."
+  },
+  "facts": [
+   [
+    "ELECTRICAL CONDUCTIVITY",
+    "copper is an excellent electrical conductor, widely used in wires"
+   ],
+   [
+    "ALLOYS",
+    "copper and zinc form brass"
+   ],
+   [
+    "COLOR",
+    "fresh copper has a distinctive reddish-orange color"
+   ]
+  ]
+ }
+}

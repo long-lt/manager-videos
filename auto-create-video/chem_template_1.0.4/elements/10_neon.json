@@ -1,0 +1,196 @@
+{
+ "z": 10,
+ "symbol": "Ne",
+ "name_vi": "Neon",
+ "name_en": "Neon",
+ "mass": "20.180",
+ "neutrons": 10,
+ "shells": [
+  2,
+  8
+ ],
+ "group": 18,
+ "period": 2,
+ "type_vi": "khí hiếm",
+ "type_en": "noble gas",
+ "intro": {
+  "formula": [
+   [
+    "neos",
+    "pink"
+   ]
+  ],
+  "caption": "Gốc Hy Lạp “neos”: mới"
+ },
+ "captions": {
+  "atom": "10 proton, 10 nơtron, 10 electron",
+  "table": "Khí hiếm thứ hai của bảng",
+  "compound": "Vỏ đã đầy nên Ne không bắt cặp",
+  "reaction": "Ne không phản ứng với oxi"
+ },
+ "compound": {
+  "kind": "none",
+  "big": "TRƠ",
+  "top": "VỎ ĐÃ ĐẦY ELECTRON",
+  "formula": [
+   [
+    "Ne",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "Ne",
+    "pink"
+   ],
+   [
+    " ≠ ",
+    "dim"
+   ],
+   [
+    "Ne₂",
+    "dim"
+   ]
+  ],
+  "rows": [
+   [
+    "LỚP VỎ",
+    "yellow",
+    "đã đủ 8 electron"
+   ],
+   [
+    "LIÊN KẾT",
+    "blue",
+    "không tạo liên kết"
+   ],
+   [
+    "DẠNG TỒN TẠI",
+    "purple",
+    "đơn nguyên tử"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [
+   [
+    1,
+    "atom:Ne"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [],
+  "note": "",
+  "result": "KHÔNG PHẢN ỨNG",
+  "rows": [
+   [
+    "CHẤT 1",
+    "pink",
+    "neon  Ne"
+   ],
+   [
+    "CHẤT 2",
+    "orange",
+    "oxi  O₂"
+   ],
+   [
+    "KẾT QUẢ",
+    "blue",
+    "không phản ứng"
+   ]
+  ],
+  "seo": "Neon là khí hiếm, không phản ứng với oxi."
+ },
+ "facts": [
+  [
+   "ĐÈN NEON",
+   "phát sáng màu đỏ cam"
+  ],
+  [
+   "KHÍ HIẾM",
+   "rất ít trong không khí"
+  ],
+  [
+   "TÍNH CHẤT",
+   "hầu như không phản ứng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Natri",
+  "symbol": "Na",
+  "name_en": "Sodium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Greek “neos”: new"
+  },
+  "captions": {
+   "atom": "10 protons, 10 neutrons, 10 electrons",
+   "table": "Second noble gas in the table",
+   "compound": "Full shell, so Ne doesn't pair up",
+   "reaction": "Ne doesn't react with oxygen"
+  },
+  "compound": {
+   "top": "FULL ELECTRON SHELL",
+   "rows": [
+    [
+     "SHELL",
+     "yellow",
+     "full, 8 electrons"
+    ],
+    [
+     "BOND",
+     "blue",
+     "forms no bonds"
+    ],
+    [
+     "FORM",
+     "purple",
+     "single atoms"
+    ]
+   ],
+   "big": "INERT"
+  },
+  "reaction": {
+   "note": "",
+   "rows": [
+    [
+     "SUBSTANCE 1",
+     "pink",
+     "neon  Ne"
+    ],
+    [
+     "SUBSTANCE 2",
+     "orange",
+     "oxygen  O₂"
+    ],
+    [
+     "RESULT",
+     "blue",
+     "no reaction"
+    ]
+   ],
+   "seo": "Neon is a noble gas and does not react with oxygen.",
+   "result": "NO REACTION"
+  },
+  "facts": [
+   [
+    "NEON LIGHT",
+    "glows red-orange"
+   ],
+   [
+    "NOBLE GAS",
+    "very rare in air"
+   ],
+   [
+    "PROPERTY",
+    "almost never reacts"
+   ]
+  ]
+ }
+}

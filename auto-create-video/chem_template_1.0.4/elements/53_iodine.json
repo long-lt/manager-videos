@@ -1,0 +1,202 @@
+{
+ "z": 53,
+ "symbol": "I",
+ "name_vi": "Iốt",
+ "name_en": "Iodine",
+ "mass": "126.90447",
+ "neutrons": 74,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  7
+ ],
+ "group": 17,
+ "period": 5,
+ "type_vi": "phi kim, halogen, rắn",
+ "type_en": "nonmetal, halogen, solid",
+ "intro": {
+  "formula": [
+   [
+    "iodes",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “ioeides”, nghĩa là màu tím."
+ },
+ "captions": {
+  "atom": "53 proton, 74 nơtron, 53 electron",
+  "table": "thuộc nhóm 17, chu kỳ 5",
+  "compound": "tạo hợp chất hiđro iotua",
+  "reaction": "+ phản ứng thuận nghịch khi đun nóng; HI tan mạnh trong nước."
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "HI",
+  "big": "HI",
+  "top": "HIĐRO IOTUA",
+  "formula": [
+   [
+    "H₂",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "I₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2HI",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết cộng hóa trị phân cực"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 H : 1 I"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "khí HI không màu"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "H2"
+   ],
+   [
+    1,
+    "I2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "HI"
+   ]
+  ],
+  "note": "+ phản ứng thuận nghịch khi đun nóng; HI tan mạnh trong nước.",
+  "rows": [
+   [
+    "HIĐRO",
+    "pink",
+    "H₂"
+   ],
+   [
+    "IOT",
+    "orange",
+    "I₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "hiđro iotua  HI"
+   ]
+  ],
+  "seo": "+ phản ứng thuận nghịch khi đun nóng; HI tan mạnh trong nước. Phương trình minh họa: H₂ + I₂ → 2HI."
+ },
+ "facts": [
+  [
+   "TUYẾN GIÁP",
+   "iod là nguyên tố vi lượng cần thiết để tổng hợp hormone tuyến giáp"
+  ],
+  [
+   "SÁT KHUẨN",
+   "dung dịch iod được dùng trong một số chế phẩm sát khuẩn"
+  ],
+  [
+   "THĂNG HOA",
+   "iod rắn tạo hơi màu tím khi được làm nóng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Xenon",
+  "symbol": "Xe",
+  "name_en": "Xenon"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name derives from Greek “ioeides”, meaning violet-colored."
+  },
+  "captions": {
+   "atom": "53 protons, 74 neutrons, 53 electrons",
+   "table": "group 17, period 5",
+   "compound": "forms hiđro iotua",
+   "reaction": "+ the reaction is reversible on heating; HI dissolves readily in water."
+  },
+  "compound": {
+   "top": "HYDROGEN IODIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "polar covalent bond"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 H : 1 I ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "colorless HI gas"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ the reaction is reversible on heating; HI dissolves readily in water.",
+   "rows": [
+    [
+     "HYDROGEN",
+     "pink",
+     "H₂"
+    ],
+    [
+     "IODINE",
+     "orange",
+     "I₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Iodine compound  HI"
+    ]
+   ],
+   "seo": "+ the reaction is reversible on heating; HI dissolves readily in water. Illustrative equation: H₂ + I₂ → 2HI."
+  },
+  "facts": [
+   [
+    "THYROID",
+    "iodine is an essential trace element for thyroid hormone production"
+   ],
+   [
+    "ANTISEPTIC",
+    "iodine solutions are used in some antiseptic preparations"
+   ],
+   [
+    "SUBLIMATION",
+    "solid iodine forms violet vapor when heated"
+   ]
+  ]
+ }
+}

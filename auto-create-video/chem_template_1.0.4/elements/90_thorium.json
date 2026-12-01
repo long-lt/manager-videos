@@ -1,0 +1,204 @@
+{
+ "z": 90,
+ "symbol": "Th",
+ "name_vi": "Thori",
+ "name_en": "Thorium",
+ "mass": "232.0377",
+ "neutrons": 142,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  10,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Thor",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo Thor, thần sấm trong thần thoại Bắc Âu."
+ },
+ "captions": {
+  "atom": "90 proton, 142 nơtron, 90 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất thori đioxit",
+  "reaction": "+ thori tạo thori đioxit bền khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "ThO2",
+  "big": "ThO₂",
+  "top": "THORI ĐIOXIT",
+  "formula": [
+   [
+    "Th",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "ThO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit rất bền, nhiệt độ nóng chảy cao"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Th : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Th"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "ThO2"
+   ]
+  ],
+  "note": "+ thori tạo thori đioxit bền khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "thori  Th"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "thori đioxit  ThO₂"
+   ]
+  ],
+  "seo": "+ thori tạo thori đioxit bền khi bị oxi hóa. Phương trình minh họa: Th + O₂ → ThO₂."
+ },
+ "facts": [
+  [
+   "NHIÊN LIỆU HẠT NHÂN",
+   "Th-232 có thể chuyển hóa thành U-233 trong chu trình nhiên liệu hạt nhân"
+  ],
+  [
+   "VẬT LIỆU CHỊU NHIỆT",
+   "ThO₂ có nhiệt độ nóng chảy rất cao"
+  ],
+  [
+   "PHÓNG XẠ",
+   "thori tự nhiên chủ yếu là Th-232, đồng vị phóng xạ sống lâu"
+  ]
+ ],
+ "next": {
+  "name_vi": "Protactini",
+  "symbol": "Pa",
+  "name_en": "Protactinium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Thor, the Norse god of thunder."
+  },
+  "captions": {
+   "atom": "90 protons, 142 neutrons, 90 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms thori đioxit",
+   "reaction": "+ thorium forms stable thorium dioxide when oxidized."
+  },
+  "compound": {
+   "top": "THORIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "very stable oxide with a high melting point"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Th : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ thorium forms stable thorium dioxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "thorium  Th"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Thorium compound  ThO₂"
+    ]
+   ],
+   "seo": "+ thorium forms stable thorium dioxide when oxidized. Illustrative equation: Th + O₂ → ThO₂."
+  },
+  "facts": [
+   [
+    "NUCLEAR FUEL",
+    "Th-232 can be converted to U-233 in a nuclear fuel cycle"
+   ],
+   [
+    "REFRACTORY MATERIAL",
+    "ThO₂ has a very high melting point"
+   ],
+   [
+    "RADIOACTIVE",
+    "natural thorium is mainly Th-232, a long-lived radioactive isotope"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "z": 3,
+ "symbol": "Li",
+ "name_vi": "Liti",
+ "name_en": "Lithium",
+ "mass": "6.94",
+ "neutrons": 4,
+ "shells": [
+  2,
+  1
+ ],
+ "group": 1,
+ "period": 2,
+ "type_vi": "kim loại kiềm",
+ "type_en": "alkali metal",
+ "intro": {
+  "formula": [
+   [
+    "lithos",
+    "pink"
+   ]
+  ],
+  "caption": "Gốc Hy Lạp “lithos”: hòn đá"
+ },
+ "captions": {
+  "atom": "3 proton, 4 nơtron, 3 electron",
+  "table": "Kim loại kiềm đầu tiên",
+  "compound": "Li nhường 1 electron cho Cl",
+  "reaction": "Li tác dụng với nước, sinh khí H₂"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "LiCl",
+  "transfer": [
+   0,
+   1
+  ],
+  "big": "LiCl",
+  "top": "CHUYỂN ELECTRON",
+  "formula": [
+   [
+    "Li",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "Cl",
+    "green"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "LiCl",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion"
+   ],
+   [
+    "CHO ĐI",
+    "purple",
+    "Li cho 1 electron"
+   ],
+   [
+    "TẠO RA",
+    "blue",
+    "Li⁺ và Cl⁻ hút nhau"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Li"
+   ],
+   [
+    2,
+    "H2O"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "LiOH"
+   ],
+   [
+    1,
+    "H2"
+   ]
+  ],
+  "note": "+ khí H₂ bay lên",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "liti  Li"
+   ],
+   [
+    "NƯỚC",
+    "blue",
+    "H₂O"
+   ],
+   [
+    "SẢN PHẨM",
+    "purple",
+    "LiOH và khí H₂"
+   ]
+  ],
+  "seo": "Liti tác dụng với nước tạo liti hiđroxit và khí hiđro: 2Li + 2H₂O → 2LiOH + H₂."
+ },
+ "facts": [
+  [
+   "KHỐI LƯỢNG",
+   "kim loại nhẹ nhất"
+  ],
+  [
+   "ĐỘ MỀM",
+   "cắt được bằng dao"
+  ],
+  [
+   "ỨNG DỤNG",
+   "pin liti-ion"
+  ]
+ ],
+ "next": {
+  "name_vi": "Beri",
+  "symbol": "Be",
+  "name_en": "Beryllium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Greek “lithos”: stone"
+  },
+  "captions": {
+   "atom": "3 protons, 4 neutrons, 3 electrons",
+   "table": "First alkali metal",
+   "compound": "Li gives 1 electron to Cl",
+   "reaction": "Li reacts with water, making H₂ gas"
+  },
+  "compound": {
+   "top": "ELECTRON TRANSFER",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bond"
+    ],
+    [
+     "DONATES",
+     "purple",
+     "Li gives 1 electron"
+    ],
+    [
+     "RESULT",
+     "blue",
+     "Li⁺ and Cl⁻ attract"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "H₂ gas bubbles up",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "lithium  Li"
+    ],
+    [
+     "WATER",
+     "blue",
+     "H₂O"
+    ],
+    [
+     "PRODUCT",
+     "purple",
+     "LiOH and H₂ gas"
+    ]
+   ],
+   "seo": "Lithium reacts with water to form lithium hydroxide and hydrogen gas: 2Li + 2H₂O → 2LiOH + H₂."
+  },
+  "facts": [
+   [
+    "MASS",
+    "lightest metal"
+   ],
+   [
+    "SOFTNESS",
+    "cut with a knife"
+   ],
+   [
+    "USE",
+    "lithium-ion batteries"
+   ]
+  ]
+ }
+}

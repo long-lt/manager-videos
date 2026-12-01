@@ -1,0 +1,182 @@
+{
+ "z": 100,
+ "symbol": "Fm",
+ "name_vi": "Fermi",
+ "name_en": "Fermium",
+ "mass": "(257)",
+ "neutrons": 157,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  30,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, chưa xác định",
+ "type_en": "radioactive actinide metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Fermi",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh nhà vật lý Enrico Fermi."
+ },
+ "captions": {
+  "atom": "100 proton, 157 nơtron, 100 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Fm",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Fermi được tạo với lượng rất nhỏ; chưa có dữ liệu phản ứng khối lượng lớn đủ tin cậy để đưa ra phương trình hóa học minh họa.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Fermi được tạo với lượng rất nhỏ; chưa có dữ liệu phản ứng khối lượng lớn đủ tin cậy để đưa ra phương trình hóa học minh họa."
+ },
+ "facts": [
+  [
+   "TỔNG HỢP",
+   "được phát hiện trong mảnh vụn thử nghiệm nhiệt hạch năm 1952"
+  ],
+  [
+   "PHÓNG XẠ",
+   "Fm-257 là đồng vị tham chiếu có chu kỳ bán rã tương đối dài"
+  ],
+  [
+   "NGHIÊN CỨU",
+   "chủ yếu được nghiên cứu bằng kỹ thuật hạt nhân và hóa học vi lượng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Mendelevi",
+  "symbol": "Md",
+  "name_en": "Mendelevium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named in honor of physicist Enrico Fermi."
+  },
+  "captions": {
+   "atom": "100 protons, 157 neutrons, 100 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Fermium is produced in very small quantities; there is not enough reliable bulk-reaction data for an illustrative chemical equation.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Fermium is produced in very small quantities; there is not enough reliable bulk-reaction data for an illustrative chemical equation."
+  },
+  "facts": [
+   [
+    "SYNTHETIC",
+    "discovered in debris from a 1952 thermonuclear test"
+   ],
+   [
+    "RADIOACTIVE",
+    "Fm-257 is a reference isotope with a relatively long half-life"
+   ],
+   [
+    "RESEARCH",
+    "studied mainly through nuclear techniques and microchemistry"
+   ]
+  ]
+ }
+}

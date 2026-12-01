@@ -1,0 +1,204 @@
+{
+ "z": 91,
+ "symbol": "Pa",
+ "name_vi": "Protactini",
+ "name_en": "Protactinium",
+ "mass": "231.03588",
+ "neutrons": 140,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  20,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "proto-actinium",
+    "pink"
+   ]
+  ],
+  "caption": "Tên có nghĩa là “trước actini”, vì phân rã tạo actini."
+ },
+ "captions": {
+  "atom": "91 proton, 140 nơtron, 91 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất protactini penta oxit",
+  "reaction": "+ protactini có thể tạo Pa₂O₅ ở trạng thái oxi hóa +5."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Pa2O5",
+  "big": "Pa₂O₅",
+  "top": "PROTACTINI PENTA OXIT",
+  "formula": [
+   [
+    "4Pa",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "5O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Pa₂O₅",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit của protactini(V)"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Pa : 5 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn; nghiên cứu trong điều kiện kiểm soát"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Pa"
+   ],
+   [
+    5,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Pa2O5"
+   ]
+  ],
+  "note": "+ protactini có thể tạo Pa₂O₅ ở trạng thái oxi hóa +5.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "protactini  Pa"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "protactini penta oxit  Pa₂O₅"
+   ]
+  ],
+  "seo": "+ protactini có thể tạo Pa₂O₅ ở trạng thái oxi hóa +5. Phương trình minh họa: 4Pa + 5O₂ → 2Pa₂O₅."
+ },
+ "facts": [
+  [
+   "PHÓNG XẠ",
+   "Pa-231 có chu kỳ bán rã khoảng 32.000 năm"
+  ],
+  [
+   "ĐỘ HIẾM",
+   "protactini rất hiếm và khó tách khỏi quặng uranium"
+  ],
+  [
+   "NGHIÊN CỨU",
+   "chủ yếu có giá trị trong nghiên cứu hóa học và địa hóa phóng xạ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Urani",
+  "symbol": "U",
+  "name_en": "Uranium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name means “before actinium” because it decays into actinium."
+  },
+  "captions": {
+   "atom": "91 protons, 140 neutrons, 91 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms protactini penta oxit",
+   "reaction": "+ protactinium can form Pa₂O₅ in the +5 oxidation state."
+  },
+  "compound": {
+   "top": "PROTACTINIUM PENTOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "protactinium(V) oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Pa : 5 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid; studied under controlled conditions"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ protactinium can form Pa₂O₅ in the +5 oxidation state.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "protactinium  Pa"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Protactinium compound  Pa₂O₅"
+    ]
+   ],
+   "seo": "+ protactinium can form Pa₂O₅ in the +5 oxidation state. Illustrative equation: 4Pa + 5O₂ → 2Pa₂O₅."
+  },
+  "facts": [
+   [
+    "RADIOACTIVE",
+    "Pa-231 has a half-life of about 32,000 years"
+   ],
+   [
+    "RARE",
+    "protactinium is rare and difficult to separate from uranium ores"
+   ],
+   [
+    "RESEARCH",
+    "primarily used in research in chemistry and radiogeochemistry"
+   ]
+  ]
+ }
+}

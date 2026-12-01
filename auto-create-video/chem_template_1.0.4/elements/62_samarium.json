@@ -1,0 +1,203 @@
+{
+ "z": 62,
+ "symbol": "Sm",
+ "name_vi": "Samari",
+ "name_en": "Samarium",
+ "mass": "150.36",
+ "neutrons": 92,
+ "shells": [
+  2,
+  8,
+  18,
+  24,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "samarskite",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ khoáng vật samarskit, nơi nguyên tố được phát hiện."
+ },
+ "captions": {
+  "atom": "62 proton, 92 nơtron, 62 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất samari oxit",
+  "reaction": "+ samari tạo samari oxit khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Sm2O3",
+  "big": "Sm₂O₃",
+  "top": "SAMARI OXIT",
+  "formula": [
+   [
+    "4Sm",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Sm₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Sm : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng ngà"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Sm"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Sm2O3"
+   ]
+  ],
+  "note": "+ samari tạo samari oxit khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "samari  Sm"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "samari oxit  Sm₂O₃"
+   ]
+  ],
+  "seo": "+ samari tạo samari oxit khi bị oxi hóa. Phương trình minh họa: 4Sm + 3O₂ → 2Sm₂O₃."
+ },
+ "facts": [
+  [
+   "NAM CHÂM",
+   "SmCo₅ và Sm₂Co₁₇ là vật liệu nam châm chịu nhiệt"
+  ],
+  [
+   "HẤP THỤ NƠTRON",
+   "samari có tiết diện bắt nơtron lớn, hữu ích trong một số ứng dụng hạt nhân"
+  ],
+  [
+   "ĐỒNG VỊ",
+   "Sm-149 là chất hấp thụ nơtron quan trọng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Europi",
+  "symbol": "Eu",
+  "name_en": "Europium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the mineral samarskite, in which the element was identified."
+  },
+  "captions": {
+   "atom": "62 protons, 92 neutrons, 62 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms samari oxit",
+   "reaction": "+ samarium forms samarium oxide when oxidized."
+  },
+  "compound": {
+   "top": "SAMARIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Sm : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "off-white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ samarium forms samarium oxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "samarium  Sm"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Samarium compound  Sm₂O₃"
+    ]
+   ],
+   "seo": "+ samarium forms samarium oxide when oxidized. Illustrative equation: 4Sm + 3O₂ → 2Sm₂O₃."
+  },
+  "facts": [
+   [
+    "MAGNETS",
+    "SmCo₅ and Sm₂Co₁₇ are heat-resistant magnet materials"
+   ],
+   [
+    "NEUTRON ABSORPTION",
+    "samarium has a high neutron-capture cross section, useful in some nuclear applications"
+   ],
+   [
+    "ISOTOPES",
+    "Sm-149 is an important neutron absorber"
+   ]
+  ]
+ }
+}

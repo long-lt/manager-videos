@@ -1,0 +1,170 @@
+{
+ "z": 18,
+ "symbol": "Ar",
+ "name_vi": "Argon",
+ "name_en": "Argon",
+ "mass": "39.948",
+ "neutrons": 22,
+ "shells": [
+  2,
+  8,
+  8
+ ],
+ "group": 18,
+ "period": 3,
+ "type_vi": "khí hiếm, khí",
+ "type_en": "noble gas, gas",
+ "intro": {
+  "formula": [
+   [
+    "argos",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ tiếng Hy Lạp argos, nghĩa là lười hoặc không hoạt động."
+ },
+ "captions": {
+  "atom": "18 proton, 22 nơtron, 18 electron",
+  "table": "Khí hiếm thuộc nhóm 18",
+  "compound": "Argon tồn tại dưới dạng nguyên tử đơn lẻ, không tạo phân tử Ar₂",
+  "reaction": "Argon hầu như không phản ứng trong điều kiện thường"
+ },
+ "compound": {
+  "kind": "monoatomic",
+  "mol": "Ar",
+  "big": "Ar",
+  "top": "KHÍ ĐƠN NGUYÊN TỬ",
+  "formula": [
+   [
+    "Ar",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "không tạo liên kết phân tử thông thường"
+   ],
+   [
+    "DÙNG CHUNG",
+    "blue",
+    "0 electron liên kết"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "khí không màu"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "không phản ứng hóa học trong điều kiện thường",
+  "rows": [
+   [
+    "NHÓM",
+    "pink",
+    "khí hiếm, nhóm 18"
+   ],
+   [
+    "TÍNH CHẤT",
+    "orange",
+    "rất trơ về mặt hóa học"
+   ],
+   [
+    "ỨNG DỤNG",
+    "blue",
+    "khí bảo vệ khi hàn"
+   ]
+  ],
+  "seo": "Argon là khí hiếm đơn nguyên tử, gần như không phản ứng trong điều kiện thường; khí này được dùng làm môi trường bảo vệ khi hàn."
+ },
+ "facts": [
+  [
+   "KHÍ QUYỂN",
+   "chiếm khoảng 0,93% thể tích không khí"
+  ],
+  [
+   "HÀN KIM LOẠI",
+   "dùng làm khí bảo vệ, hạn chế kim loại nóng chảy tiếp xúc với không khí"
+  ],
+  [
+   "CHIẾU SÁNG",
+   "được dùng trong một số loại bóng đèn"
+  ]
+ ],
+ "next": {
+  "name_vi": "Kali",
+  "symbol": "K",
+  "name_en": "Potassium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Greek word argos, meaning inactive or lazy."
+  },
+  "captions": {
+   "atom": "18 protons, 22 neutrons, 18 electrons",
+   "table": "A noble gas in group 18",
+   "compound": "Argon exists as individual atoms, not Ar₂ molecules",
+   "reaction": "Argon is almost unreactive under ordinary conditions"
+  },
+  "compound": {
+   "top": "MONATOMIC GAS",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "does not form ordinary molecular bonds"
+    ],
+    [
+     "SHARED",
+     "blue",
+     "0 bonding electrons"
+    ],
+    [
+     "STATE",
+     "purple",
+     "colorless gas"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "no chemical reaction under ordinary conditions",
+   "rows": [
+    [
+     "GROUP",
+     "pink",
+     "noble gas, group 18"
+    ],
+    [
+     "PROPERTY",
+     "orange",
+     "chemically very unreactive"
+    ],
+    [
+     "USE",
+     "blue",
+     "shielding gas for welding"
+    ]
+   ],
+   "seo": "Argon is a monatomic noble gas that is almost unreactive under ordinary conditions; it is used as a shielding gas for welding."
+  },
+  "facts": [
+   [
+    "ATMOSPHERE",
+    "makes up about 0.93% of air by volume"
+   ],
+   [
+    "WELDING",
+    "used as a shielding gas to keep hot metal away from air"
+   ],
+   [
+    "LIGHTING",
+    "used in some types of lamps"
+   ]
+  ]
+ }
+}

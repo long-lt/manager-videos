@@ -1,0 +1,215 @@
+{
+ "z": 56,
+ "symbol": "Ba",
+ "name_vi": "Bari",
+ "name_en": "Barium",
+ "mass": "137.327",
+ "neutrons": 82,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  8,
+  2
+ ],
+ "group": 2,
+ "period": 6,
+ "type_vi": "kim loại kiềm thổ, rắn",
+ "type_en": "alkaline earth metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "barys",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “barys”, nghĩa là nặng."
+ },
+ "captions": {
+  "atom": "56 proton, 82 nơtron, 56 electron",
+  "table": "thuộc nhóm 2, chu kỳ 6",
+  "compound": "tạo hợp chất bari hiđroxit",
+  "reaction": "+ bari phản ứng với nước tạo bari hiđroxit và khí hiđro."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Ba(OH)2",
+  "big": "Ba⁽OH⁾₂",
+  "top": "BARI HIĐROXIT",
+  "formula": [
+   [
+    "Ba",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "2H₂O",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "Ba⁽OH⁾₂",
+    "blue"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "H₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "Ba²⁺ kết hợp với 2 OH⁻"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn trắng; dung dịch có tính kiềm"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Ba"
+   ],
+   [
+    2,
+    "H2O"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "Ba(OH)2"
+   ],
+   [
+    1,
+    "H2"
+   ]
+  ],
+  "note": "+ bari phản ứng với nước tạo bari hiđroxit và khí hiđro.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "bari  Ba"
+   ],
+   [
+    "NƯỚC",
+    "orange",
+    "H₂O"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "bari hiđroxit  Ba⁽OH⁾₂"
+   ]
+  ],
+  "seo": "+ bari phản ứng với nước tạo bari hiđroxit và khí hiđro. Phương trình minh họa: Ba + 2H₂O → Ba⁽OH⁾₂ + H₂."
+ },
+ "facts": [
+  [
+   "CHỤP X-QUANG",
+   "BaSO₄ được dùng làm chất cản quang trong một số khảo sát tiêu hóa"
+  ],
+  [
+   "PHÁO HOA",
+   "một số muối bari tạo màu xanh lục trong pháo hoa"
+  ],
+  [
+   "ĐỘC TÍNH",
+   "nhiều hợp chất bari tan trong nước có độc tính; BaSO₄ ít tan hơn"
+  ]
+ ],
+ "next": {
+  "name_vi": "Lantan",
+  "symbol": "La",
+  "name_en": "Lanthanum"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek “barys”, meaning heavy."
+  },
+  "captions": {
+   "atom": "56 protons, 82 neutrons, 56 electrons",
+   "table": "group 2, period 6",
+   "compound": "forms bari hiđroxit",
+   "reaction": "+ barium reacts with water to form barium hydroxide and hydrogen."
+  },
+  "compound": {
+   "top": "BARIUM HYDROXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bonding"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "Ba²⁺ combines with 2 OH⁻ ions"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid; aqueous solution is alkaline"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ barium reacts with water to form barium hydroxide and hydrogen.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "barium  Ba"
+    ],
+    [
+     "WATER",
+     "orange",
+     "H₂O"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Barium compound  Ba⁽OH⁾₂"
+    ]
+   ],
+   "seo": "+ barium reacts with water to form barium hydroxide and hydrogen. Illustrative equation: Ba + 2H₂O → Ba⁽OH⁾₂ + H₂."
+  },
+  "facts": [
+   [
+    "X-RAY IMAGING",
+    "BaSO₄ is used as a contrast agent in some digestive-tract imaging"
+   ],
+   [
+    "FIREWORKS",
+    "some barium salts produce green colors in fireworks"
+   ],
+   [
+    "TOXICITY",
+    "many water-soluble barium compounds are toxic; BaSO₄ is much less soluble"
+   ]
+  ]
+ }
+}

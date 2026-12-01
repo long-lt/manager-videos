@@ -1,0 +1,203 @@
+{
+ "z": 73,
+ "symbol": "Ta",
+ "name_vi": "Tantali",
+ "name_en": "Tantalum",
+ "mass": "180.94788",
+ "neutrons": 108,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  11,
+  2
+ ],
+ "group": 5,
+ "period": 6,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Tantalus",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gợi đến Tantalus trong thần thoại Hy Lạp."
+ },
+ "captions": {
+  "atom": "73 proton, 108 nơtron, 73 electron",
+  "table": "thuộc nhóm 5, chu kỳ 6",
+  "compound": "tạo hợp chất tantali penta oxit",
+  "reaction": "+ tantali tạo lớp Ta₂O₅ bền trên bề mặt."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Ta2O5",
+  "big": "Ta₂O₅",
+  "top": "TANTALI PENTA OXIT",
+  "formula": [
+   [
+    "4Ta",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "5O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Ta₂O₅",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit bền, có tính điện môi"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Ta : 5 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Ta"
+   ],
+   [
+    5,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Ta2O5"
+   ]
+  ],
+  "note": "+ tantali tạo lớp Ta₂O₅ bền trên bề mặt.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "tantali  Ta"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "tantali penta oxit  Ta₂O₅"
+   ]
+  ],
+  "seo": "+ tantali tạo lớp Ta₂O₅ bền trên bề mặt. Phương trình minh họa: 4Ta + 5O₂ → 2Ta₂O₅."
+ },
+ "facts": [
+  [
+   "TỤ ĐIỆN",
+   "tantali được dùng trong tụ điện nhỏ, ổn định"
+  ],
+  [
+   "Y SINH",
+   "khả năng tương thích sinh học giúp tantali dùng trong một số implant"
+  ],
+  [
+   "CHỊU NHIỆT",
+   "có nhiệt độ nóng chảy rất cao"
+  ]
+ ],
+ "next": {
+  "name_vi": "Vonfram",
+  "symbol": "W",
+  "name_en": "Tungsten"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Tantalus from Greek mythology."
+  },
+  "captions": {
+   "atom": "73 protons, 108 neutrons, 73 electrons",
+   "table": "group 5, period 6",
+   "compound": "forms tantali penta oxit",
+   "reaction": "+ tantalum forms a stable Ta₂O₅ layer on its surface."
+  },
+  "compound": {
+   "top": "TANTALUM PENTOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "stable oxide with dielectric properties"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Ta : 5 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ tantalum forms a stable Ta₂O₅ layer on its surface.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "tantalum  Ta"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Tantalum compound  Ta₂O₅"
+    ]
+   ],
+   "seo": "+ tantalum forms a stable Ta₂O₅ layer on its surface. Illustrative equation: 4Ta + 5O₂ → 2Ta₂O₅."
+  },
+  "facts": [
+   [
+    "CAPACITORS",
+    "tantalum is used in small, stable capacitors"
+   ],
+   [
+    "BIOMEDICAL",
+    "its biocompatibility allows tantalum use in some implants"
+   ],
+   [
+    "HIGH TEMPERATURE",
+    "has a very high melting point"
+   ]
+  ]
+ }
+}

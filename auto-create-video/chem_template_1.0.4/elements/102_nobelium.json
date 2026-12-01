@@ -1,0 +1,182 @@
+{
+ "z": 102,
+ "symbol": "No",
+ "name_vi": "Nobeli",
+ "name_en": "Nobelium",
+ "mass": "(259)",
+ "neutrons": 157,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, chưa xác định",
+ "type_en": "radioactive actinide metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Nobel",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh Alfred Nobel."
+ },
+ "captions": {
+  "atom": "102 proton, 157 nơtron, 102 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "No",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Nobeli chỉ tồn tại ở lượng cực nhỏ và phân rã nhanh; không thể quan sát phản ứng của mẫu kim loại khối.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Nobeli chỉ tồn tại ở lượng cực nhỏ và phân rã nhanh; không thể quan sát phản ứng của mẫu kim loại khối."
+ },
+ "facts": [
+  [
+   "NGƯỜI ĐẶT TÊN",
+   "vinh danh Alfred Nobel, người sáng lập giải Nobel"
+  ],
+  [
+   "PHÓNG XẠ",
+   "No-259 là đồng vị tham chiếu; các đồng vị đều phóng xạ"
+  ],
+  [
+   "HÓA HỌC",
+   "nobeli thường thể hiện hóa học +2 trong các thí nghiệm dung dịch"
+  ]
+ ],
+ "next": {
+  "name_vi": "Lawrenci",
+  "symbol": "Lr",
+  "name_en": "Lawrencium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Alfred Nobel."
+  },
+  "captions": {
+   "atom": "102 protons, 157 neutrons, 102 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Nobelium exists only in minute quantities and decays rapidly; bulk-metal reactions cannot be observed.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Nobelium exists only in minute quantities and decays rapidly; bulk-metal reactions cannot be observed."
+  },
+  "facts": [
+   [
+    "NAMESAKE",
+    "honors Alfred Nobel, founder of the Nobel Prizes"
+   ],
+   [
+    "RADIOACTIVE",
+    "No-259 is a reference nuclide; all isotopes are radioactive"
+   ],
+   [
+    "CHEMISTRY",
+    "nobelium commonly exhibits +2 chemistry in solution experiments"
+   ]
+  ]
+ }
+}

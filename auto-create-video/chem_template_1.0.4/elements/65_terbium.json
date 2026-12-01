@@ -1,0 +1,203 @@
+{
+ "z": 65,
+ "symbol": "Tb",
+ "name_vi": "Terbi",
+ "name_en": "Terbium",
+ "mass": "158.92535",
+ "neutrons": 94,
+ "shells": [
+  2,
+  8,
+  18,
+  27,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Ytterby",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ làng Ytterby ở Thụy Điển."
+ },
+ "captions": {
+  "atom": "65 proton, 94 nơtron, 65 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất terbi oxit",
+  "reaction": "+ khi nung trong oxi có thể tạo oxit hỗn hợp Tb₄O₇."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Tb4O7",
+  "big": "Tb₄O₇",
+  "top": "TERBI OXIT",
+  "formula": [
+   [
+    "8Tb",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "7O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Tb₄O₇",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit hỗn hợp của terbi"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 4 Tb : 7 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "bột rắn màu nâu sẫm"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    8,
+    "atom:Tb"
+   ],
+   [
+    7,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Tb4O7"
+   ]
+  ],
+  "note": "+ khi nung trong oxi có thể tạo oxit hỗn hợp Tb₄O₇.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "terbi  Tb"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "terbi oxit  Tb₄O₇"
+   ]
+  ],
+  "seo": "+ khi nung trong oxi có thể tạo oxit hỗn hợp Tb₄O₇. Phương trình minh họa: 8Tb + 7O₂ → 2Tb₄O₇."
+ },
+ "facts": [
+  [
+   "PHÁT SÁNG XANH",
+   "Tb³⁺ tạo phát xạ xanh lục trong phosphor"
+  ],
+  [
+   "MÀN HÌNH",
+   "được dùng trong một số màn hình và vật liệu quang học"
+  ],
+  [
+   "NAM CHÂM",
+   "hợp kim terbi có thể tham gia vật liệu từ giảo"
+  ]
+ ],
+ "next": {
+  "name_vi": "Dysprosi",
+  "symbol": "Dy",
+  "name_en": "Dysprosium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the village of Ytterby in Sweden."
+  },
+  "captions": {
+   "atom": "65 protons, 94 neutrons, 65 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms terbi oxit",
+   "reaction": "+ heating in oxygen can produce mixed oxide Tb₄O₇."
+  },
+  "compound": {
+   "top": "TERBIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "mixed-valence terbium oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "4 Tb : 7 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "dark-brown solid powder"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ heating in oxygen can produce mixed oxide Tb₄O₇.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "terbium  Tb"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Terbium compound  Tb₄O₇"
+    ]
+   ],
+   "seo": "+ heating in oxygen can produce mixed oxide Tb₄O₇. Illustrative equation: 8Tb + 7O₂ → 2Tb₄O₇."
+  },
+  "facts": [
+   [
+    "GREEN PHOSPHOR",
+    "Tb³⁺ produces green emission in phosphors"
+   ],
+   [
+    "DISPLAYS",
+    "used in some displays and optical materials"
+   ],
+   [
+    "MAGNETOSTRICTION",
+    "terbium alloys can be used in magnetostrictive materials"
+   ]
+  ]
+ }
+}

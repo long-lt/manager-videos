@@ -1,0 +1,203 @@
+{
+ "z": 72,
+ "symbol": "Hf",
+ "name_vi": "Hafni",
+ "name_en": "Hafnium",
+ "mass": "178.49",
+ "neutrons": 108,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  10,
+  2
+ ],
+ "group": 4,
+ "period": 6,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Hafnia",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ “Hafnia”, tên Latin của Copenhagen."
+ },
+ "captions": {
+  "atom": "72 proton, 108 nơtron, 72 electron",
+  "table": "thuộc nhóm 4, chu kỳ 6",
+  "compound": "tạo hợp chất hafni đioxit",
+  "reaction": "+ hafni tạo lớp oxit bền trên bề mặt."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "HfO2",
+  "big": "HfO₂",
+  "top": "HAFNI ĐIOXIT",
+  "formula": [
+   [
+    "Hf",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "HfO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng oxit rất bền"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Hf : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn trắng, nhiệt độ nóng chảy cao"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Hf"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "HfO2"
+   ]
+  ],
+  "note": "+ hafni tạo lớp oxit bền trên bề mặt.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "hafni  Hf"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "hafni đioxit  HfO₂"
+   ]
+  ],
+  "seo": "+ hafni tạo lớp oxit bền trên bề mặt. Phương trình minh họa: Hf + O₂ → HfO₂."
+ },
+ "facts": [
+  [
+   "ĐIỀU KHIỂN LÒ",
+   "hafni hấp thụ nơtron tốt, được dùng trong một số thanh điều khiển lò phản ứng"
+  ],
+  [
+   "VI ĐIỆN TỬ",
+   "HfO₂ là vật liệu điện môi high-k trong công nghệ bán dẫn"
+  ],
+  [
+   "CHỐNG ĂN MÒN",
+   "hafni có khả năng chống ăn mòn tốt nhờ lớp oxit bảo vệ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Tantali",
+  "symbol": "Ta",
+  "name_en": "Tantalum"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after “Hafnia”, the Latin name for Copenhagen."
+  },
+  "captions": {
+   "atom": "72 protons, 108 neutrons, 72 electrons",
+   "table": "group 4, period 6",
+   "compound": "forms hafni đioxit",
+   "reaction": "+ hafnium forms a stable oxide layer on its surface."
+  },
+  "compound": {
+   "top": "HAFNIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "very stable oxide network"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Hf : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid with a high melting point"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ hafnium forms a stable oxide layer on its surface.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "hafnium  Hf"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Hafnium compound  HfO₂"
+    ]
+   ],
+   "seo": "+ hafnium forms a stable oxide layer on its surface. Illustrative equation: Hf + O₂ → HfO₂."
+  },
+  "facts": [
+   [
+    "REACTOR CONTROL",
+    "hafnium absorbs neutrons well and is used in some reactor control rods"
+   ],
+   [
+    "MICROELECTRONICS",
+    "HfO₂ is a high-k dielectric in semiconductor technology"
+   ],
+   [
+    "CORROSION",
+    "hafnium resists corrosion through a protective oxide layer"
+   ]
+  ]
+ }
+}

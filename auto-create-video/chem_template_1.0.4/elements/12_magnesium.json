@@ -1,0 +1,208 @@
+{
+ "z": 12,
+ "symbol": "Mg",
+ "name_vi": "Magie",
+ "name_en": "Magnesium",
+ "mass": "24.305",
+ "neutrons": 12,
+ "shells": [
+  2,
+  8,
+  2
+ ],
+ "group": 2,
+ "period": 3,
+ "type_vi": "kim loại kiềm thổ, rắn",
+ "type_en": "alkaline earth metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Magnesia",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "-ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ Magnesia, một vùng đất ở Hy Lạp cổ đại."
+ },
+ "captions": {
+  "atom": "12 proton, 12 nơtron, 12 electron",
+  "table": "Kim loại kiềm thổ, thuộc nhóm 2",
+  "compound": "Magie và oxi tạo magie oxit MgO",
+  "reaction": "Magie cháy trong oxi với ánh sáng trắng chói"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "MgO",
+  "big": "MgO",
+  "top": "ELECTRON ĐƯỢC TRAO ĐỔI",
+  "formula": [
+   [
+    "Mg",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "MgO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion"
+   ],
+   [
+    "TRAO ĐỔI",
+    "blue",
+    "Mg nhường 2e cho O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Mg"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "MgO"
+   ]
+  ],
+  "note": "+ ánh sáng trắng chói",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "magie  Mg"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "magie oxit  MgO"
+   ]
+  ],
+  "seo": "Magie cháy trong oxi với ánh sáng trắng chói, tạo magie oxit: 2Mg + O₂ → 2MgO."
+ },
+ "facts": [
+  [
+   "KIM LOẠI NHẸ",
+   "được dùng trong các hợp kim nhẹ"
+  ],
+  [
+   "DIỆP LỤC",
+   "phân tử diệp lục có nguyên tử Mg ở trung tâm"
+  ],
+  [
+   "ÁNH SÁNG",
+   "magie cháy tạo ánh sáng trắng rất mạnh"
+  ]
+ ],
+ "next": {
+  "name_vi": "Nhôm",
+  "symbol": "Al",
+  "name_en": "Aluminium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Magnesia, a region in ancient Greece."
+  },
+  "captions": {
+   "atom": "12 protons, 12 neutrons, 12 electrons",
+   "table": "An alkaline earth metal in group 2",
+   "compound": "Magnesium and oxygen form magnesium oxide, MgO",
+   "reaction": "Magnesium burns in oxygen with a dazzling white light"
+  },
+  "compound": {
+   "top": "ELECTRON TRANSFER",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bond"
+    ],
+    [
+     "TRANSFER",
+     "blue",
+     "Mg gives 2e to O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ dazzling white light",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "magnesium  Mg"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "magnesium oxide  MgO"
+    ]
+   ],
+   "seo": "Magnesium burns in oxygen with a dazzling white light, forming magnesium oxide: 2Mg + O₂ → 2MgO."
+  },
+  "facts": [
+   [
+    "LIGHT METAL",
+    "used in lightweight alloys"
+   ],
+   [
+    "CHLOROPHYLL",
+    "a magnesium atom sits at the center of chlorophyll"
+   ],
+   [
+    "BRIGHT LIGHT",
+    "burning magnesium produces an intense white light"
+   ]
+  ]
+ }
+}

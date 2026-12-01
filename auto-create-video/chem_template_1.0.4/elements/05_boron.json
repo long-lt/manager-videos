@@ -1,0 +1,207 @@
+{
+ "z": 5,
+ "symbol": "B",
+ "name_vi": "Bo",
+ "name_en": "Boron",
+ "mass": "10.81",
+ "neutrons": 6,
+ "shells": [
+  2,
+  3
+ ],
+ "group": 13,
+ "period": 2,
+ "type_vi": "á kim, rắn",
+ "type_en": "metalloid, solid",
+ "intro": {
+  "formula": [
+   [
+    "borax",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "carbon",
+    "blue"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ “borax”"
+ },
+ "captions": {
+  "atom": "5 proton, 6 nơtron, 5 electron",
+  "table": "Á kim đầu tiên của bảng",
+  "compound": "Bo kết hợp với 3 nguyên tử flo",
+  "reaction": "Bo cháy tạo ra B₂O₃"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "BF3",
+  "big": "BF₃",
+  "top": "ELECTRON DÙNG CHUNG",
+  "formula": [
+   [
+    "B",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3F",
+    "green"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "BF₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "3 liên kết đơn"
+   ],
+   [
+    "DÙNG CHUNG",
+    "blue",
+    "6 electron"
+   ],
+   [
+    "HÌNH DẠNG",
+    "purple",
+    "phẳng, tam giác đều"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:B"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "tile:B₂O₃"
+   ]
+  ],
+  "note": "+ nhiệt",
+  "rows": [
+   [
+    "Á KIM",
+    "pink",
+    "bo  B"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "bo oxit  B₂O₃"
+   ]
+  ],
+  "seo": "Bo cháy trong oxi ở nhiệt độ cao tạo bo oxit: 4B + 3O₂ → 2B₂O₃."
+ },
+ "facts": [
+  [
+   "HÀN THE",
+   "chứa bo, cấm trong thực phẩm"
+  ],
+  [
+   "ỨNG DỤNG",
+   "thuỷ tinh chịu nhiệt"
+  ],
+  [
+   "CÂY TRỒNG",
+   "cây cần một lượng nhỏ bo"
+  ]
+ ],
+ "next": {
+  "name_vi": "Cacbon",
+  "symbol": "C",
+  "name_en": "Carbon"
+ },
+ "en": {
+  "intro": {
+   "caption": "Name comes from “borax”"
+  },
+  "captions": {
+   "atom": "5 protons, 6 neutrons, 5 electrons",
+   "table": "First metalloid in the table",
+   "compound": "Boron bonds with 3 fluorine atoms",
+   "reaction": "Boron burns to make B₂O₃"
+  },
+  "compound": {
+   "top": "SHARED ELECTRONS",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "3 single bonds"
+    ],
+    [
+     "SHARED",
+     "blue",
+     "6 electrons"
+    ],
+    [
+     "SHAPE",
+     "purple",
+     "flat, equilateral triangle"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "heat",
+   "rows": [
+    [
+     "METALLOID",
+     "pink",
+     "boron  B"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "boron oxide  B₂O₃"
+    ]
+   ],
+   "seo": "Boron burns in oxygen at high temperature to form boron oxide: 4B + 3O₂ → 2B₂O₃."
+  },
+  "facts": [
+   [
+    "BORAX",
+    "boron-based, banned in food"
+   ],
+   [
+    "USE",
+    "heat-resistant glass"
+   ],
+   [
+    "CROPS",
+    "plants need a little boron"
+   ]
+  ]
+ }
+}

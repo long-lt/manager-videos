@@ -1,0 +1,29 @@
+{
+ "series": {
+  "vi": "Hoá Học 30 Giây",
+  "en": "Chemistry in 30 Seconds"
+ },
+ "watermark": {
+  "vi": "@AtomUnpacked",
+  "en": "@AtomUnpacked"
+ },
+ "tts": {
+  "vi": {
+   "engine": "edge",
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "+5%"
+  },
+  "en": {
+   "engine": "edge",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%"
+  }
+ },
+ "output_dir": "/Users/long/Desktop/shorts-manager/videos/Atom Unpacked",
+ "auto_loop": {
+  "enabled": false,
+  "interval_sec": 7200,
+  "retry_delay_sec": 30,
+  "lang": "all"
+ }
+}

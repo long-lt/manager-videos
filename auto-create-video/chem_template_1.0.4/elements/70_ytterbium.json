@@ -1,0 +1,203 @@
+{
+ "z": 70,
+ "symbol": "Yb",
+ "name_vi": "Ytterbi",
+ "name_en": "Ytterbium",
+ "mass": "173.045",
+ "neutrons": 104,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Ytterby",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ làng Ytterby ở Thụy Điển."
+ },
+ "captions": {
+  "atom": "70 proton, 104 nơtron, 70 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất ytterbi oxit",
+  "reaction": "+ ytterbi bị oxi hóa tạo ytterbi oxit."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Yb2O3",
+  "big": "Yb₂O₃",
+  "top": "YTTERBI OXIT",
+  "formula": [
+   [
+    "4Yb",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Yb₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Yb : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Yb"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Yb2O3"
+   ]
+  ],
+  "note": "+ ytterbi bị oxi hóa tạo ytterbi oxit.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "ytterbi  Yb"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "ytterbi oxit  Yb₂O₃"
+   ]
+  ],
+  "seo": "+ ytterbi bị oxi hóa tạo ytterbi oxit. Phương trình minh họa: 4Yb + 3O₂ → 2Yb₂O₃."
+ },
+ "facts": [
+  [
+   "LASER SỢI",
+   "ytterbi là chất hoạt hóa phổ biến trong laser sợi công suất cao"
+  ],
+  [
+   "ĐỒNG HỒ",
+   "đồng hồ quang học dùng ion ytterbi đạt độ chính xác rất cao"
+  ],
+  [
+   "HỢP KIM",
+   "một số hợp kim ytterbi được nghiên cứu cho ứng dụng đặc biệt"
+  ]
+ ],
+ "next": {
+  "name_vi": "Luteti",
+  "symbol": "Lu",
+  "name_en": "Lutetium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the village of Ytterby in Sweden."
+  },
+  "captions": {
+   "atom": "70 protons, 104 neutrons, 70 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms ytterbi oxit",
+   "reaction": "+ ytterbium oxidizes to form ytterbium oxide."
+  },
+  "compound": {
+   "top": "YTTERBIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Yb : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ ytterbium oxidizes to form ytterbium oxide.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "ytterbium  Yb"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Ytterbium compound  Yb₂O₃"
+    ]
+   ],
+   "seo": "+ ytterbium oxidizes to form ytterbium oxide. Illustrative equation: 4Yb + 3O₂ → 2Yb₂O₃."
+  },
+  "facts": [
+   [
+    "FIBER LASERS",
+    "ytterbium is a common active ion in high-power fiber lasers"
+   ],
+   [
+    "OPTICAL CLOCKS",
+    "ytterbium-ion optical clocks achieve very high precision"
+   ],
+   [
+    "ALLOYS",
+    "some ytterbium alloys are studied for specialized applications"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "z": 25,
+ "symbol": "Mn",
+ "name_vi": "Mangan",
+ "name_en": "Manganese",
+ "mass": "54.938",
+ "neutrons": 30,
+ "shells": [
+  2,
+  8,
+  13,
+  2
+ ],
+ "group": 7,
+ "period": 4,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "magnesia",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gọi có liên hệ lịch sử với tên Magnesia, địa danh gắn với các khoáng vật mangan."
+ },
+ "captions": {
+  "atom": "25 proton, 30 nơtron, 25 electron",
+  "table": "Kim loại chuyển tiếp thuộc nhóm 7",
+  "compound": "MnO₂ là mangan đioxit, một oxit mangan phổ biến",
+  "reaction": "Mangan đioxit phản ứng với axit clohiđric tạo khí clo"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "MnO2",
+  "big": "MnO₂",
+  "top": "MANGAN ĐIOXIT",
+  "formula": [
+   [
+    "Mn",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "MnO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "THÀNH PHẦN",
+    "pink",
+    "1 Mn : 2 O"
+   ],
+   [
+    "ỨNG DỤNG",
+    "blue",
+    "vật liệu trong pin khô"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu nâu đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "MnO2"
+   ],
+   [
+    4,
+    "HCl"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "MnCl2"
+   ],
+   [
+    1,
+    "Cl2"
+   ],
+   [
+    2,
+    "H2O"
+   ]
+  ],
+  "note": "+ giải phóng khí clo",
+  "rows": [
+   [
+    "OXIT",
+    "pink",
+    "mangan đioxit  MnO₂"
+   ],
+   [
+    "AXIT",
+    "orange",
+    "axit clohiđric  HCl"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "MnCl₂ + Cl₂ + H₂O"
+   ]
+  ],
+  "seo": "Mangan đioxit phản ứng với axit clohiđric đặc tạo mangan(II) clorua, khí clo và nước: MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O."
+ },
+ "facts": [
+  [
+   "LUYỆN THÉP",
+   "mangan giúp khử oxy và cải thiện tính chất của thép"
+  ],
+  [
+   "PIN KHÔ",
+   "MnO₂ được dùng trong nhiều pin kẽm-carbon và pin kiềm"
+  ],
+  [
+   "KHOÁNG VẬT",
+   "pyrolusit là quặng mangan quan trọng, chủ yếu chứa MnO₂"
+  ]
+ ],
+ "next": {
+  "name_vi": "Sắt",
+  "symbol": "Fe",
+  "name_en": "Iron"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name has a historical connection with Magnesia, a place associated with manganese minerals."
+  },
+  "captions": {
+   "atom": "25 protons, 30 neutrons, 25 electrons",
+   "table": "A transition metal in group 7",
+   "compound": "MnO₂ is manganese dioxide, a common manganese oxide",
+   "reaction": "Manganese dioxide reacts with hydrochloric acid to release chlorine gas"
+  },
+  "compound": {
+   "top": "MANGANESE DIOXIDE",
+   "rows": [
+    [
+     "COMPOSITION",
+     "pink",
+     "1 Mn : 2 O"
+    ],
+    [
+     "USE",
+     "blue",
+     "material used in dry-cell batteries"
+    ],
+    [
+     "STATE",
+     "purple",
+     "dark brown-black solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ releases chlorine gas",
+   "rows": [
+    [
+     "OXIDE",
+     "pink",
+     "manganese dioxide  MnO₂"
+    ],
+    [
+     "ACID",
+     "orange",
+     "hydrochloric acid  HCl"
+    ],
+    [
+     "PRODUCTS",
+     "blue",
+     "MnCl₂ + Cl₂ + H₂O"
+    ]
+   ],
+   "seo": "Manganese dioxide reacts with concentrated hydrochloric acid to form manganese(II) chloride, chlorine gas and water: MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O."
+  },
+  "facts": [
+   [
+    "STEELMAKING",
+    "manganese helps remove oxygen and improves steel properties"
+   ],
+   [
+    "DRY CELLS",
+    "MnO₂ is used in many zinc-carbon and alkaline batteries"
+   ],
+   [
+    "MINERAL",
+    "pyrolusite is an important manganese ore, mainly MnO₂"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "z": 111,
+ "symbol": "Rg",
+ "name_vi": "Roentgeni",
+ "name_en": "Roentgenium",
+ "mass": "(282)",
+ "neutrons": 171,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  18,
+  1
+ ],
+ "group": 11,
+ "period": 7,
+ "type_vi": "kim loại chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic radioactive transition metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Röntgen",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh Wilhelm Conrad Röntgen, người phát hiện tia X."
+ },
+ "captions": {
+  "atom": "111 proton, 171 nơtron, 111 electron",
+  "table": "thuộc nhóm 11, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Rg",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Roentgeni có thời gian sống rất ngắn; tính chất hóa học mới chỉ được dự đoán, không có phản ứng khối được xác nhận.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Roentgeni có thời gian sống rất ngắn; tính chất hóa học mới chỉ được dự đoán, không có phản ứng khối được xác nhận."
+ },
+ "facts": [
+  [
+   "NGƯỜI ĐẶT TÊN",
+   "vinh danh Wilhelm Conrad Röntgen"
+  ],
+  [
+   "NHÓM 11",
+   "nằm cùng cột với đồng, bạc và vàng"
+  ],
+  [
+   "CẤU HÌNH",
+   "cấu hình lớp ngoài dự đoán có một electron 7s"
+  ]
+ ],
+ "next": {
+  "name_vi": "Copernixi",
+  "symbol": "Cn",
+  "name_en": "Copernicium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Wilhelm Conrad Röntgen, discoverer of X-rays."
+  },
+  "captions": {
+   "atom": "111 protons, 171 neutrons, 111 electrons",
+   "table": "group 11, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Roentgenium is very short-lived; its chemistry is largely predicted and no bulk reaction is confirmed.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Roentgenium is very short-lived; its chemistry is largely predicted and no bulk reaction is confirmed."
+  },
+  "facts": [
+   [
+    "NAMESAKE",
+    "honors Wilhelm Conrad Röntgen"
+   ],
+   [
+    "GROUP 11",
+    "occupies the group with copper, silver and gold"
+   ],
+   [
+    "CONFIGURATION",
+    "the predicted outer configuration includes one 7s electron"
+   ]
+  ]
+ }
+}

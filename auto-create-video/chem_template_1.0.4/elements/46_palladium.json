@@ -1,0 +1,209 @@
+{
+ "z": 46,
+ "symbol": "Pd",
+ "name_vi": "Paladi",
+ "name_en": "Palladium",
+ "mass": "106.42",
+ "neutrons": 60,
+ "shells": [
+  2,
+  8,
+  18,
+  18
+ ],
+ "group": 10,
+ "period": 5,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Pallas",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "ium",
+    "blue"
+   ]
+  ],
+  "caption": "Đặt theo tiểu hành tinh Pallas, được phát hiện cùng thời kỳ"
+ },
+ "captions": {
+  "atom": "46 proton, 60 nơtron, 46 electron",
+  "table": "Đứng đầu nhóm 10, chu kỳ 5",
+  "compound": "Paladi tạo paladi(II) clorua PdCl₂ khi phản ứng với clo",
+  "reaction": "Paladi có khả năng hấp thụ hiđro"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "PdCl2",
+  "big": "PdCl₂",
+  "top": "PALADI(II) CLORUA",
+  "formula": [
+   [
+    "Pd",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "Cl₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "PdCl₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "hợp chất có tính ion"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "1 Pd : 2 Cl"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu đỏ nâu"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Pd"
+   ],
+   [
+    1,
+    "Cl2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "PdCl2"
+   ]
+  ],
+  "note": "+ tạo paladi(II) clorua",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "paladi  Pd"
+   ],
+   [
+    "CLO",
+    "orange",
+    "Cl₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "paladi(II) clorua  PdCl₂"
+   ]
+  ],
+  "seo": "Paladi phản ứng với clo khi được đun nóng, tạo paladi(II) clorua: Pd + Cl₂ → PdCl₂."
+ },
+ "facts": [
+  [
+   "HẤP THỤ HIĐRO",
+   "có thể hấp thụ lượng hiđro lớn so với thể tích"
+  ],
+  [
+   "CHẤT XÚC TÁC",
+   "dùng trong bộ chuyển đổi xúc tác ô tô"
+  ],
+  [
+   "HỢP KIM",
+   "thành phần của một số hợp kim vàng trắng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Bạc",
+  "symbol": "Ag",
+  "name_en": "Silver"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the asteroid Pallas, discovered around the same period"
+  },
+  "captions": {
+   "atom": "46 protons, 60 neutrons, 46 electrons",
+   "table": "Top of group 10, period 5",
+   "compound": "Palladium forms palladium(II) chloride PdCl₂ when it reacts with chlorine",
+   "reaction": "Palladium can absorb hydrogen"
+  },
+  "compound": {
+   "top": "PALLADIUM(II) CHLORIDE",
+   "rows": [
+    [
+     "BONDING",
+     "pink",
+     "compound with ionic character"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "1 Pd : 2 Cl"
+    ],
+    [
+     "STATE",
+     "purple",
+     "reddish-brown solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms palladium(II) chloride",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "palladium  Pd"
+    ],
+    [
+     "CHLORINE",
+     "orange",
+     "Cl₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "palladium(II) chloride  PdCl₂"
+    ]
+   ],
+   "seo": "Palladium reacts with chlorine on heating to form palladium(II) chloride: Pd + Cl₂ → PdCl₂."
+  },
+  "facts": [
+   [
+    "HYDROGEN ABSORPTION",
+    "can absorb large amounts of hydrogen relative to its volume"
+   ],
+   [
+    "CATALYST",
+    "used in automotive catalytic converters"
+   ],
+   [
+    "ALLOYS",
+    "used in some white-gold alloys"
+   ]
+  ]
+ }
+}

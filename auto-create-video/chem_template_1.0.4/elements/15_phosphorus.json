@@ -1,0 +1,224 @@
+{
+ "z": 15,
+ "symbol": "P",
+ "name_vi": "Photpho",
+ "name_en": "Phosphorus",
+ "mass": "30.974",
+ "neutrons": 16,
+ "shells": [
+  2,
+  8,
+  5
+ ],
+ "group": 15,
+ "period": 3,
+ "type_vi": "phi kim, rắn",
+ "type_en": "nonmetal, solid",
+ "intro": {
+  "formula": [
+   [
+    "phos",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "phoros",
+    "blue"
+   ]
+  ],
+  "caption": "Tên gọi từ tiếng Hy Lạp, nghĩa là “chất mang ánh sáng”."
+ },
+ "captions": {
+  "atom": "15 proton, 16 nơtron, 15 electron",
+  "table": "Phi kim thuộc nhóm 15",
+  "compound": "Photpho trắng tồn tại dưới dạng phân tử tứ diện P₄",
+  "reaction": "Photpho cháy trong oxi, tạo photpho oxit"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "P4",
+  "big": "P₄",
+  "top": "PHÂN TỬ TỨ DIỆN P₄",
+  "formula": [
+   [
+    "P",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "P",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "P",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "P",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "P₄",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết cộng hóa trị đơn P–P"
+   ],
+   [
+    "CẤU TRÚC",
+    "blue",
+    "4 nguyên tử P tạo hình tứ diện"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "photpho trắng là chất rắn dạng sáp"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "P4"
+   ],
+   [
+    5,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "P4O10"
+   ]
+  ],
+  "note": "+ tạo photpho(V) oxit",
+  "rows": [
+   [
+    "PHI KIM",
+    "pink",
+    "photpho  P₄"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "photpho(V) oxit  P₄O₁₀"
+   ]
+  ],
+  "seo": "Photpho trắng cháy trong oxi tạo photpho(V) oxit: P₄ + 5O₂ → P₄O₁₀."
+ },
+ "facts": [
+  [
+   "DNA VÀ RNA",
+   "đều chứa photpho trong khung phosphate"
+  ],
+  [
+   "XƯƠNG VÀ RĂNG",
+   "chứa các khoáng chất phosphate của canxi"
+  ],
+  [
+   "DẠNG THÙ HÌNH",
+   "photpho có các dạng trắng, đỏ và đen với tính chất khác nhau"
+  ]
+ ],
+ "next": {
+  "name_vi": "Lưu huỳnh",
+  "symbol": "S",
+  "name_en": "Sulfur"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek words meaning “light-bearer”."
+  },
+  "captions": {
+   "atom": "15 protons, 16 neutrons, 15 electrons",
+   "table": "A nonmetal in group 15",
+   "compound": "White phosphorus exists as tetrahedral P₄ molecules",
+   "reaction": "Phosphorus burns in oxygen, forming phosphorus oxide"
+  },
+  "compound": {
+   "top": "TETRAHEDRAL P₄ MOLECULE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "single covalent P–P bonds"
+    ],
+    [
+     "STRUCTURE",
+     "blue",
+     "4 phosphorus atoms form a tetrahedron"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white phosphorus is a waxy solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms phosphorus(V) oxide",
+   "rows": [
+    [
+     "NONMETAL",
+     "pink",
+     "phosphorus  P₄"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "phosphorus(V) oxide  P₄O₁₀"
+    ]
+   ],
+   "seo": "White phosphorus burns in oxygen to form phosphorus(V) oxide: P₄ + 5O₂ → P₄O₁₀."
+  },
+  "facts": [
+   [
+    "DNA AND RNA",
+    "both contain phosphorus in their phosphate backbone"
+   ],
+   [
+    "BONES AND TEETH",
+    "contain calcium phosphate minerals"
+   ],
+   [
+    "ALLOTROPES",
+    "phosphorus has white, red, and black forms with different properties"
+   ]
+  ]
+ }
+}

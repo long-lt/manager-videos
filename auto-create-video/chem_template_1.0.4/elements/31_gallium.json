@@ -1,0 +1,209 @@
+{
+  "z": 31,
+  "symbol": "Ga",
+  "name_vi": "Gali",
+  "name_en": "Gallium",
+  "mass": "69.723",
+  "neutrons": 38,
+  "shells": [
+    2,
+    8,
+    18,
+    3
+  ],
+  "group": 13,
+  "period": 4,
+  "type_vi": "kim loại sau chuyển tiếp, rắn",
+  "type_en": "post-transition metal, solid",
+  "intro": {
+    "formula": [
+      [
+        "Gallia",
+        "pink"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "ium",
+        "blue"
+      ]
+    ],
+    "caption": "Tên lấy từ “Gallia”, tên La-tinh của xứ Gaul (nước Pháp ngày nay)"
+  },
+  "captions": {
+    "atom": "31 proton, 38 nơtron, 31 electron",
+    "table": "Nhóm 13, chu kỳ 4",
+    "compound": "Gali oxit Ga₂O₃ tạo lớp oxit trên bề mặt",
+    "reaction": "Gali bị oxi hóa khi đun nóng, tạo gali oxit"
+  },
+  "compound": {
+    "kind": "ionic",
+    "mol": "Ga2O3",
+    "big": "Ga₂O₃",
+    "top": "GALI OXIT",
+    "formula": [
+      [
+        "4Ga",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "3O₂",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "2Ga₂O₃",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "mạng oxit có tính ion"
+      ],
+      [
+        "TỈ LỆ",
+        "blue",
+        "2 Ga : 3 O"
+      ],
+      [
+        "TRẠNG THÁI",
+        "purple",
+        "chất rắn màu trắng"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        4,
+        "atom:Ga"
+      ],
+      [
+        3,
+        "O2"
+      ]
+    ],
+    "products": [
+      [
+        2,
+        "Ga2O3"
+      ]
+    ],
+    "note": "+ tạo lớp oxit bảo vệ",
+    "rows": [
+      [
+        "KIM LOẠI",
+        "pink",
+        "gali  Ga"
+      ],
+      [
+        "OXI",
+        "orange",
+        "O₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "gali oxit  Ga₂O₃"
+      ]
+    ],
+    "seo": "Gali phản ứng với oxi khi đun nóng, tạo gali oxit Ga₂O₃: 4Ga + 3O₂ → 2Ga₂O₃."
+  },
+  "facts": [
+    [
+      "NHIỆT ĐỘ NÓNG CHẢY",
+      "≈29,8°C, có thể tan gần nhiệt độ cơ thể"
+    ],
+    [
+      "BÁN DẪN",
+      "GaAs được dùng trong linh kiện bán dẫn"
+    ],
+    [
+      "ỨNG DỤNG",
+      "dùng trong một số LED và laser hồng ngoại"
+    ]
+  ],
+  "next": {
+    "name_vi": "Germani",
+    "symbol": "Ge",
+    "name_en": "Germanium"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named from “Gallia”, the Latin name for Gaul (now France)"
+    },
+    "captions": {
+      "atom": "31 protons, 38 neutrons, 31 electrons",
+      "table": "Group 13, period 4",
+      "compound": "Gallium oxide Ga₂O₃ forms an oxide layer on the surface",
+      "reaction": "Gallium is oxidized on heating to form gallium oxide"
+    },
+    "compound": {
+      "top": "GALLIUM OXIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "oxide lattice with ionic character"
+        ],
+        [
+          "RATIO",
+          "blue",
+          "2 Ga : 3 O"
+        ],
+        [
+          "STATE",
+          "purple",
+          "white solid"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ forms a protective oxide layer",
+      "rows": [
+        [
+          "METAL",
+          "pink",
+          "gallium  Ga"
+        ],
+        [
+          "OXYGEN",
+          "orange",
+          "O₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "gallium oxide  Ga₂O₃"
+        ]
+      ],
+      "seo": "When heated, gallium reacts with oxygen to form gallium oxide Ga₂O₃: 4Ga + 3O₂ → 2Ga₂O₃."
+    },
+    "facts": [
+      [
+        "MELTING POINT",
+        "≈29.8°C; it can melt near body temperature"
+      ],
+      [
+        "SEMICONDUCTORS",
+        "GaAs is used in semiconductor devices"
+      ],
+      [
+        "USES",
+        "used in some LEDs and infrared lasers"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "z": 39,
+  "symbol": "Y",
+  "name_vi": "Ytri",
+  "name_en": "Yttrium",
+  "mass": "88.90584",
+  "neutrons": 50,
+  "shells": [
+    2,
+    8,
+    18,
+    9,
+    2
+  ],
+  "group": 3,
+  "period": 5,
+  "type_vi": "kim loại chuyển tiếp, rắn",
+  "type_en": "transition metal, solid",
+  "intro": {
+    "formula": [
+      [
+        "Ytterby",
+        "pink"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "ium",
+        "blue"
+      ]
+    ],
+    "caption": "Tên lấy từ Ytterby, ngôi làng ở Thụy Điển gắn với nhiều nguyên tố"
+  },
+  "captions": {
+    "atom": "39 proton, 50 nơtron, 39 electron",
+    "table": "Nhóm 3, chu kỳ 5",
+    "compound": "Ytri oxit Y₂O₃ là oxit bền của ytri",
+    "reaction": "Ytri phản ứng với oxi tạo ytri oxit"
+  },
+  "compound": {
+    "kind": "ionic",
+    "mol": "Y2O3",
+    "big": "Y₂O₃",
+    "top": "YTRI OXIT",
+    "formula": [
+      [
+        "4Y",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "3O₂",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "2Y₂O₃",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "mạng oxit có tính ion"
+      ],
+      [
+        "TỈ LỆ",
+        "blue",
+        "2 Y : 3 O"
+      ],
+      [
+        "ỨNG DỤNG",
+        "purple",
+        "vật liệu phát quang và gốm kỹ thuật"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        4,
+        "atom:Y"
+      ],
+      [
+        3,
+        "O2"
+      ]
+    ],
+    "products": [
+      [
+        2,
+        "Y2O3"
+      ]
+    ],
+    "note": "+ tạo lớp ytri oxit",
+    "rows": [
+      [
+        "KIM LOẠI",
+        "pink",
+        "ytri  Y"
+      ],
+      [
+        "OXI",
+        "orange",
+        "O₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "ytri oxit  Y₂O₃"
+      ]
+    ],
+    "seo": "Ytri phản ứng với oxi khi đun nóng, tạo ytri oxit Y₂O₃: 4Y + 3O₂ → 2Y₂O₃."
+  },
+  "facts": [
+    [
+      "PHÁT QUANG",
+      "một số hợp chất ytri được dùng làm vật liệu phát quang"
+    ],
+    [
+      "LASER",
+      "YAG pha tạp được dùng trong laser"
+    ],
+    [
+      "NGUỒN QUẶNG",
+      "thường đi cùng các nguyên tố đất hiếm trong khoáng vật"
+    ]
+  ],
+  "next": {
+    "name_vi": "Zirconi",
+    "symbol": "Zr",
+    "name_en": "Zirconium"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named after Ytterby, a Swedish village associated with several elements"
+    },
+    "captions": {
+      "atom": "39 protons, 50 neutrons, 39 electrons",
+      "table": "Group 3, period 5",
+      "compound": "Yttrium oxide Y₂O₃ is a stable oxide of yttrium",
+      "reaction": "Yttrium reacts with oxygen to form yttrium oxide"
+    },
+    "compound": {
+      "top": "YTTRIUM OXIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "oxide lattice with ionic character"
+        ],
+        [
+          "RATIO",
+          "blue",
+          "2 Y : 3 O"
+        ],
+        [
+          "USES",
+          "purple",
+          "phosphors and technical ceramics"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ forms yttrium oxide",
+      "rows": [
+        [
+          "METAL",
+          "pink",
+          "yttrium  Y"
+        ],
+        [
+          "OXYGEN",
+          "orange",
+          "O₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "yttrium oxide  Y₂O₃"
+        ]
+      ],
+      "seo": "When heated, yttrium reacts with oxygen to form yttrium oxide Y₂O₃: 4Y + 3O₂ → 2Y₂O₃."
+    },
+    "facts": [
+      [
+        "PHOSPHORS",
+        "some yttrium compounds are used in phosphor materials"
+      ],
+      [
+        "LASERS",
+        "doped YAG is used in lasers"
+      ],
+      [
+        "ORES",
+        "often occurs with rare-earth elements in minerals"
+      ]
+    ]
+  }
+}

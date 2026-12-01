@@ -1,0 +1,178 @@
+{
+ "z": 118,
+ "symbol": "Og",
+ "name_vi": "Oganesson",
+ "name_en": "Oganesson",
+ "mass": "(294)",
+ "neutrons": 176,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  18,
+  8
+ ],
+ "group": 18,
+ "period": 7,
+ "type_vi": "khí hiếm tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic radioactive noble gas, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Oganessian",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh nhà vật lý Yuri Oganessian."
+ },
+ "captions": {
+  "atom": "118 proton, 176 nơtron, 118 electron",
+  "table": "thuộc nhóm 18, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Og",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Oganesson là nguyên tố nặng nhất đã được xác nhận; chỉ có vài nguyên tử được tạo ra, nên không thể xác nhận trạng thái khí hay phản ứng khối lượng lớn.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Oganesson là nguyên tố nặng nhất đã được xác nhận; chỉ có vài nguyên tử được tạo ra, nên không thể xác nhận trạng thái khí hay phản ứng khối lượng lớn."
+ },
+ "facts": [
+  [
+   "NGƯỜI ĐẶT TÊN",
+   "vinh danh nhà vật lý Yuri Oganessian"
+  ],
+  [
+   "NHÓM 18",
+   "được đặt ở cột khí hiếm, nhưng tính chất có thể khác khí hiếm nhẹ"
+  ],
+  [
+   "NGUYÊN TỐ NẶNG NHẤT",
+   "là nguyên tố có số hiệu nguyên tử lớn nhất hiện được xác nhận"
+  ]
+ ],
+ "next": null,
+ "en": {
+  "intro": {
+   "caption": "Named after physicist Yuri Oganessian."
+  },
+  "captions": {
+   "atom": "118 protons, 176 neutrons, 118 electrons",
+   "table": "group 18, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Oganesson is the heaviest confirmed element; only a few atoms have been made, so a gaseous state or bulk reactions cannot be confirmed.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Oganesson is the heaviest confirmed element; only a few atoms have been made, so a gaseous state or bulk reactions cannot be confirmed."
+  },
+  "facts": [
+   [
+    "NAMESAKE",
+    "honors physicist Yuri Oganessian"
+   ],
+   [
+    "GROUP 18",
+    "placed in group 18, though its properties may differ from lighter noble gases"
+   ],
+   [
+    "HEAVIEST CONFIRMED",
+    "has the highest atomic number currently confirmed"
+   ]
+  ]
+ }
+}

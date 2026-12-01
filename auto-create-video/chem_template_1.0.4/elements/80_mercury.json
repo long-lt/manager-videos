@@ -1,0 +1,203 @@
+{
+ "z": 80,
+ "symbol": "Hg",
+ "name_vi": "Thủy ngân",
+ "name_en": "Mercury",
+ "mass": "200.592",
+ "neutrons": 122,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  2
+ ],
+ "group": 12,
+ "period": 6,
+ "type_vi": "kim loại chuyển tiếp, lỏng",
+ "type_en": "transition metal, liquid",
+ "intro": {
+  "formula": [
+   [
+    "hydrargyrum",
+    "pink"
+   ]
+  ],
+  "caption": "Tên Latin “hydrargyrum” nghĩa là bạc lỏng; kí hiệu Hg bắt nguồn từ đó."
+ },
+ "captions": {
+  "atom": "80 proton, 122 nơtron, 80 electron",
+  "table": "thuộc nhóm 12, chu kỳ 6",
+  "compound": "tạo hợp chất thủy ngân(ii) oxit",
+  "reaction": "+ thủy ngân có thể bị oxi hóa khi đun nóng trong không khí."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "HgO",
+  "big": "HgO",
+  "top": "THỦY NGÂN(II) OXIT",
+  "formula": [
+   [
+    "2Hg",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2HgO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit ion của thủy ngân(II)"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Hg : 1 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu đỏ hoặc vàng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Hg"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "HgO"
+   ]
+  ],
+  "note": "+ thủy ngân có thể bị oxi hóa khi đun nóng trong không khí.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "thủy ngân  Hg"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "thủy ngân(ii) oxit  HgO"
+   ]
+  ],
+  "seo": "+ thủy ngân có thể bị oxi hóa khi đun nóng trong không khí. Phương trình minh họa: 2Hg + O₂ → 2HgO."
+ },
+ "facts": [
+  [
+   "CHẤT LỎNG",
+   "thủy ngân là kim loại lỏng ở nhiệt độ phòng"
+  ],
+  [
+   "ĐỘC TÍNH",
+   "hơi và nhiều hợp chất thủy ngân gây độc cho hệ thần kinh"
+  ],
+  [
+   "THIẾT BỊ CŨ",
+   "từng được dùng trong nhiệt kế và áp kế; nhiều ứng dụng đã bị hạn chế"
+  ]
+ ],
+ "next": {
+  "name_vi": "Tali",
+  "symbol": "Tl",
+  "name_en": "Thallium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The Latin “hydrargyrum” means liquid silver; the symbol Hg comes from it."
+  },
+  "captions": {
+   "atom": "80 protons, 122 neutrons, 80 electrons",
+   "table": "group 12, period 6",
+   "compound": "forms thủy ngân(ii) oxit",
+   "reaction": "+ mercury can be oxidized when heated in air."
+  },
+  "compound": {
+   "top": "MERCURY(II) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic mercury(II) oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Hg : 1 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "red or yellow solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ mercury can be oxidized when heated in air.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "mercury  Hg"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Mercury compound  HgO"
+    ]
+   ],
+   "seo": "+ mercury can be oxidized when heated in air. Illustrative equation: 2Hg + O₂ → 2HgO."
+  },
+  "facts": [
+   [
+    "LIQUID METAL",
+    "mercury is liquid at room temperature"
+   ],
+   [
+    "TOXICITY",
+    "mercury vapor and many mercury compounds are neurotoxic"
+   ],
+   [
+    "LEGACY USES",
+    "formerly used in thermometers and barometers; many uses are now restricted"
+   ]
+  ]
+ }
+}

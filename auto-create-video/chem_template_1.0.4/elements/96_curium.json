@@ -1,0 +1,204 @@
+{
+ "z": 96,
+ "symbol": "Cm",
+ "name_vi": "Curi",
+ "name_en": "Curium",
+ "mass": "(247)",
+ "neutrons": 151,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  25,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Curie",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh Marie và Pierre Curie."
+ },
+ "captions": {
+  "atom": "96 proton, 151 nơtron, 96 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất curi(iii) oxit",
+  "reaction": "+ curi có thể tạo curi(III) oxit; cần kiểm soát phóng xạ nghiêm ngặt."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Cm2O3",
+  "big": "Cm₂O₃",
+  "top": "CURI(III) OXIT",
+  "formula": [
+   [
+    "4Cm",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Cm₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit actinide"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Cm : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn; phát nhiệt do phân rã phóng xạ"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Cm"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Cm2O3"
+   ]
+  ],
+  "note": "+ curi có thể tạo curi(III) oxit; cần kiểm soát phóng xạ nghiêm ngặt.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "curi  Cm"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "curi(iii) oxit  Cm₂O₃"
+   ]
+  ],
+  "seo": "+ curi có thể tạo curi(III) oxit; cần kiểm soát phóng xạ nghiêm ngặt. Phương trình minh họa: 4Cm + 3O₂ → 2Cm₂O₃."
+ },
+ "facts": [
+  [
+   "NGHIÊN CỨU",
+   "curi được dùng làm nguồn hạt alpha trong một số thiết bị nghiên cứu"
+  ],
+  [
+   "KHÔNG GIAN",
+   "đồng vị curi góp phần tạo nhiệt trong một số nguồn năng lượng đồng vị"
+  ],
+  [
+   "PHÓNG XẠ",
+   "Cm-244 là một đồng vị có hoạt độ riêng cao"
+  ]
+ ],
+ "next": {
+  "name_vi": "Berkeli",
+  "symbol": "Bk",
+  "name_en": "Berkelium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named in honor of Marie and Pierre Curie."
+  },
+  "captions": {
+   "atom": "96 protons, 151 neutrons, 96 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms curi(iii) oxit",
+   "reaction": "+ curium can form curium(III) oxide; strict radiological controls are required."
+  },
+  "compound": {
+   "top": "CURIUM(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "actinide oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Cm : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid; generates heat through radioactive decay"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ curium can form curium(III) oxide; strict radiological controls are required.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "curium  Cm"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Curium compound  Cm₂O₃"
+    ]
+   ],
+   "seo": "+ curium can form curium(III) oxide; strict radiological controls are required. Illustrative equation: 4Cm + 3O₂ → 2Cm₂O₃."
+  },
+  "facts": [
+   [
+    "RESEARCH",
+    "curium is used as an alpha-particle source in some research instruments"
+   ],
+   [
+    "SPACE POWER",
+    "curium isotopes contribute heat in some isotope power systems"
+   ],
+   [
+    "RADIOACTIVE",
+    "Cm-244 is an isotope with high specific activity"
+   ]
+  ]
+ }
+}

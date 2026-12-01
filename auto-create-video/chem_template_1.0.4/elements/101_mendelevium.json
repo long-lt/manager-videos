@@ -1,0 +1,182 @@
+{
+ "z": 101,
+ "symbol": "Md",
+ "name_vi": "Mendelevi",
+ "name_en": "Mendelevium",
+ "mass": "(258)",
+ "neutrons": 157,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  31,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, chưa xác định",
+ "type_en": "radioactive actinide metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Mendeleev",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh Dmitri Mendeleev, người xây dựng bảng tuần hoàn."
+ },
+ "captions": {
+  "atom": "101 proton, 157 nơtron, 101 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Md",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Mendelevi chỉ được tạo ở lượng nguyên tử; không có mẫu vĩ mô để xác nhận hợp chất hay phản ứng khối lượng lớn.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Mendelevi chỉ được tạo ở lượng nguyên tử; không có mẫu vĩ mô để xác nhận hợp chất hay phản ứng khối lượng lớn."
+ },
+ "facts": [
+  [
+   "BẢNG TUẦN HOÀN",
+   "được đặt tên theo nhà hóa học Dmitri Mendeleev"
+  ],
+  [
+   "PHÓNG XẠ",
+   "không có đồng vị bền; Md-258 là đồng vị tham chiếu"
+  ],
+  [
+   "HÓA HỌC",
+   "một số trạng thái oxi hóa được khảo sát trong dung dịch vi lượng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Nobeli",
+  "symbol": "No",
+  "name_en": "Nobelium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Dmitri Mendeleev, creator of the periodic table."
+  },
+  "captions": {
+   "atom": "101 protons, 157 neutrons, 101 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Mendelevium is produced atom by atom; no macroscopic sample exists to confirm bulk compounds or reactions.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Mendelevium is produced atom by atom; no macroscopic sample exists to confirm bulk compounds or reactions."
+  },
+  "facts": [
+   [
+    "PERIODIC TABLE",
+    "named after chemist Dmitri Mendeleev"
+   ],
+   [
+    "RADIOACTIVE",
+    "has no stable isotopes; Md-258 is a reference nuclide"
+   ],
+   [
+    "CHEMISTRY",
+    "some oxidation states have been studied in tracer-scale solutions"
+   ]
+  ]
+ }
+}

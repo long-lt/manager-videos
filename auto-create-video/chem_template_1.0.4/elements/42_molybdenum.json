@@ -1,0 +1,210 @@
+{
+ "z": 42,
+ "symbol": "Mo",
+ "name_vi": "Molypden",
+ "name_en": "Molybdenum",
+ "mass": "95.95",
+ "neutrons": 56,
+ "shells": [
+  2,
+  8,
+  18,
+  13,
+  1
+ ],
+ "group": 6,
+ "period": 5,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "molybdos",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "en",
+    "blue"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “molybdos”, nghĩa là chì"
+ },
+ "captions": {
+  "atom": "42 proton, 56 nơtron, 42 electron",
+  "table": "Đứng đầu nhóm 6, chu kỳ 5",
+  "compound": "Molypden tạo molypden trioxit MoO₃ khi nung trong oxi",
+  "reaction": "Phản ứng oxi hóa tạo lớp oxit trên bề mặt"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "MoO3",
+  "big": "MoO₃",
+  "top": "MOLYPDEN(VI) OXIT",
+  "formula": [
+   [
+    "2Mo",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2MoO₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "SỐ OXI HÓA",
+    "pink",
+    "molypden có số oxi hóa +6"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "1 Mo : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu vàng nhạt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Mo"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "MoO3"
+   ]
+  ],
+  "note": "+ tạo molypden trioxit màu vàng nhạt",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "molypden  Mo"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "molypden trioxit  MoO₃"
+   ]
+  ],
+  "seo": "Molypden bị oxi hóa khi nung nóng trong oxi, tạo MoO₃: 2Mo + 3O₂ → 2MoO₃."
+ },
+ "facts": [
+  [
+   "THÉP HỢP KIM",
+   "tăng độ cứng và độ bền ở nhiệt độ cao"
+  ],
+  [
+   "NHIỆT ĐỘ NÓNG CHẢY",
+   "≈2.623°C, rất cao"
+  ],
+  [
+   "ENZYM",
+   "có mặt trong một số enzym của sinh vật"
+  ]
+ ],
+ "next": {
+  "name_vi": "Tecneti",
+  "symbol": "Tc",
+  "name_en": "Technetium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Greek word “molybdos”, meaning lead"
+  },
+  "captions": {
+   "atom": "42 protons, 56 neutrons, 42 electrons",
+   "table": "Top of group 6, period 5",
+   "compound": "Molybdenum forms molybdenum trioxide MoO₃ when heated in oxygen",
+   "reaction": "Oxidation forms an oxide on the surface"
+  },
+  "compound": {
+   "top": "MOLYBDENUM(VI) OXIDE",
+   "rows": [
+    [
+     "OXIDATION STATE",
+     "pink",
+     "molybdenum is in the +6 state"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "1 Mo : 3 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "pale yellow solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms pale yellow molybdenum trioxide",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "molybdenum  Mo"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "molybdenum trioxide  MoO₃"
+    ]
+   ],
+   "seo": "Molybdenum oxidizes when heated in oxygen, forming MoO₃: 2Mo + 3O₂ → 2MoO₃."
+  },
+  "facts": [
+   [
+    "ALLOY STEEL",
+    "improves strength and hardness at high temperatures"
+   ],
+   [
+    "MELTING POINT",
+    "≈2,623°C, very high"
+   ],
+   [
+    "ENZYMES",
+    "present in some biological enzymes"
+   ]
+  ]
+ }
+}

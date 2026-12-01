@@ -1,0 +1,203 @@
+{
+ "z": 82,
+ "symbol": "Pb",
+ "name_vi": "Chì",
+ "name_en": "Lead",
+ "mass": "207.2",
+ "neutrons": 126,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  4
+ ],
+ "group": 14,
+ "period": 6,
+ "type_vi": "kim loại sau chuyển tiếp, rắn",
+ "type_en": "post-transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "plumbum",
+    "pink"
+   ]
+  ],
+  "caption": "Kí hiệu Pb bắt nguồn từ tên Latin “plumbum”."
+ },
+ "captions": {
+  "atom": "82 proton, 126 nơtron, 82 electron",
+  "table": "thuộc nhóm 14, chu kỳ 6",
+  "compound": "tạo hợp chất chì(ii) oxit",
+  "reaction": "+ chì bị oxi hóa trên bề mặt tạo các oxit chì."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "PbO",
+  "big": "PbO",
+  "top": "CHÌ(II) OXIT",
+  "formula": [
+   [
+    "2Pb",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2PbO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit ion của chì(II)"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Pb : 1 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu vàng hoặc đỏ"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Pb"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "PbO"
+   ]
+  ],
+  "note": "+ chì bị oxi hóa trên bề mặt tạo các oxit chì.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "chì  Pb"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "chì(ii) oxit  PbO"
+   ]
+  ],
+  "seo": "+ chì bị oxi hóa trên bề mặt tạo các oxit chì. Phương trình minh họa: 2Pb + O₂ → 2PbO."
+ },
+ "facts": [
+  [
+   "ẮC QUY",
+   "chì là vật liệu điện cực chính trong ắc quy chì-axit"
+  ],
+  [
+   "CHẮN BỨC XẠ",
+   "mật độ cao giúp chì che chắn tia X và gamma"
+  ],
+  [
+   "ĐỘC TÍNH",
+   "chì gây độc thần kinh và đặc biệt nguy hiểm với trẻ em"
+  ]
+ ],
+ "next": {
+  "name_vi": "Bitmut",
+  "symbol": "Bi",
+  "name_en": "Bismuth"
+ },
+ "en": {
+  "intro": {
+   "caption": "The symbol Pb comes from the Latin name “plumbum”."
+  },
+  "captions": {
+   "atom": "82 protons, 126 neutrons, 82 electrons",
+   "table": "group 14, period 6",
+   "compound": "forms chì(ii) oxit",
+   "reaction": "+ lead oxidizes at the surface to form lead oxides."
+  },
+  "compound": {
+   "top": "LEAD(II) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic lead(II) oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Pb : 1 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "yellow or red solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ lead oxidizes at the surface to form lead oxides.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "lead  Pb"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Lead compound  PbO"
+    ]
+   ],
+   "seo": "+ lead oxidizes at the surface to form lead oxides. Illustrative equation: 2Pb + O₂ → 2PbO."
+  },
+  "facts": [
+   [
+    "BATTERIES",
+    "lead is the main electrode material in lead-acid batteries"
+   ],
+   [
+    "RADIATION SHIELDING",
+    "its high density makes lead useful for shielding X-rays and gamma rays"
+   ],
+   [
+    "TOXICITY",
+    "lead is neurotoxic and especially harmful to children"
+   ]
+  ]
+ }
+}

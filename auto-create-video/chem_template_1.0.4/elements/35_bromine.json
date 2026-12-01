@@ -1,0 +1,201 @@
+{
+  "z": 35,
+  "symbol": "Br",
+  "name_vi": "Brom",
+  "name_en": "Bromine",
+  "mass": "79.904",
+  "neutrons": 44,
+  "shells": [
+    2,
+    8,
+    18,
+    7
+  ],
+  "group": 17,
+  "period": 4,
+  "type_vi": "phi kim, lỏng",
+  "type_en": "nonmetal, liquid",
+  "intro": {
+    "formula": [
+      [
+        "bromos",
+        "pink"
+      ]
+    ],
+    "caption": "Tên lấy từ “bromos” trong tiếng Hy Lạp, nghĩa là mùi hôi"
+  },
+  "captions": {
+    "atom": "35 proton, 44 nơtron, 35 electron",
+    "table": "Nhóm 17, thuộc họ halogen",
+    "compound": "Hai nguyên tử brom tạo phân tử Br₂ bằng liên kết đơn",
+    "reaction": "Brom phản ứng với natri tạo natri bromua"
+  },
+  "compound": {
+    "kind": "covalent",
+    "mol": "Br2",
+    "big": "Br₂",
+    "top": "PHÂN TỬ BROM",
+    "formula": [
+      [
+        "Br",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "Br",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "Br₂",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "1 liên kết cộng hóa trị đơn"
+      ],
+      [
+        "DÙNG CHUNG",
+        "blue",
+        "2 electron"
+      ],
+      [
+        "TRẠNG THÁI",
+        "purple",
+        "chất lỏng nâu đỏ ở nhiệt độ phòng"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        2,
+        "atom:Na"
+      ],
+      [
+        1,
+        "Br2"
+      ]
+    ],
+    "products": [
+      [
+        2,
+        "NaBr"
+      ]
+    ],
+    "note": "+ tạo tinh thể natri bromua",
+    "rows": [
+      [
+        "KIM LOẠI",
+        "pink",
+        "natri  Na"
+      ],
+      [
+        "HALOGEN",
+        "orange",
+        "brom  Br₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "natri bromua  NaBr"
+      ]
+    ],
+    "seo": "Brom phản ứng với natri tạo natri bromua: 2Na + Br₂ → 2NaBr. Brom là chất lỏng nâu đỏ và có tính ăn mòn, độc."
+  },
+  "facts": [
+    [
+      "TRẠNG THÁI",
+      "phi kim duy nhất ở dạng lỏng trong điều kiện phòng"
+    ],
+    [
+      "MÀU SẮC",
+      "chất lỏng nâu đỏ, hơi có màu đỏ nâu"
+    ],
+    [
+      "ỨNG DỤNG",
+      "muối bromua bạc từng được dùng trong phim ảnh"
+    ]
+  ],
+  "next": {
+    "name_vi": "Kripton",
+    "symbol": "Kr",
+    "name_en": "Krypton"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named from the Greek word “bromos”, meaning stench"
+    },
+    "captions": {
+      "atom": "35 protons, 44 neutrons, 35 electrons",
+      "table": "Group 17, a member of the halogen family",
+      "compound": "Two bromine atoms form Br₂ with a single bond",
+      "reaction": "Bromine reacts with sodium to form sodium bromide"
+    },
+    "compound": {
+      "top": "BROMINE MOLECULE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "1 single covalent bond"
+        ],
+        [
+          "SHARED",
+          "blue",
+          "2 electrons"
+        ],
+        [
+          "STATE",
+          "purple",
+          "reddish-brown liquid at room temperature"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ forms sodium bromide crystals",
+      "rows": [
+        [
+          "METAL",
+          "pink",
+          "sodium  Na"
+        ],
+        [
+          "HALOGEN",
+          "orange",
+          "bromine  Br₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "sodium bromide  NaBr"
+        ]
+      ],
+      "seo": "Bromine reacts with sodium to form sodium bromide: 2Na + Br₂ → 2NaBr. Bromine is a corrosive, toxic reddish-brown liquid."
+    },
+    "facts": [
+      [
+        "STATE",
+        "the only nonmetal that is liquid at room conditions"
+      ],
+      [
+        "COLOR",
+        "reddish-brown liquid with reddish-brown vapor"
+      ],
+      [
+        "USES",
+        "silver bromide salts were used in photographic film"
+      ]
+    ]
+  }
+}

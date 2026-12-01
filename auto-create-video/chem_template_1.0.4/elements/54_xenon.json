@@ -1,0 +1,202 @@
+{
+ "z": 54,
+ "symbol": "Xe",
+ "name_vi": "Xenon",
+ "name_en": "Xenon",
+ "mass": "131.293",
+ "neutrons": 78,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  8
+ ],
+ "group": 18,
+ "period": 5,
+ "type_vi": "khí hiếm, phi kim, khí",
+ "type_en": "noble gas, nonmetal, gas",
+ "intro": {
+  "formula": [
+   [
+    "xenos",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “xenos”, nghĩa là xa lạ."
+ },
+ "captions": {
+  "atom": "54 proton, 78 nơtron, 54 electron",
+  "table": "thuộc nhóm 18, chu kỳ 5",
+  "compound": "tạo hợp chất xenon đifluorua",
+  "reaction": "+ chỉ tạo hợp chất trong điều kiện hóa học đặc biệt."
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "XeF2",
+  "big": "XeF₂",
+  "top": "XENON ĐIFLUORUA",
+  "formula": [
+   [
+    "Xe",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "F₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "XeF₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết cộng hóa trị"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Xe : 2 F"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn không màu; hợp chất bền trong điều kiện phù hợp"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Xe"
+   ],
+   [
+    1,
+    "F2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "XeF2"
+   ]
+  ],
+  "note": "+ chỉ tạo hợp chất trong điều kiện hóa học đặc biệt.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "xenon  Xe"
+   ],
+   [
+    "FLO",
+    "orange",
+    "F₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "xenon đifluorua  XeF₂"
+   ]
+  ],
+  "seo": "+ chỉ tạo hợp chất trong điều kiện hóa học đặc biệt. Phương trình minh họa: Xe + F₂ → XeF₂."
+ },
+ "facts": [
+  [
+   "ĐÈN PHÓNG ĐIỆN",
+   "được dùng trong đèn flash và đèn xenon cường độ cao"
+  ],
+  [
+   "Y HỌC",
+   "xenon có ứng dụng gây mê trong một số bối cảnh y khoa"
+  ],
+  [
+   "KHÍ HIẾM",
+   "dù trơ tương đối, xenon vẫn tạo được một số hợp chất với flo"
+  ]
+ ],
+ "next": {
+  "name_vi": "Xesi",
+  "symbol": "Cs",
+  "name_en": "Caesium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek “xenos”, meaning stranger."
+  },
+  "captions": {
+   "atom": "54 protons, 78 neutrons, 54 electrons",
+   "table": "group 18, period 5",
+   "compound": "forms xenon đifluorua",
+   "reaction": "+ forms compounds only under special chemical conditions."
+  },
+  "compound": {
+   "top": "XENON DIFLUORIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "covalent bonding"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Xe : 2 F ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "colorless solid; stable under suitable conditions"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms compounds only under special chemical conditions.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "xenon  Xe"
+    ],
+    [
+     "FLUORINE",
+     "orange",
+     "F₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Xenon compound  XeF₂"
+    ]
+   ],
+   "seo": "+ forms compounds only under special chemical conditions. Illustrative equation: Xe + F₂ → XeF₂."
+  },
+  "facts": [
+   [
+    "DISCHARGE LAMPS",
+    "used in flash lamps and high-intensity xenon lamps"
+   ],
+   [
+    "MEDICINE",
+    "xenon has anesthetic applications in some medical settings"
+   ],
+   [
+    "NOBLE GAS",
+    "although relatively inert, xenon forms some compounds with fluorine"
+   ]
+  ]
+ }
+}

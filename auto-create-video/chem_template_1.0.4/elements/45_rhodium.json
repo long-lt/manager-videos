@@ -1,0 +1,210 @@
+{
+ "z": 45,
+ "symbol": "Rh",
+ "name_vi": "Rhodi",
+ "name_en": "Rhodium",
+ "mass": "102.90550",
+ "neutrons": 58,
+ "shells": [
+  2,
+  8,
+  18,
+  16,
+  1
+ ],
+ "group": 9,
+ "period": 5,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "rhodon",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “rhodon”, nghĩa là hoa hồng"
+ },
+ "captions": {
+  "atom": "45 proton, 58 nơtron, 45 electron",
+  "table": "Đứng đầu nhóm 9, chu kỳ 5",
+  "compound": "Rhodi có thể tạo rhodi(III) oxit Rh₂O₃ khi nung trong oxi",
+  "reaction": "Rhodi sáng bóng và có khả năng chống ăn mòn"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Rh2O3",
+  "big": "Rh₂O₃",
+  "top": "RHODI(III) OXIT",
+  "formula": [
+   [
+    "4Rh",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Rh₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "SỐ OXI HÓA",
+    "pink",
+    "rhodi có số oxi hóa +3"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "2 Rh : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "oxit rắn màu tối"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Rh"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Rh2O3"
+   ]
+  ],
+  "note": "+ tạo rhodi(III) oxit khi nung nóng",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "rhodi  Rh"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "rhodi(III) oxit  Rh₂O₃"
+   ]
+  ],
+  "seo": "Khi nung trong oxi, rhodi có thể tạo rhodi(III) oxit: 4Rh + 3O₂ → 2Rh₂O₃."
+ },
+ "facts": [
+  [
+   "BỘ CHUYỂN ĐỔI XÚC TÁC",
+   "giúp xử lý khí thải ô tô"
+  ],
+  [
+   "KIM LOẠI QUÝ",
+   "rất hiếm và có giá trị cao"
+  ],
+  [
+   "BỀ MẶT",
+   "mạ rhodi giúp tăng độ sáng và chống xỉn"
+  ]
+ ],
+ "next": {
+  "name_vi": "Paladi",
+  "symbol": "Pd",
+  "name_en": "Palladium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from the Greek “rhodon”, meaning rose"
+  },
+  "captions": {
+   "atom": "45 protons, 58 neutrons, 45 electrons",
+   "table": "Top of group 9, period 5",
+   "compound": "Rhodium can form rhodium(III) oxide Rh₂O₃ when heated in oxygen",
+   "reaction": "Rhodium is lustrous and corrosion-resistant"
+  },
+  "compound": {
+   "top": "RHODIUM(III) OXIDE",
+   "rows": [
+    [
+     "OXIDATION STATE",
+     "pink",
+     "rhodium is in the +3 state"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "2 Rh : 3 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "dark solid oxide"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms rhodium(III) oxide on heating",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "rhodium  Rh"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "rhodium(III) oxide  Rh₂O₃"
+    ]
+   ],
+   "seo": "When heated in oxygen, rhodium can form rhodium(III) oxide: 4Rh + 3O₂ → 2Rh₂O₃."
+  },
+  "facts": [
+   [
+    "CATALYTIC CONVERTERS",
+    "helps treat vehicle exhaust gases"
+   ],
+   [
+    "PRECIOUS METAL",
+    "very rare and valuable"
+   ],
+   [
+    "PLATING",
+    "rhodium plating adds shine and resists tarnishing"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "z": 52,
+ "symbol": "Te",
+ "name_vi": "Telua",
+ "name_en": "Tellurium",
+ "mass": "127.60",
+ "neutrons": 78,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  6
+ ],
+ "group": 16,
+ "period": 5,
+ "type_vi": "á kim, rắn",
+ "type_en": "metalloid, solid",
+ "intro": {
+  "formula": [
+   [
+    "tellus",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Latin “Tellus”, nghĩa là Trái Đất."
+ },
+ "captions": {
+  "atom": "52 proton, 78 nơtron, 52 electron",
+  "table": "thuộc nhóm 16, chu kỳ 5",
+  "compound": "tạo hợp chất telua đioxit",
+  "reaction": "+ tạo telua đioxit khi đốt nóng trong oxi."
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "TeO2",
+  "big": "TeO₂",
+  "top": "TELUA ĐIOXIT",
+  "formula": [
+   [
+    "Te",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "TeO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "mạng cộng hóa trị/ion trong oxit"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Te : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Te"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "TeO2"
+   ]
+  ],
+  "note": "+ tạo telua đioxit khi đốt nóng trong oxi.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "telua  Te"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "telua đioxit  TeO₂"
+   ]
+  ],
+  "seo": "+ tạo telua đioxit khi đốt nóng trong oxi. Phương trình minh họa: Te + O₂ → TeO₂."
+ },
+ "facts": [
+  [
+   "BÁN DẪN",
+   "được dùng trong một số vật liệu bán dẫn và nhiệt điện"
+  ],
+  [
+   "PIN MẶT TRỜI",
+   "cadmi telurua (CdTe) là vật liệu pin mặt trời màng mỏng"
+  ],
+  [
+   "TÍNH CHẤT",
+   "là á kim hiếm, có ánh kim và giòn"
+  ]
+ ],
+ "next": {
+  "name_vi": "Iốt",
+  "symbol": "I",
+  "name_en": "Iodine"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Latin “Tellus”, meaning Earth."
+  },
+  "captions": {
+   "atom": "52 protons, 78 neutrons, 52 electrons",
+   "table": "group 16, period 5",
+   "compound": "forms telua đioxit",
+   "reaction": "+ forms tellurium dioxide when heated in oxygen."
+  },
+  "compound": {
+   "top": "TELLURIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "covalent/ionic network in the oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Te : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms tellurium dioxide when heated in oxygen.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "tellurium  Te"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Tellurium compound  TeO₂"
+    ]
+   ],
+   "seo": "+ forms tellurium dioxide when heated in oxygen. Illustrative equation: Te + O₂ → TeO₂."
+  },
+  "facts": [
+   [
+    "SEMICONDUCTORS",
+    "used in some semiconductor and thermoelectric materials"
+   ],
+   [
+    "SOLAR CELLS",
+    "cadmium telluride (CdTe) is a thin-film solar-cell material"
+   ],
+   [
+    "PROPERTIES",
+    "a rare, brittle metalloid with a metallic sheen"
+   ]
+  ]
+ }
+}

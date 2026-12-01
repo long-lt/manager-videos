@@ -1,0 +1,182 @@
+{
+ "z": 107,
+ "symbol": "Bh",
+ "name_vi": "Bohri",
+ "name_en": "Bohrium",
+ "mass": "(270)",
+ "neutrons": 163,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  13,
+  2
+ ],
+ "group": 7,
+ "period": 7,
+ "type_vi": "kim loại chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic radioactive transition metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Bohr",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh nhà vật lý Niels Bohr."
+ },
+ "captions": {
+  "atom": "107 proton, 163 nơtron, 107 electron",
+  "table": "thuộc nhóm 7, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Bh",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Bohri có chu kỳ tồn tại ngắn và chỉ được tạo ở lượng nguyên tử; chưa có phản ứng khối được xác nhận.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Bohri có chu kỳ tồn tại ngắn và chỉ được tạo ở lượng nguyên tử; chưa có phản ứng khối được xác nhận."
+ },
+ "facts": [
+  [
+   "NGƯỜI ĐẶT TÊN",
+   "vinh danh Niels Bohr"
+  ],
+  [
+   "NHÓM 7",
+   "được xếp dưới mangan, tecneti và rheni"
+  ],
+  [
+   "TỔNG HỢP",
+   "được tạo trong phản ứng hạt nhân giữa các hạt nhân nặng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Hassi",
+  "symbol": "Hs",
+  "name_en": "Hassium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after physicist Niels Bohr."
+  },
+  "captions": {
+   "atom": "107 protons, 163 neutrons, 107 electrons",
+   "table": "group 7, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Bohrium is short-lived and produced atom by atom; no confirmed bulk reaction is available.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Bohrium is short-lived and produced atom by atom; no confirmed bulk reaction is available."
+  },
+  "facts": [
+   [
+    "NAMESAKE",
+    "honors Niels Bohr"
+   ],
+   [
+    "GROUP 7",
+    "placed below manganese, technetium and rhenium"
+   ],
+   [
+    "SYNTHESIS",
+    "made in nuclear reactions involving heavy nuclei"
+   ]
+  ]
+ }
+}

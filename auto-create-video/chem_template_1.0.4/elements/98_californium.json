@@ -1,0 +1,204 @@
+{
+ "z": 98,
+ "symbol": "Cf",
+ "name_vi": "Californi",
+ "name_en": "Californium",
+ "mass": "(251)",
+ "neutrons": 153,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  28,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "California",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo bang California và Đại học California."
+ },
+ "captions": {
+  "atom": "98 proton, 153 nơtron, 98 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất californi(iii) oxit",
+  "reaction": "+ californi có thể tạo oxit; đồng vị và hợp chất cần kiểm soát nghiêm ngặt."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Cf2O3",
+  "big": "Cf₂O₃",
+  "top": "CALIFORNI(III) OXIT",
+  "formula": [
+   [
+    "4Cf",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Cf₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit actinide"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Cf : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn; thao tác trong hệ thống chuyên dụng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Cf"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Cf2O3"
+   ]
+  ],
+  "note": "+ californi có thể tạo oxit; đồng vị và hợp chất cần kiểm soát nghiêm ngặt.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "californi  Cf"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "californi(iii) oxit  Cf₂O₃"
+   ]
+  ],
+  "seo": "+ californi có thể tạo oxit; đồng vị và hợp chất cần kiểm soát nghiêm ngặt. Phương trình minh họa: 4Cf + 3O₂ → 2Cf₂O₃."
+ },
+ "facts": [
+  [
+   "NGUỒN NƠTRON",
+   "Cf-252 là nguồn nơtron mạnh dùng trong một số thiết bị chuyên dụng"
+  ],
+  [
+   "KIỂM TRA VẬT LIỆU",
+   "nguồn nơtron californi được dùng trong một số phép đo và kiểm tra"
+  ],
+  [
+   "PHÓNG XẠ",
+   "Cf-252 phân hạch tự phát với xác suất đáng kể"
+  ]
+ ],
+ "next": {
+  "name_vi": "Einsteini",
+  "symbol": "Es",
+  "name_en": "Einsteinium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the state of California and the University of California."
+  },
+  "captions": {
+   "atom": "98 protons, 153 neutrons, 98 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms californi(iii) oxit",
+   "reaction": "+ californium can form oxides; its isotopes and compounds require strict controls."
+  },
+  "compound": {
+   "top": "CALIFORNIUM(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "actinide oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Cf : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid; handled in specialized systems"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ californium can form oxides; its isotopes and compounds require strict controls.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "californium  Cf"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Californium compound  Cf₂O₃"
+    ]
+   ],
+   "seo": "+ californium can form oxides; its isotopes and compounds require strict controls. Illustrative equation: 4Cf + 3O₂ → 2Cf₂O₃."
+  },
+  "facts": [
+   [
+    "NEUTRON SOURCE",
+    "Cf-252 is a strong neutron source used in specialized equipment"
+   ],
+   [
+    "MATERIAL TESTING",
+    "californium neutron sources are used in some measurements and inspections"
+   ],
+   [
+    "RADIOACTIVE",
+    "Cf-252 has a significant spontaneous-fission probability"
+   ]
+  ]
+ }
+}

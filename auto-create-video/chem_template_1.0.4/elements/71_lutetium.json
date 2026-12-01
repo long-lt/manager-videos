@@ -1,0 +1,203 @@
+{
+ "z": 71,
+ "symbol": "Lu",
+ "name_vi": "Luteti",
+ "name_en": "Lutetium",
+ "mass": "174.9668",
+ "neutrons": 104,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Lutetia",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ “Lutetia”, tên Latin của thành phố Paris."
+ },
+ "captions": {
+  "atom": "71 proton, 104 nơtron, 71 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất luteti oxit",
+  "reaction": "+ luteti tạo luteti oxit khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Lu2O3",
+  "big": "Lu₂O₃",
+  "top": "LUTETI OXIT",
+  "formula": [
+   [
+    "4Lu",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Lu₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Lu : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Lu"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Lu2O3"
+   ]
+  ],
+  "note": "+ luteti tạo luteti oxit khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "luteti  Lu"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "luteti oxit  Lu₂O₃"
+   ]
+  ],
+  "seo": "+ luteti tạo luteti oxit khi bị oxi hóa. Phương trình minh họa: 4Lu + 3O₂ → 2Lu₂O₃."
+ },
+ "facts": [
+  [
+   "Y HỌC HẠT NHÂN",
+   "Lu-177 được dùng trong một số liệu pháp điều trị đích"
+  ],
+  [
+   "XÚC TÁC",
+   "một số hợp chất luteti được dùng làm xúc tác trong tổng hợp hữu cơ"
+  ],
+  [
+   "ĐẤT HIẾM",
+   "là nguyên tố cuối của dãy lanthanide trong cách sắp xếp phổ biến"
+  ]
+ ],
+ "next": {
+  "name_vi": "Hafni",
+  "symbol": "Hf",
+  "name_en": "Hafnium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after “Lutetia”, the Latin name for Paris."
+  },
+  "captions": {
+   "atom": "71 protons, 104 neutrons, 71 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms luteti oxit",
+   "reaction": "+ lutetium forms lutetium oxide when oxidized."
+  },
+  "compound": {
+   "top": "LUTETIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Lu : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ lutetium forms lutetium oxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "lutetium  Lu"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Lutetium compound  Lu₂O₃"
+    ]
+   ],
+   "seo": "+ lutetium forms lutetium oxide when oxidized. Illustrative equation: 4Lu + 3O₂ → 2Lu₂O₃."
+  },
+  "facts": [
+   [
+    "NUCLEAR MEDICINE",
+    "Lu-177 is used in some targeted radionuclide therapies"
+   ],
+   [
+    "CATALYSTS",
+    "some lutetium compounds are catalysts in organic synthesis"
+   ],
+   [
+    "LANTHANIDES",
+    "commonly shown as the final element of the lanthanide series"
+   ]
+  ]
+ }
+}

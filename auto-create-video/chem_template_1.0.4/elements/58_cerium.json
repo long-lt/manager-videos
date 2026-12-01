@@ -1,0 +1,203 @@
+{
+ "z": 58,
+ "symbol": "Ce",
+ "name_vi": "Xeri",
+ "name_en": "Cerium",
+ "mass": "140.116",
+ "neutrons": 82,
+ "shells": [
+  2,
+  8,
+  18,
+  19,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Ceres",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo Ceres, thiên thể được phát hiện cùng thời kỳ."
+ },
+ "captions": {
+  "atom": "58 proton, 82 nơtron, 58 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất xeri đioxit",
+  "reaction": "+ xeri có thể tạo CeO₂ khi bị oxi hóa trong oxi."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "CeO2",
+  "big": "CeO₂",
+  "top": "XERI ĐIOXIT",
+  "formula": [
+   [
+    "Ce",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "CeO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Ce : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "bột rắn màu trắng ngà đến vàng nhạt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Ce"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "CeO2"
+   ]
+  ],
+  "note": "+ xeri có thể tạo CeO₂ khi bị oxi hóa trong oxi.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "xeri  Ce"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "xeri đioxit  CeO₂"
+   ]
+  ],
+  "seo": "+ xeri có thể tạo CeO₂ khi bị oxi hóa trong oxi. Phương trình minh họa: Ce + O₂ → CeO₂."
+ },
+ "facts": [
+  [
+   "ĐÁ ĐÁNH LỬA",
+   "hợp kim ferrocerium tạo tia lửa trong bật lửa"
+  ],
+  [
+   "ĐÁNH BÓNG",
+   "CeO₂ được dùng để đánh bóng kính và thủy tinh"
+  ],
+  [
+   "XÚC TÁC",
+   "xeri oxit tham gia một số hệ xúc tác xử lý khí thải"
+  ]
+ ],
+ "next": {
+  "name_vi": "Praseodymi",
+  "symbol": "Pr",
+  "name_en": "Praseodymium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Ceres, the celestial body discovered around the same period."
+  },
+  "captions": {
+   "atom": "58 protons, 82 neutrons, 58 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms xeri đioxit",
+   "reaction": "+ cerium can form CeO₂ when oxidized in oxygen."
+  },
+  "compound": {
+   "top": "CERIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Ce : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "off-white to pale-yellow solid powder"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ cerium can form CeO₂ when oxidized in oxygen.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "cerium  Ce"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Cerium compound  CeO₂"
+    ]
+   ],
+   "seo": "+ cerium can form CeO₂ when oxidized in oxygen. Illustrative equation: Ce + O₂ → CeO₂."
+  },
+  "facts": [
+   [
+    "FLINTS",
+    "ferrocerium alloy produces sparks in lighters"
+   ],
+   [
+    "POLISHING",
+    "CeO₂ is used to polish glass"
+   ],
+   [
+    "CATALYSTS",
+    "cerium oxide is used in some exhaust-treatment catalysts"
+   ]
+  ]
+ }
+}

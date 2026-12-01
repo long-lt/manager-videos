@@ -1,0 +1,201 @@
+{
+  "z": 36,
+  "symbol": "Kr",
+  "name_vi": "Kripton",
+  "name_en": "Krypton",
+  "mass": "83.798",
+  "neutrons": 48,
+  "shells": [
+    2,
+    8,
+    18,
+    8
+  ],
+  "group": 18,
+  "period": 4,
+  "type_vi": "khí hiếm, khí",
+  "type_en": "noble gas, gas",
+  "intro": {
+    "formula": [
+      [
+        "kryptos",
+        "pink"
+      ]
+    ],
+    "caption": "Tên lấy từ “kryptos” trong tiếng Hy Lạp, nghĩa là ẩn giấu"
+  },
+  "captions": {
+    "atom": "36 proton, 48 nơtron, 36 electron",
+    "table": "Nhóm 18, có lớp electron ngoài cùng bão hòa",
+    "compound": "Kr có thể tạo hợp chất hiếm KrF₂ trong điều kiện đặc biệt",
+    "reaction": "Kr kết hợp với flo trong điều kiện đặc biệt tạo KrF₂"
+  },
+  "compound": {
+    "kind": "covalent",
+    "mol": "KrF2",
+    "big": "KrF₂",
+    "top": "KRYPTON ĐIFLUORUA",
+    "formula": [
+      [
+        "Kr",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "F₂",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "KrF₂",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "liên kết cộng hóa trị trong phân tử thẳng"
+      ],
+      [
+        "TỈ LỆ",
+        "blue",
+        "1 Kr : 2 F"
+      ],
+      [
+        "ĐIỀU KIỆN",
+        "purple",
+        "hợp chất hiếm, cần điều kiện đặc biệt"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        1,
+        "atom:Kr"
+      ],
+      [
+        1,
+        "F2"
+      ]
+    ],
+    "products": [
+      [
+        1,
+        "KrF2"
+      ]
+    ],
+    "note": "chỉ xảy ra trong điều kiện đặc biệt",
+    "rows": [
+      [
+        "KHÍ HIẾM",
+        "pink",
+        "kripton  Kr"
+      ],
+      [
+        "HALOGEN",
+        "orange",
+        "flo  F₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "krypton đifluorua  KrF₂"
+      ]
+    ],
+    "seo": "Kripton là khí hiếm rất ít phản ứng; trong điều kiện đặc biệt, kripton có thể kết hợp với flo tạo krypton đifluorua KrF₂: Kr + F₂ → KrF₂."
+  },
+  "facts": [
+    [
+      "KHÍ QUYỂN",
+      "có mặt trong không khí với hàm lượng rất nhỏ"
+    ],
+    [
+      "CHIẾU SÁNG",
+      "được dùng trong một số đèn phóng điện hiệu suất cao"
+    ],
+    [
+      "LASER",
+      "một số laser dùng hỗn hợp khí krypton"
+    ]
+  ],
+  "next": {
+    "name_vi": "Rubidi",
+    "symbol": "Rb",
+    "name_en": "Rubidium"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named from the Greek word “kryptos”, meaning hidden"
+    },
+    "captions": {
+      "atom": "36 protons, 48 neutrons, 36 electrons",
+      "table": "Group 18, with a filled outer electron shell",
+      "compound": "Krypton can form the rare compound KrF₂ under special conditions",
+      "reaction": "Krypton combines with fluorine under special conditions to form KrF₂"
+    },
+    "compound": {
+      "top": "KRYPTON DIFLUORIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "covalent bonds in a linear molecule"
+        ],
+        [
+          "RATIO",
+          "blue",
+          "1 Kr : 2 F"
+        ],
+        [
+          "CONDITION",
+          "purple",
+          "rare compound, made under special conditions"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "occurs only under special conditions",
+      "rows": [
+        [
+          "NOBLE GAS",
+          "pink",
+          "krypton  Kr"
+        ],
+        [
+          "HALOGEN",
+          "orange",
+          "fluorine  F₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "krypton difluoride  KrF₂"
+        ]
+      ],
+      "seo": "Krypton is a very unreactive noble gas; under special conditions it can combine with fluorine to form krypton difluoride KrF₂: Kr + F₂ → KrF₂."
+    },
+    "facts": [
+      [
+        "ATMOSPHERE",
+        "present in air in very small amounts"
+      ],
+      [
+        "LIGHTING",
+        "used in some high-performance discharge lamps"
+      ],
+      [
+        "LASERS",
+        "some lasers use krypton gas mixtures"
+      ]
+    ]
+  }
+}

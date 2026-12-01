@@ -1,0 +1,204 @@
+{
+ "z": 89,
+ "symbol": "Ac",
+ "name_vi": "Actini",
+ "name_en": "Actinium",
+ "mass": "(227)",
+ "neutrons": 138,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "aktinos",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “aktinos”, nghĩa là tia."
+ },
+ "captions": {
+  "atom": "89 proton, 138 nơtron, 89 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất actini(iii) oxit",
+  "reaction": "+ actini tạo actini oxit khi bị oxi hóa; chỉ thao tác với kiểm soát phóng xạ."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Ac2O3",
+  "big": "Ac₂O₃",
+  "top": "ACTINI(III) OXIT",
+  "formula": [
+   [
+    "4Ac",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Ac₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại actinide"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Ac : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Ac"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Ac2O3"
+   ]
+  ],
+  "note": "+ actini tạo actini oxit khi bị oxi hóa; chỉ thao tác với kiểm soát phóng xạ.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "actini  Ac"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "actini(iii) oxit  Ac₂O₃"
+   ]
+  ],
+  "seo": "+ actini tạo actini oxit khi bị oxi hóa; chỉ thao tác với kiểm soát phóng xạ. Phương trình minh họa: 4Ac + 3O₂ → 2Ac₂O₃."
+ },
+ "facts": [
+  [
+   "PHÓNG XẠ",
+   "Ac-227 là đồng vị phổ biến được dùng làm tham chiếu"
+  ],
+  [
+   "NGUỒN ALPHA",
+   "Ac-225 được nghiên cứu trong liệu pháp alpha nhắm đích"
+  ],
+  [
+   "DÃY ACTINIDE",
+   "mở đầu dãy actinide trong bảng tuần hoàn"
+  ]
+ ],
+ "next": {
+  "name_vi": "Thori",
+  "symbol": "Th",
+  "name_en": "Thorium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek “aktinos”, meaning ray."
+  },
+  "captions": {
+   "atom": "89 protons, 138 neutrons, 89 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms actini(iii) oxit",
+   "reaction": "+ actinium forms actinium oxide on oxidation; handling requires radiological controls."
+  },
+  "compound": {
+   "top": "ACTINIUM(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "actinide metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Ac : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ actinium forms actinium oxide on oxidation; handling requires radiological controls.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "actinium  Ac"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Actinium compound  Ac₂O₃"
+    ]
+   ],
+   "seo": "+ actinium forms actinium oxide on oxidation; handling requires radiological controls. Illustrative equation: 4Ac + 3O₂ → 2Ac₂O₃."
+  },
+  "facts": [
+   [
+    "RADIOACTIVE",
+    "Ac-227 is a commonly referenced isotope"
+   ],
+   [
+    "ALPHA THERAPY",
+    "Ac-225 is studied for targeted alpha therapy"
+   ],
+   [
+    "ACTINIDES",
+    "starts the actinide series in the periodic table"
+   ]
+  ]
+ }
+}

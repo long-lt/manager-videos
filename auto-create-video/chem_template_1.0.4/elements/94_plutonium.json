@@ -1,0 +1,204 @@
+{
+ "z": 94,
+ "symbol": "Pu",
+ "name_vi": "Plutoni",
+ "name_en": "Plutonium",
+ "mass": "(244)",
+ "neutrons": 150,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  24,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 7,
+ "type_vi": "kim loại actinide phóng xạ, rắn",
+ "type_en": "radioactive actinide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Pluto",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo hành tinh Pluto, tiếp sau Neptune trong cách đặt tên."
+ },
+ "captions": {
+  "atom": "94 proton, 150 nơtron, 94 electron",
+  "table": "thuộc dãy actinide, chu kỳ 7",
+  "compound": "tạo hợp chất plutoni đioxit",
+  "reaction": "+ plutoni tạo PuO₂; mọi thao tác đòi hỏi kiểm soát phóng xạ và an toàn hạt nhân."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "PuO2",
+  "big": "PuO₂",
+  "top": "PLUTONI ĐIOXIT",
+  "formula": [
+   [
+    "Pu",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "PuO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit actinide"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Pu : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu ôliu đến nâu"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Pu"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "PuO2"
+   ]
+  ],
+  "note": "+ plutoni tạo PuO₂; mọi thao tác đòi hỏi kiểm soát phóng xạ và an toàn hạt nhân.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "plutoni  Pu"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "plutoni đioxit  PuO₂"
+   ]
+  ],
+  "seo": "+ plutoni tạo PuO₂; mọi thao tác đòi hỏi kiểm soát phóng xạ và an toàn hạt nhân. Phương trình minh họa: Pu + O₂ → PuO₂."
+ },
+ "facts": [
+  [
+   "NHIÊN LIỆU",
+   "Pu-239 là đồng vị phân hạch được dùng trong một số nhiên liệu hạt nhân"
+  ],
+  [
+   "ĐIỆN KHÔNG GIAN",
+   "Pu-238 được dùng làm nguồn nhiệt cho máy phát nhiệt điện đồng vị phóng xạ"
+  ],
+  [
+   "HÓA HỌC PHỨC TẠP",
+   "plutoni có nhiều trạng thái oxi hóa trong dung dịch"
+  ]
+ ],
+ "next": {
+  "name_vi": "Americi",
+  "symbol": "Am",
+  "name_en": "Americium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Pluto, following the naming sequence after Neptune."
+  },
+  "captions": {
+   "atom": "94 protons, 150 neutrons, 94 electrons",
+   "table": "in the actinide series, period 7",
+   "compound": "forms plutoni đioxit",
+   "reaction": "+ plutonium forms PuO₂; all handling requires radiological and nuclear-safety controls."
+  },
+  "compound": {
+   "top": "PLUTONIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "actinide oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Pu : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "olive to brown solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ plutonium forms PuO₂; all handling requires radiological and nuclear-safety controls.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "plutonium  Pu"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Plutonium compound  PuO₂"
+    ]
+   ],
+   "seo": "+ plutonium forms PuO₂; all handling requires radiological and nuclear-safety controls. Illustrative equation: Pu + O₂ → PuO₂."
+  },
+  "facts": [
+   [
+    "NUCLEAR FUEL",
+    "Pu-239 is a fissile isotope used in some nuclear fuels"
+   ],
+   [
+    "SPACE POWER",
+    "Pu-238 is used as a heat source in radioisotope thermoelectric generators"
+   ],
+   [
+    "COMPLEX CHEMISTRY",
+    "plutonium has several oxidation states in solution"
+   ]
+  ]
+ }
+}

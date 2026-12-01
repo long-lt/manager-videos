@@ -1,0 +1,215 @@
+{
+ "z": 55,
+ "symbol": "Cs",
+ "name_vi": "Xesi",
+ "name_en": "Caesium",
+ "mass": "132.90545196",
+ "neutrons": 78,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  8,
+  1
+ ],
+ "group": 1,
+ "period": 6,
+ "type_vi": "kim loại kiềm, rắn",
+ "type_en": "alkali metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "caesius",
+    "pink"
+   ]
+  ],
+  "caption": "Tên gắn với tiếng Latin “caesius”, chỉ màu xanh da trời."
+ },
+ "captions": {
+  "atom": "55 proton, 78 nơtron, 55 electron",
+  "table": "thuộc nhóm 1, chu kỳ 6",
+  "compound": "tạo hợp chất xesi hiđroxit",
+  "reaction": "+ phản ứng rất mãnh liệt với nước, giải phóng hiđro."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "CsOH",
+  "big": "CsOH",
+  "top": "XESI HIĐROXIT",
+  "formula": [
+   [
+    "2Cs",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "2H₂O",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2CsOH",
+    "blue"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "H₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion trong tinh thể CsOH"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "Cs nhường 1 electron tạo Cs⁺"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn; tan mạnh trong nước"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Cs"
+   ],
+   [
+    2,
+    "H2O"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "CsOH"
+   ],
+   [
+    1,
+    "H2"
+   ]
+  ],
+  "note": "+ phản ứng rất mãnh liệt với nước, giải phóng hiđro.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "xesi  Cs"
+   ],
+   [
+    "NƯỚC",
+    "orange",
+    "H₂O"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "xesi hiđroxit  CsOH"
+   ]
+  ],
+  "seo": "+ phản ứng rất mãnh liệt với nước, giải phóng hiđro. Phương trình minh họa: 2Cs + 2H₂O → 2CsOH + H₂."
+ },
+ "facts": [
+  [
+   "ĐỒNG HỒ NGUYÊN TỬ",
+   "đồng hồ nguyên tử caesi là chuẩn tần số quan trọng"
+  ],
+  [
+   "KIM LOẠI MỀM",
+   "là kim loại rất mềm và có nhiệt độ nóng chảy thấp"
+  ],
+  [
+   "PHẢN ỨNG",
+   "caesi phản ứng dữ dội với nước và cần được bảo quản tránh ẩm"
+  ]
+ ],
+ "next": {
+  "name_vi": "Bari",
+  "symbol": "Ba",
+  "name_en": "Barium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Latin “caesius”, referring to sky blue."
+  },
+  "captions": {
+   "atom": "55 protons, 78 neutrons, 55 electrons",
+   "table": "group 1, period 6",
+   "compound": "forms xesi hiđroxit",
+   "reaction": "+ reacts very vigorously with water, releasing hydrogen."
+  },
+  "compound": {
+   "top": "CAESIUM HYDROXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bonding in CsOH crystal"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "Cs donates one electron to form Cs⁺"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid; highly soluble in water"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ reacts very vigorously with water, releasing hydrogen.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "caesium  Cs"
+    ],
+    [
+     "WATER",
+     "orange",
+     "H₂O"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Caesium compound  CsOH"
+    ]
+   ],
+   "seo": "+ reacts very vigorously with water, releasing hydrogen. Illustrative equation: 2Cs + 2H₂O → 2CsOH + H₂."
+  },
+  "facts": [
+   [
+    "ATOMIC CLOCKS",
+    "cesium atomic clocks are an important frequency standard"
+   ],
+   [
+    "SOFT METAL",
+    "a very soft metal with a low melting point"
+   ],
+   [
+    "REACTIVITY",
+    "cesium reacts violently with water and must be kept away from moisture"
+   ]
+  ]
+ }
+}

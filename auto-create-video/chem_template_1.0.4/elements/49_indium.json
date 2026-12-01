@@ -1,0 +1,210 @@
+{
+ "z": 49,
+ "symbol": "In",
+ "name_vi": "Indi",
+ "name_en": "Indium",
+ "mass": "114.818",
+ "neutrons": 66,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  3
+ ],
+ "group": 13,
+ "period": 5,
+ "type_vi": "kim loại sau chuyển tiếp, rắn",
+ "type_en": "post-transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "indigo",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "line",
+    "blue"
+   ]
+  ],
+  "caption": "Tên gọi lấy từ vạch màu chàm trong phổ phát xạ của nguyên tố"
+ },
+ "captions": {
+  "atom": "49 proton, 66 nơtron, 49 electron",
+  "table": "Đứng đầu nhóm 13, chu kỳ 5",
+  "compound": "Indi tạo indi(III) oxit In₂O₃ khi bị oxi hóa",
+  "reaction": "Indi rất mềm và có nhiệt độ nóng chảy thấp"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "In2O3",
+  "big": "In₂O₃",
+  "top": "INDI(III) OXIT",
+  "formula": [
+   [
+    "4In",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2In₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "SỐ OXI HÓA",
+    "pink",
+    "indi có số oxi hóa +3"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "2 In : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu vàng nhạt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:In"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "In2O3"
+   ]
+  ],
+  "note": "+ tạo indi(III) oxit",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "indi  In"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "indi(III) oxit  In₂O₃"
+   ]
+  ],
+  "seo": "Indi bị oxi hóa khi đun nóng trong oxi, tạo In₂O₃: 4In + 3O₂ → 2In₂O₃."
+ },
+ "facts": [
+  [
+   "MÀN HÌNH CẢM ỨNG",
+   "oxit indi-thiếc (ITO) dẫn điện và trong suốt"
+  ],
+  [
+   "ĐỘ MỀM",
+   "có thể để lại vết trên giấy khi miết"
+  ],
+  [
+   "NHIỆT ĐỘ NÓNG CHẢY",
+   "≈156,6°C"
+  ]
+ ],
+ "next": {
+  "name_vi": "Thiếc",
+  "symbol": "Sn",
+  "name_en": "Tin"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the indigo spectral line in its emission spectrum"
+  },
+  "captions": {
+   "atom": "49 protons, 66 neutrons, 49 electrons",
+   "table": "Top of group 13, period 5",
+   "compound": "Indium forms indium(III) oxide In₂O₃ when oxidized",
+   "reaction": "Indium is very soft and has a low melting point"
+  },
+  "compound": {
+   "top": "INDIUM(III) OXIDE",
+   "rows": [
+    [
+     "OXIDATION STATE",
+     "pink",
+     "indium is in the +3 state"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "2 In : 3 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "pale yellow solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms indium(III) oxide",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "indium  In"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "indium(III) oxide  In₂O₃"
+    ]
+   ],
+   "seo": "Indium oxidizes when heated in oxygen, forming In₂O₃: 4In + 3O₂ → 2In₂O₃."
+  },
+  "facts": [
+   [
+    "TOUCHSCREENS",
+    "indium tin oxide (ITO) is transparent and conductive"
+   ],
+   [
+    "SOFTNESS",
+    "can leave a mark on paper when rubbed"
+   ],
+   [
+    "MELTING POINT",
+    "≈156.6°C"
+   ]
+  ]
+ }
+}

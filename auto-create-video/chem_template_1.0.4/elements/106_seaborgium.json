@@ -1,0 +1,182 @@
+{
+ "z": 106,
+ "symbol": "Sg",
+ "name_vi": "Seaborgi",
+ "name_en": "Seaborgium",
+ "mass": "(269)",
+ "neutrons": 163,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  12,
+  2
+ ],
+ "group": 6,
+ "period": 7,
+ "type_vi": "kim loại chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic radioactive transition metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Seaborg",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh nhà hóa học hạt nhân Glenn T. Seaborg."
+ },
+ "captions": {
+  "atom": "106 proton, 163 nơtron, 106 electron",
+  "table": "thuộc nhóm 6, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Sg",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Seaborgi chỉ có thể nghiên cứu bằng thí nghiệm từng nguyên tử; chưa thể mô tả phản ứng khối như các kim loại thông thường.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Seaborgi chỉ có thể nghiên cứu bằng thí nghiệm từng nguyên tử; chưa thể mô tả phản ứng khối như các kim loại thông thường."
+ },
+ "facts": [
+  [
+   "NHÀ KHOA HỌC",
+   "vinh danh Glenn T. Seaborg"
+  ],
+  [
+   "NHÓM 6",
+   "được xếp cùng nhóm với crom, molypden và vonfram"
+  ],
+  [
+   "HÓA HỌC",
+   "một số thí nghiệm cho thấy hành vi tương tự nguyên tố nhóm 6"
+  ]
+ ],
+ "next": {
+  "name_vi": "Bohri",
+  "symbol": "Bh",
+  "name_en": "Bohrium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after nuclear chemist Glenn T. Seaborg."
+  },
+  "captions": {
+   "atom": "106 protons, 163 neutrons, 106 electrons",
+   "table": "group 6, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Seaborgium can only be studied in atom-at-a-time experiments; bulk reactions like those of ordinary metals cannot be described.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Seaborgium can only be studied in atom-at-a-time experiments; bulk reactions like those of ordinary metals cannot be described."
+  },
+  "facts": [
+   [
+    "SCIENTIST",
+    "honors Glenn T. Seaborg"
+   ],
+   [
+    "GROUP 6",
+    "placed with chromium, molybdenum and tungsten in group 6"
+   ],
+   [
+    "CHEMISTRY",
+    "some experiments indicate behavior similar to group-6 elements"
+   ]
+  ]
+ }
+}

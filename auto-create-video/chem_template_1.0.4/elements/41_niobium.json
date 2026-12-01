@@ -1,0 +1,210 @@
+{
+ "z": 41,
+ "symbol": "Nb",
+ "name_vi": "Niobi",
+ "name_en": "Niobium",
+ "mass": "92.90637",
+ "neutrons": 52,
+ "shells": [
+  2,
+  8,
+  18,
+  12,
+  1
+ ],
+ "group": 5,
+ "period": 5,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Niobe",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "ium",
+    "blue"
+   ]
+  ],
+  "caption": "Đặt theo Niobe, nhân vật trong thần thoại Hy Lạp"
+ },
+ "captions": {
+  "atom": "41 proton, 52 nơtron, 41 electron",
+  "table": "Đứng đầu nhóm 5, chu kỳ 5",
+  "compound": "Niobi tạo oxit Nb₂O₅ khi nung nóng trong oxi",
+  "reaction": "Niobi tạo lớp oxit bền khi phản ứng với oxi"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Nb2O5",
+  "big": "Nb₂O₅",
+  "top": "NIOBI(V) OXIT",
+  "formula": [
+   [
+    "4Nb",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "5O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Nb₂O₅",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "HỢP CHẤT",
+    "pink",
+    "niobi(V) oxit"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "2 Nb : 5 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Nb"
+   ],
+   [
+    5,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Nb2O5"
+   ]
+  ],
+  "note": "+ tạo lớp oxit bền khi nung nóng",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "niobi  Nb"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "niobi(V) oxit  Nb₂O₅"
+   ]
+  ],
+  "seo": "Khi nung nóng trong oxi, niobi tạo niobi(V) oxit Nb₂O₅: 4Nb + 5O₂ → 2Nb₂O₅."
+ },
+ "facts": [
+  [
+   "SIÊU DẪN",
+   "một số hợp kim niobi dùng trong nam châm siêu dẫn"
+  ],
+  [
+   "HỢP KIM",
+   "tăng độ bền cho thép"
+  ],
+  [
+   "NHIỆT ĐỘ NÓNG CHẢY",
+   "≈2.477°C"
+  ]
+ ],
+ "next": {
+  "name_vi": "Molypden",
+  "symbol": "Mo",
+  "name_en": "Molybdenum"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Niobe, a figure in Greek mythology"
+  },
+  "captions": {
+   "atom": "41 protons, 52 neutrons, 41 electrons",
+   "table": "Top of group 5, period 5",
+   "compound": "Niobium forms Nb₂O₅ when heated in oxygen",
+   "reaction": "Niobium forms a stable oxide layer when it reacts with oxygen"
+  },
+  "compound": {
+   "top": "NIOBIUM(V) OXIDE",
+   "rows": [
+    [
+     "COMPOUND",
+     "pink",
+     "niobium(V) oxide"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "2 Nb : 5 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms a stable oxide layer when heated",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "niobium  Nb"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "niobium(V) oxide  Nb₂O₅"
+    ]
+   ],
+   "seo": "When heated in oxygen, niobium forms niobium(V) oxide Nb₂O₅: 4Nb + 5O₂ → 2Nb₂O₅."
+  },
+  "facts": [
+   [
+    "SUPERCONDUCTIVITY",
+    "some niobium alloys are used in superconducting magnets"
+   ],
+   [
+    "ALLOYS",
+    "strengthens specialty steels"
+   ],
+   [
+    "MELTING POINT",
+    "≈2,477°C"
+   ]
+  ]
+ }
+}

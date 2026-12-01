@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoá Học 30 Giây · Bảng điều khiển</title>
+<style>
+:root{--bg:#0d0e2b;--panel:#171949;--panel2:#1f2260;--line:#33377f;--text:#eceaff;--dim:#9a9dd0;--pink:#ff5c8a;--purple:#a15cff;--blue:#3cc8ff;--green:#4be0a0;--yellow:#ffd25c;--red:#ff6b6b}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:16px;margin:0;flex:1}
+header h1 span{color:var(--pink)}
+button,select,input,textarea{font:inherit;color:var(--text)}
+button{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--purple)}
+button.primary{background:linear-gradient(90deg,var(--pink),var(--purple));border:0;font-weight:600}
+button.danger{border-color:var(--red);color:var(--red)}
+button:disabled{opacity:.5;cursor:default}
+input,select,textarea{background:#10113a;border:1px solid var(--line);border-radius:6px;padding:6px 8px;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue)}
+textarea{resize:vertical;min-height:64px}
+#app{display:grid;grid-template-columns:250px 1fr;min-height:0}
+aside{border-right:1px solid var(--line);display:grid;grid-template-rows:auto 1fr;min-height:0;background:#11133a}
+#listHead{padding:8px;border-bottom:1px solid var(--line);display:grid;gap:6px}
+#filters{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+#filters button{padding:4px 2px;font-size:11px;border-radius:6px;color:var(--dim)}
+#filters button.on{background:var(--panel2);border-color:var(--purple);color:var(--text);font-weight:700}
+#filters button[data-f="done"].on{border-color:var(--green);color:var(--green)}
+#filters button[data-f="error"].on{border-color:var(--red);color:var(--red)}
+#filters button[data-f="todo"].on{border-color:var(--yellow);color:var(--yellow)}
+#list{overflow:auto;padding:6px 8px}
+.dot.err{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.el{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:8px;cursor:pointer;border:1px solid transparent}
+.el:hover{background:var(--panel)}
+.el.sel{background:var(--panel2);border-color:var(--purple)}
+.el .z{width:26px;color:var(--dim);font-variant-numeric:tabular-nums}
+.el .sym{width:30px;font-weight:800;color:var(--pink)}
+.el .nm{flex:1;min-width:0}
+.el .nm small{display:block;color:var(--dim)}
+.dots{display:flex;gap:3px}
+.dot{font-size:10px;padding:1px 5px;border-radius:10px;border:1px solid var(--line);color:var(--dim)}
+.dot.on{background:var(--green);border-color:var(--green);color:#052;font-weight:700}
+.dot.part{border-color:var(--yellow);color:var(--yellow)}
+main{display:grid;grid-template-rows:auto auto 1fr;min-width:0;min-height:0}
+#bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+#bar label{display:flex;align-items:center;gap:5px;color:var(--dim);white-space:nowrap}
+#bar select,#bar input[type=checkbox]{width:auto}
+#tabs{display:flex;gap:2px;padding:0 12px;border-bottom:1px solid var(--line)}
+#tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;padding:10px 14px;color:var(--dim)}
+#tabs button.on{color:var(--text);border-color:var(--pink)}
+#view{overflow:auto;padding:16px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.card h3{margin:0 0 8px;font-size:14px}
+video{width:100%;max-height:560px;background:#000;border-radius:8px}
+.meta{color:var(--dim);font-size:12px;margin-top:6px}
+a{color:var(--blue)}
+.cols{display:grid;grid-template-columns:150px 1fr 1fr;gap:8px;align-items:center;margin-bottom:6px}
+.cols.h{color:var(--dim);font-size:12px;position:sticky;top:-16px;background:var(--bg);padding:6px 0;z-index:2}
+.cols4{display:grid;grid-template-columns:110px 1fr 1.3fr 1fr 1.3fr;gap:6px;align-items:center;margin-bottom:6px}
+.sec{margin:18px 0 8px;font-weight:700;color:var(--purple)}
+.basic{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.basic label{display:block;color:var(--dim);font-size:12px;margin-bottom:2px}
+.scene{margin-bottom:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip{display:inline-block;font-size:11px;padding:1px 8px;border-radius:10px;border:1px solid var(--line);color:var(--dim)}
+.chip.ok,.chip.done{color:var(--green);border-color:var(--green)}
+.chip.stale,.chip.queued{color:var(--yellow);border-color:var(--yellow)}
+.chip.missing{color:var(--dim)}
+.chip.failed,.chip.cancelled{color:var(--red);border-color:var(--red)}
+.chip.running{color:var(--blue);border-color:var(--blue)}
+.chip.own{color:var(--pink);border-color:var(--pink)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+audio{height:30px;max-width:100%}
+.previews{display:grid;gap:12px}
+.previews img{width:100%;border-radius:8px;border:1px solid var(--line)}
+pre{background:#090a22;border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto;white-space:pre-wrap;word-break:break-word;margin:0}
+footer{border-top:1px solid var(--line);background:var(--panel);display:grid;grid-template-columns:330px 1fr;height:210px}
+#joblist{overflow:auto;border-right:1px solid var(--line);padding:6px}
+.job{display:flex;gap:8px;align-items:center;padding:5px 8px;border-radius:6px;cursor:pointer}
+.job:hover,.job.sel{background:var(--panel2)}
+.job span.t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#joblog{padding:6px;display:grid;grid-template-rows:auto 1fr;min-height:0}
+#joblog pre{height:100%;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace}
+#toast{position:fixed;right:16px;bottom:230px;display:grid;gap:6px;z-index:50}
+.toastmsg{background:var(--panel2);border:1px solid var(--purple);border-radius:8px;padding:8px 12px;max-width:420px;white-space:pre-wrap}
+.toastmsg.bad{border-color:var(--red)}
+.modal{position:fixed;inset:0;background:#000a;display:grid;place-items:center;z-index:40}
+.modal .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;width:min(640px,94vw);max-height:90vh;overflow:auto}
+.hint{color:var(--dim);font-size:12px}
+.empty{color:var(--dim);padding:40px;text-align:center}
+.dirty{color:var(--yellow)}
+@media(max-width:900px){#app{grid-template-columns:1fr}aside{display:none}.cols,.cols4{grid-template-columns:1fr}footer{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1><span>⚗</span> Hoá Học 30 Giây · Bảng điều khiển</h1>
+  <span id="autoStatus" class="chip" title="Tự động quét khi mở server, thử lại nếu lỗi, lặp lại mỗi 2 tiếng">🤖 Tự động...</span>
+  <button id="btnAutoScan" title="Quét và tạo bù ngay lập tức">↻ Quét ngay</button>
+  <button id="btnAutoToggle" title="Bật / Tạm dừng tự động quét 2 tiếng">Tạm dừng</button>
+  <button id="btnNew">+ Nguyên tố</button>
+  <button id="btnSet">⚙ Cài đặt giọng &amp; Output</button>
+</header>
+<div id="app">
+  <aside>
+    <div id="listHead">
+      <div id="filters"></div>
+      <input id="elSearch" type="text" placeholder="Tìm nhanh (số, ký hiệu, tên)..." style="padding:5px 8px;font-size:12px">
+    </div>
+    <div id="list"></div>
+  </aside>
+  <main>
+    <div id="bar"></div>
+    <div id="tabs"></div>
+    <section id="view"></section>
+  </main>
+</div>
+<footer>
+  <div id="joblist"></div>
+  <div id="joblog"><div class="row" id="jobhead"></div><pre id="logpre">Chưa có công việc nào.</pre></div>
+</footer>
+<div id="toast"></div>
+<div id="modal"></div>
+
+<script>
+"use strict";
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const SCENE_NAMES = { intro: "1. Giới thiệu nguyên tố", atom: "2. Cấu tạo nguyên tử", table: "3. Vị trí trong bảng tuần hoàn", compound: "4. Liên kết hoá học", reaction: "5. Phản ứng", facts: "6. Sự thật thú vị" };
+const TABS = [["overview", "Tổng quan"], ["content", "Nội dung"], ["voice", "Lời đọc"], ["preview", "Xem trước"], ["publish", "Thumbnail & Đăng"], ["script", "Kịch bản"]];
+const BASIC = [["symbol", "Ký hiệu"], ["name_vi", "Tên (VI)"], ["name_en", "Tên (EN)"], ["type_vi", "Loại (VI)"], ["type_en", "Loại (EN)"], ["mass", "Khối lượng"],
+               ["neutrons", "Số nơtron"], ["group", "Nhóm"], ["period", "Chu kỳ"], ["shells", "Lớp vỏ (vd 2,1)"]];
+const EDGE_VOICES = ["vi-VN-HoaiMyNeural", "vi-VN-NamMinhNeural", "en-US-AndrewNeural", "en-US-AriaNeural", "en-US-GuyNeural", "en-US-JennyNeural", "en-GB-RyanNeural", "en-GB-SoniaNeural"];
+const state = { els: [], z: null, tab: "overview", cur: null, dirty: false, narr: null, jobs: [], openJob: null, logs: {}, seen: null, filter: "all", q: "" };
+
+async function api(url, method, body) {
+  const opt = { method: method || (body ? "POST" : "GET") };
+  if (body !== undefined) { opt.headers = { "Content-Type": "application/json" }; opt.body = JSON.stringify(body); }
+  const r = await fetch(url, opt); const t = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(t.error || r.statusText);
+  return t;
+}
+function toast(msg, bad) {
+  const d = document.createElement("div"); d.className = "toastmsg" + (bad ? " bad" : ""); d.textContent = msg; $("#toast").appendChild(d);
+  setTimeout(() => d.remove(), bad ? 7000 : 3500);
+}
+const getP = (o, path) => path.split(".").reduce((a, k) => (a == null ? undefined : a[k]), o);
+function setP(o, path, v) {
+  const ks = path.split("."); let a = o;
+  for (const k of ks.slice(0, -1)) { if (typeof a[k] !== "object" || a[k] === null) a[k] = {}; a = a[k]; }
+  a[ks[ks.length - 1]] = v;
+}
+const fmtSize = n => (n / 1048576).toFixed(1) + " MB";
+const fmtTime = t => new Date(t * 1000).toLocaleString("vi-VN");
+const fmtDur = s => {
+  s = Math.max(0, Math.floor(s || 0));
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+  return h > 0 ? `${h}g${String(m).padStart(2, "0")}p${String(sec).padStart(2, "0")}s` : `${m}p${String(sec).padStart(2, "0")}s`;
+};
+let autoEnabled = true;
+function renderAuto(a) {
+  autoEnabled = !!a.enabled;
+  const el = $("#autoStatus"), tb = $("#btnAutoToggle");
+  if (!el || !tb) return;
+  tb.textContent = autoEnabled ? "Tạm dừng tự động" : "Bật tự động";
+  let cls = "chip", txt = "🤖 ";
+  if (!autoEnabled || a.state === "paused") { txt += "Tự động: Tạm dừng"; }
+  else if (a.state === "running") { cls += " running"; txt += `Đang chạy tự động #${a.pass_num} (${a.pending_count} chưa xong)`; }
+  else if (a.state === "retrying") { cls += " stale"; txt += `Thử lại sau ${fmtDur(a.next_scan_in)} (${a.pending_count} chưa xong/lỗi)`; }
+  else if (a.state === "sleeping") { cls += " ok"; txt += `Quét lại sau ${fmtDur(a.next_scan_in)}`; }
+  else { cls += " running"; txt += a.note || "Đang quét..."; }
+  el.className = cls; el.textContent = txt; el.title = a.note || "";
+}
+$("#btnAutoScan").onclick = async () => {
+  const btn = $("#btnAutoScan"); btn.disabled = true;
+  try {
+    const r = await api("/api/auto/trigger", "POST", {});
+    if (Array.isArray(r.elements)) { state.els = r.elements; renderList(); }
+    renderAuto(r);
+    await pollJobs();
+    toast(r.pending_count > 0 ? `Phát hiện ${r.pending_count} nguyên tố chưa xong — đang chạy tự động` : `Đã quét xong: ${state.els.length}/${state.els.length} nguyên tố đều đã hoàn thành`);
+  } catch (e) { toast(e.message, true); }
+  finally { btn.disabled = false; }
+};
+$("#btnAutoToggle").onclick = async () => {
+  try { const r = await api("/api/auto/toggle", "POST", { enabled: !autoEnabled }); renderAuto(r); toast(r.enabled ? "Đã bật chế độ tự động" : "Đã tạm dừng chế độ tự động"); } catch (e) { toast(e.message, true); }
+};
+
+// ------------------------------------------------------------ danh sách nguyên tố
+async function loadList() {
+  state.els = (await api("/api/elements")).elements; renderList();
+  if (state.z === null && state.els.length) select(state.els[0].z);
+}
+function dot(label, ok, part) { return `<span class="dot ${ok ? "on" : part ? "part" : ""}">${label}</span>`; }
+function renderFilters() {
+  const cnt = { all: state.els.length, todo: 0, error: 0, done: 0 };
+  state.els.forEach(e => { if (cnt[e.status] !== undefined) cnt[e.status]++; });
+  const defs = [["all", "Tất cả"], ["todo", "Todo"], ["error", "Error"], ["done", "Done"]];
+  $("#filters").innerHTML = defs.map(([k, lb]) =>
+    `<button data-f="${k}" class="${state.filter === k ? "on" : ""}">${lb} (${cnt[k]})</button>`
+  ).join("");
+}
+function renderList() {
+  renderFilters();
+  const q = state.q.trim().toLowerCase();
+  const shown = state.els.filter(e => {
+    if (state.filter !== "all" && e.status !== state.filter) return false;
+    if (!q) return true;
+    return String(e.z).includes(q) || e.symbol.toLowerCase().includes(q) || e.name_vi.toLowerCase().includes(q) || e.name_en.toLowerCase().includes(q);
+  });
+  $("#list").innerHTML = shown.length ? shown.map(e => `<div class="el ${e.z === state.z ? "sel" : ""}" data-z="${e.z}" title="${esc(e.error || "")}">
+    <span class="z">${String(e.z).padStart(2, "0")}</span><span class="sym">${esc(e.symbol)}</span>
+    <span class="nm">${esc(e.name_vi)}<small>${esc(e.name_en)}</small></span>
+    <span class="dots">${e.status === "error" ? '<span class="dot err">!</span>' : ""}${dot("VI", e.vi.video, e.vi.voice > 0)}${dot("EN", e.en.video, e.en.voice > 0)}</span></div>`).join("")
+    : '<div class="hint" style="padding:16px;text-align:center">Không có nguyên tố nào.</div>';
+  const cur = state.els.find(x => x.z === state.z), bt = $("#barTitle");
+  if (cur && bt) bt.textContent = `${String(cur.z).padStart(2, "0")} · ${cur.name_vi} / ${cur.name_en}`;
+}
+$("#filters").addEventListener("click", ev => { const b = ev.target.closest("button[data-f]"); if (b) { state.filter = b.dataset.f; renderList(); } });
+$("#elSearch").addEventListener("input", ev => { state.q = ev.target.value; renderList(); });
+$("#list").addEventListener("click", ev => { const d = ev.target.closest(".el"); if (d) select(+d.dataset.z); });
+async function select(z) {
+  if (state.dirty && !confirm("Có thay đổi chưa lưu. Bỏ qua và chuyển nguyên tố?")) return;
+  state.z = z; state.cur = null; state.narr = null; state.dirty = false; renderList(); renderBar(); renderTabs(); renderView();
+}
+
+// ------------------------------------------------------------ thanh công cụ + tab
+function renderBar() {
+  const e = state.els.find(x => x.z === state.z); if (!e) { $("#bar").innerHTML = ""; return; }
+  $("#bar").innerHTML = `<b id="barTitle" style="font-size:16px">${String(e.z).padStart(2, "0")} · ${esc(e.name_vi)} / ${esc(e.name_en)}</b>
+    <label>Phạm vi <select id="cScope">
+      <option value="one">nguyên tố này</option>
+      <option value="pending">chưa xong / lỗi (bỏ qua đã xong)</option>
+      <option value="all">tất cả (làm lại hết)</option>
+    </select></label>
+    <label>Ngôn ngữ <select id="cLang"><option value="all">cả hai</option><option value="vi">tiếng Việt</option><option value="en">tiếng Anh</option></select></label>
+    <label><input type="checkbox" id="cNoVoice"> không giọng đọc</label>
+    <label>Engine <select id="cEngine"><option value="">theo cấu hình</option><option>mock</option><option>edge</option><option>espeak</option><option>files</option><option>command</option></select></label>
+    <label><input type="checkbox" id="cForce"> tạo lại giọng</label>
+    <button data-job="build" class="primary">Tạo trọn bộ ▶</button>
+    <button data-job="check">Kiểm tra</button><button data-job="preview">Ảnh xem trước</button><button data-job="tts">Tạo giọng</button>
+    <button data-job="render">Chỉ Render</button><button data-job="thumbs">Thumbnail &amp; Đăng</button><button data-job="script">Kịch bản</button>
+    <button id="btnOpenDir" title="Mở thư mục đầu ra của nguyên tố này">📂 Mở thư mục</button>`;
+}
+$("#bar").addEventListener("click", ev => {
+  const b = ev.target.closest("button[data-job]");
+  if (b) return runJob(b.dataset.job);
+  if (ev.target.id === "btnOpenDir") openOutFolder();
+});
+async function openOutFolder() {
+  if (state.z === null) return;
+  try { const r = await api("/api/open_folder/" + state.z, "POST", {}); toast("Đã mở: " + r.path); } catch (e) { toast(e.message, true); }
+}
+async function runJob(cmd) {
+  const scope = $("#cScope").value;
+  if (scope !== "one" && (cmd === "render" || cmd === "tts" || cmd === "build")) {
+    const msg = scope === "pending"
+      ? "Chạy hàng loạt cho các nguyên tố CHƯA XONG / tạo dở / bị lỗi (tự bỏ qua nguyên tố đã hoàn thành)?"
+      : "Làm lại cho TẤT CẢ nguyên tố (kể cả đã xong)? Việc này có thể mất nhiều thời gian.";
+    if (!confirm(msg)) return;
+  }
+  if (state.dirty && !confirm("Có thay đổi chưa lưu, job sẽ dùng bản đã lưu trên đĩa. Tiếp tục?")) return;
+  const target = scope === "one" ? String(state.z) : scope;
+  const body = { cmd, target, lang: $("#cLang").value, no_voice: $("#cNoVoice").checked, engine: $("#cEngine").value, force: $("#cForce").checked };
+  try { const r = await api("/api/jobs", "POST", body); state.openJob = r.id; toast("Đã thêm vào hàng đợi: " + cmd); pollJobs(); } catch (e) { toast(e.message, true); }
+}
+function renderTabs() {
+  $("#tabs").innerHTML = TABS.map(([k, n]) => `<button data-tab="${k}" class="${k === state.tab ? "on" : ""}">${n}</button>`).join("");
+}
+$("#tabs").addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  if (state.dirty && !confirm("Có thay đổi chưa lưu. Bỏ qua?")) return;
+  state.dirty = false; state.tab = b.dataset.tab; renderTabs(); renderView();
+});
+async function renderView() {
+  const v = $("#view");
+  if (state.z === null) { v.innerHTML = '<div class="empty">Chọn một nguyên tố ở bên trái.</div>'; return; }
+  try {
+    if (state.tab === "overview") await viewOverview(); else if (state.tab === "content") await viewContent();
+    else if (state.tab === "voice") await viewVoice(); else if (state.tab === "preview") await viewPreview();
+    else if (state.tab === "publish") await viewPublish(); else await viewScript();
+  } catch (e) { v.innerHTML = `<div class="empty">Lỗi: ${esc(e.message)}</div>`; }
+}
+async function ensureCur() { if (!state.cur) state.cur = await api("/api/element/" + state.z); return state.cur; }
+
+// ------------------------------------------------------------ Tổng quan
+async function viewOverview() {
+  const z = state.z, o = await api("/api/outputs/" + z); if (z !== state.z) return;
+  const card = (lang, name) => {
+    const x = o[lang], v = x.video;
+    return `<div class="card"><h3>${name}</h3>` + (v ? `<video controls preload="metadata" src="${v.url}?t=${v.mtime}"></video>
+      <div class="meta">${fmtSize(v.size)} · ${fmtTime(v.mtime)}</div>
+      <div class="row"><a href="${v.url}" download>Tải video</a>${x.srt ? `<a href="${x.srt.url}" download>Tải phụ đề .srt</a>` : ""}</div>` : '<div class="empty">Chưa có video. Bấm “Render ▶”.</div>') + "</div>";
+  };
+  $("#view").innerHTML = `<div class="row"><span class="hint">Thư mục đầu ra của nguyên tố này: <code>${esc(o.out_dir)}/</code></span>
+      <button id="openDirOverview">📂 Mở thư mục trên máy</button></div>
+    <div class="vids">${card("vi", "Tiếng Việt")}${card("en", "English")}</div>
+    <p class="hint">Bấm <b>“Tạo trọn bộ ▶”</b> để sinh đủ Video + Phụ đề .srt + Thumbnail dọc/ngang + Gói đăng bài + Kịch bản vào đúng 1 thư mục <code>${esc(o.out_dir)}/</code>.</p>`;
+}
+
+// ------------------------------------------------------------ Nội dung (form sửa JSON)
+function pair(label, path) {
+  return `<div class="cols"><span>${label}</span><input data-p="${path}" data-l="v" value="${esc(getP(state.cur, path))}">
+    <input data-p="${path}" data-l="e" value="${esc(getP(state.cur, "en." + path))}"></div>`;
+}
+function rowsGroup(title, path, hasColor) {
+  const rows = getP(state.cur, path) || [], en = getP(state.cur, "en." + path) || [];
+  const lastOf = r => (r ? r[r.length - 1] : "");
+  return `<div class="sec">${title}</div><div class="cols4 hint"><span></span><span>Nhãn (VI)</span><span>Giá trị (VI)</span><span>Label (EN)</span><span>Value (EN)</span></div>` +
+    rows.map((r, i) => `<div class="cols4"><span class="hint">dòng ${i + 1}</span>
+      <input data-g="${path}" data-i="${i}" data-f="0" data-l="v" value="${esc(r[0])}"><input data-g="${path}" data-i="${i}" data-f="1" data-l="v" value="${esc(lastOf(r))}">
+      <input data-g="${path}" data-i="${i}" data-f="0" data-l="e" value="${esc(en[i] ? en[i][0] : "")}"><input data-g="${path}" data-i="${i}" data-f="1" data-l="e" value="${esc(lastOf(en[i]))}"></div>`).join("");
+}
+async function viewContent() {
+  const c = await ensureCur();
+  $("#view").innerHTML = `<div class="row"><button class="primary" id="saveC">Lưu</button><button id="saveCheck">Lưu và kiểm tra</button>
+      <button id="toggleRaw">JSON nâng cao</button><span id="dirtyMark" class="dirty"></span><span class="hint">Ctrl+S để lưu. File được sao lưu vào work/backup mỗi lần lưu.</span></div>
+    <div id="formArea"><div class="sec">Thông tin cơ bản (số hiệu z = ${c.z}, không đổi được)</div>
+    <div class="basic">${BASIC.map(([k, n]) => `<div><label>${n}</label><input data-b="${k}" value="${esc(Array.isArray(c[k]) ? c[k].join(",") : c[k])}"></div>`).join("")}</div>
+    <div class="sec">Chữ trên màn hình và lời dẫn</div>
+    <div class="cols h"><span></span><span>Tiếng Việt</span><span>English</span></div>
+    ${pair("Nguồn gốc tên (cảnh 1)", "intro.caption")}${pair("Chú thích cảnh 2", "captions.atom")}${pair("Chú thích cảnh 3", "captions.table")}
+    ${pair("Chú thích cảnh 4", "captions.compound")}${pair("Chú thích cảnh 5", "captions.reaction")}
+    ${pair("Nhãn trên đầu cảnh 4", "compound.top")}${c.compound && c.compound.big ? pair("Chữ lớn cảnh 4", "compound.big") : ""}
+    ${pair("Dòng ghi chú cảnh 5", "reaction.note")}${c.reaction && c.reaction.result ? pair("Chữ lớn cảnh 5", "reaction.result") : ""}${pair("Mô tả đăng (SEO)", "reaction.seo")}
+    ${rowsGroup("Bảng liên kết (cảnh 4)", "compound.rows")}${rowsGroup("Bảng phản ứng (cảnh 5)", "reaction.rows")}${rowsGroup("Ba sự thật (cảnh 6)", "facts")}
+    <div class="sec">Chữ lớn trên Thumbnail (tuỳ chọn, để trống sẽ dùng mặc định)</div>
+    <div class="cols h"><span></span><span>Tiếng Việt</span><span>English</span></div>
+    <div class="cols"><span>Dòng 1</span><input data-th="0" data-l="v" value="${esc((c.thumb_hook || [])[0] || "")}"><input data-th="0" data-l="e" value="${esc((getP(c, "en.thumb_hook") || [])[0] || "")}"></div>
+    <div class="cols"><span>Dòng 2</span><input data-th="1" data-l="v" value="${esc((c.thumb_hook || [])[1] || "")}"><input data-th="1" data-l="e" value="${esc((getP(c, "en.thumb_hook") || [])[1] || "")}"></div>
+    ${c.next ? `<div class="sec">Nguyên tố tiếp theo</div><div class="basic">${[["name_vi", "Tên (VI)"], ["name_en", "Tên (EN)"], ["symbol", "Ký hiệu"]].map(([k, n]) =>
+      `<div><label>${n}</label><input data-n="${k}" value="${esc(c.next[k])}"></div>`).join("")}</div>` : ""}</div>
+    <div id="rawArea" style="display:none"><textarea id="rawJson" style="min-height:60vh;font:12px ui-monospace,Menlo,Consolas,monospace"></textarea>
+    <div class="row"><button id="applyRaw">Áp dụng JSON vào form</button><span class="hint">Chưa lưu cho đến khi bấm “Lưu”.</span></div></div>`;
+}
+function markDirty() { state.dirty = true; const m = $("#dirtyMark"); if (m) m.textContent = "● chưa lưu"; }
+$("#view").addEventListener("input", ev => {
+  const t = ev.target, c = state.cur; if (!c) return;
+  if (t.dataset.p) {
+    const path = t.dataset.p; if (t.dataset.l === "v") setP(c, path, t.value); else setP(c, "en." + path, t.value);
+  } else if (t.dataset.g) {
+    const path = t.dataset.g, i = +t.dataset.i, base = getP(c, path), idx = t.dataset.f === "0" ? 0 : null;
+    const put = r => { const k = idx === null ? r.length - 1 : 0; r[k] = t.value; };
+    if (t.dataset.l === "v") put(base[i]);
+    else {
+      let en = getP(c, "en." + path); if (!Array.isArray(en)) { en = base.map(r => r.slice()); setP(c, "en." + path, en); }
+      while (en.length < base.length) en.push(base[en.length].slice());
+      put(en[i]);
+    }
+  } else if (t.dataset.b) {
+    const k = t.dataset.b, orig = c[k]; let v = t.value;
+    if (Array.isArray(orig)) v = v.split(",").map(s => s.trim()).filter(s => s !== "").map(Number).filter(n => !isNaN(n));
+    else if (typeof orig === "number") v = v === "" ? 0 : Number(v);
+    c[k] = v;
+  } else if (t.dataset.th !== undefined) {
+    const idx = +t.dataset.th, path = t.dataset.l === "v" ? "thumb_hook" : "en.thumb_hook";
+    let arr = getP(c, path); if (!Array.isArray(arr)) arr = ["", ""];
+    arr = [arr[0] || "", arr[1] || ""]; arr[idx] = t.value;
+    setP(c, path, arr);
+  } else if (t.dataset.n) { c.next[t.dataset.n] = t.value; } else if (t.dataset.nar) { markDirty(); return; } else return;
+  markDirty();
+});
+$("#view").addEventListener("click", async ev => {
+  const id = ev.target.id;
+  if (id === "saveC" || id === "saveCheck") { if (await saveCur()) { if (id === "saveCheck") checkNow(); } }
+  else if (id === "toggleRaw") {
+    const raw = $("#rawArea"), form = $("#formArea"), show = raw.style.display === "none";
+    raw.style.display = show ? "" : "none"; form.style.display = show ? "none" : ""; if (show) $("#rawJson").value = JSON.stringify(state.cur, null, 1);
+  } else if (id === "applyRaw") {
+    try { state.cur = JSON.parse($("#rawJson").value); markDirty(); viewContent().then(markDirty); } catch (e) { toast("JSON lỗi: " + e.message, true); }
+  } else if (id === "saveV") { await saveNarration(false); } else if (id === "saveVTts") { await saveNarration(true); }
+  else if (ev.target.dataset.reset) { const a = ev.target.dataset.reset; const ta = $(`textarea[data-nar="${a}"]`); ta.value = state.narr[a.split(":")[0]][a.split(":")[1]].auto; markDirty(); }
+  else if (id === "regenScript") { runJob("script"); }
+  else if (id === "regenThumbs") { runJob("thumbs"); }
+  else if (id === "openDirOverview") { openOutFolder(); }
+  else if (ev.target.dataset.copyPost) {
+    const pre = $(`#post_${ev.target.dataset.copyPost}`);
+    if (pre && navigator.clipboard) { navigator.clipboard.writeText(pre.textContent); toast("Đã sao chép thông tin đăng (" + ev.target.dataset.copyPost.toUpperCase() + ")"); }
+  }
+});
+document.addEventListener("keydown", ev => {
+  if ((ev.ctrlKey || ev.metaKey) && ev.key === "s") { ev.preventDefault(); if (state.tab === "content") saveCur(); else if (state.tab === "voice") saveNarration(false); }
+});
+async function saveCur() {
+  try {
+    const r = await api("/api/element/" + state.z, "PUT", state.cur); state.dirty = false; const m = $("#dirtyMark"); if (m) m.textContent = "";
+    toast("Đã lưu " + r.file); await loadList(); return true;
+  } catch (e) { toast("Không lưu được: " + e.message, true); return false; }
+}
+async function checkNow() {
+  try {
+    const r = await api("/api/check", "POST", { target: String(state.z) });
+    toast(r.lines.join("\n") || "Xong", !r.ok);
+  } catch (e) { toast(e.message, true); }
+}
+
+// ------------------------------------------------------------ Lời đọc
+const STATE_LABEL = { ok: "giọng đã tạo", stale: "giọng đã cũ (lời hoặc giọng đã đổi)", missing: "chưa có giọng" };
+async function viewVoice() {
+  const z = state.z; await ensureCur();
+  const [n, o] = await Promise.all([api("/api/narration/" + z), api("/api/outputs/" + z)]); if (z !== state.z) return;
+  state.narr = n;
+  const box = (lang, sid) => {
+    const d = n[lang][sid], f = o.voice[lang][sid];
+    return `<div><div class="row"><b>${lang === "vi" ? "Tiếng Việt" : "English"}</b>
+      <span class="chip ${d.override ? "own" : ""}">${d.override ? "tự viết" : "tự sinh"}</span>
+      <span class="chip ${d.state}">${STATE_LABEL[d.state]}${d.voice_sec ? ` · ${d.voice_sec}s` : ""}</span><span class="hint">ước tính ${d.est_sec}s</span></div>
+      <textarea data-nar="${lang}:${sid}">${esc(d.text)}</textarea>
+      <div class="row"><button data-reset="${lang}:${sid}">Dùng lời tự sinh</button>${f ? `<audio controls preload="none" src="${f.url}?t=${f.mtime}"></audio>` : ""}</div></div>`;
+  };
+  $("#view").innerHTML = `<div class="row"><button class="primary" id="saveV">Lưu lời đọc</button><button id="saveVTts">Lưu và tạo giọng</button><span id="dirtyMark" class="dirty"></span>
+    <span class="hint">Sửa lời rồi lưu; lời khác lời tự sinh sẽ được lưu thành “tự viết”. Tạo giọng chỉ làm lại những cảnh đã đổi.</span></div>` +
+    ["intro", "atom", "table", "compound", "reaction", "facts"].map(sid => `<div class="card scene"><h3>${SCENE_NAMES[sid]}</h3><div class="two">${box("vi", sid)}${box("en", sid)}</div></div>`).join("");
+}
+async function saveNarration(thenTts) {
+  const c = await ensureCur(); c.narration = c.narration || {};
+  document.querySelectorAll("textarea[data-nar]").forEach(ta => {
+    const [lang, sid] = ta.dataset.nar.split(":"), text = ta.value.trim(), auto = state.narr[lang][sid].auto.trim();
+    c.narration[lang] = c.narration[lang] || {};
+    if (text && text !== auto) c.narration[lang][sid] = text; else delete c.narration[lang][sid];
+    if (!Object.keys(c.narration[lang]).length) delete c.narration[lang];
+  });
+  if (!Object.keys(c.narration).length) delete c.narration;
+  if (!(await saveCur())) return;
+  if (thenTts) { try { const r = await api("/api/jobs", "POST", { cmd: "tts", target: String(state.z), lang: "all", engine: "" }); state.openJob = r.id; pollJobs(); } catch (e) { toast(e.message, true); } }
+  else renderView();
+}
+
+// ------------------------------------------------------------ Xem trước, kịch bản
+async function viewPreview() {
+  const z = state.z, o = await api("/api/outputs/" + z); if (z !== state.z) return;
+  const sheets = lang => o.previews[lang].filter(Boolean).map(f => `<img src="${f.url}?t=${f.mtime}" alt="">`).join("") || '<div class="empty">Chưa có ảnh. Bấm “Ảnh xem trước”.</div>';
+  $("#view").innerHTML = `<p class="hint">Mỗi ảnh gồm 4 khung hình cắt từ các cảnh. Bấm “Ảnh xem trước” trên thanh công cụ để tạo lại sau khi sửa nội dung.</p>
+    <div class="vids"><div class="card"><h3>Tiếng Việt</h3><div class="previews">${sheets("vi")}</div></div><div class="card"><h3>English</h3><div class="previews">${sheets("en")}</div></div></div>`;
+}
+async function viewPublish() {
+  const z = state.z, o = await api("/api/outputs/" + z); if (z !== state.z) return;
+  const col = (lang, label) => {
+    const x = o[lang];
+    const imgs = (x.thumb_doc || x.thumb_ngang) ? `<div class="two" style="margin-bottom:10px">
+      <div>${x.thumb_doc ? `<img src="${x.thumb_doc.url}?t=${x.thumb_doc.mtime}" style="width:100%;border-radius:8px;border:1px solid var(--line)" alt=""><div class="row"><a href="${x.thumb_doc.url}" download>Tải bìa dọc (9:16)</a></div>` : ""}</div>
+      <div>${x.thumb_ngang ? `<img src="${x.thumb_ngang.url}?t=${x.thumb_ngang.mtime}" style="width:100%;border-radius:8px;border:1px solid var(--line)" alt=""><div class="row"><a href="${x.thumb_ngang.url}" download>Tải bìa ngang (16:9)</a></div>` : ""}</div></div>`
+      : '<div class="empty">Chưa có thumbnail. Bấm “Tạo Thumbnail &amp; Thông tin đăng”.</div>';
+    const post = x.post ? `<div class="row"><b>Thông tin đăng (${label})</b><button data-copy-post="${lang}">Sao chép</button>${x.post_file ? `<a href="${x.post_file.url}" download>Tải .md</a>` : ""}</div><pre id="post_${lang}" style="max-height:360px">${esc(x.post)}</pre>` : "";
+    return `<div class="card"><h3>${label}</h3>${imgs}${post}</div>`;
+  };
+  $("#view").innerHTML = `<div class="row"><button class="primary" id="regenThumbs">Tạo Thumbnail &amp; Thông tin đăng</button>
+    <span class="hint">Xuất bìa dọc 1080×1920, bìa ngang 1280×720 và gói đăng bài vào <code>${esc(o.out_dir)}/{vi,en}/</code>.</span></div>
+    <div class="vids">${col("vi", "Tiếng Việt")}${col("en", "English")}</div>`;
+}
+async function viewScript() {
+  const z = state.z, r = await api("/api/script/" + z); if (z !== state.z) return;
+  $("#view").innerHTML = `<div class="row"><button id="regenScript">Sinh lại kịch bản</button><span class="hint">Kịch bản gồm bảng cảnh, lời đọc VI/EN, tiêu đề và mô tả đăng.</span></div>` +
+    (r.text ? `<pre>${esc(r.text)}</pre>` : '<div class="empty">Chưa có kịch bản. Bấm “Sinh lại kịch bản”.</div>');
+}
+
+// ------------------------------------------------------------ công việc
+const ICON = { queued: "⏳", running: "▶", done: "✔", failed: "✖", cancelled: "■" };
+function renderJobs() {
+  $("#joblist").innerHTML = state.jobs.length ? state.jobs.map(j => `<div class="job ${j.id === state.openJob ? "sel" : ""}" data-j="${j.id}">
+    <span class="chip ${j.status}">${ICON[j.status]} ${j.status}</span><span class="t">#${j.id} ${esc(j.title)}</span></div>`).join("") : '<div class="hint" style="padding:8px">Chưa có công việc.</div>';
+  const j = state.jobs.find(x => x.id === state.openJob);
+  $("#jobhead").innerHTML = j ? `<b>#${j.id} ${esc(j.title)}</b><span class="chip ${j.status}">${j.status}</span>` +
+    (j.status === "running" || j.status === "queued" ? '<button class="danger" id="cancelJob">Huỷ</button>' : "") : "";
+  const pre = $("#logpre");
+  if (j) { const stick = pre.scrollTop + pre.clientHeight >= pre.scrollHeight - 30; pre.textContent = (state.logs[j.id] || []).join("\n") || "(chưa có đầu ra)"; if (stick) pre.scrollTop = pre.scrollHeight; }
+}
+$("#joblist").addEventListener("click", ev => { const d = ev.target.closest(".job"); if (d) { state.openJob = d.dataset.j; renderJobs(); pollJobs(); } });
+$("#jobhead").addEventListener("click", async ev => { if (ev.target.id === "cancelJob") { await api("/api/jobs/" + state.openJob + "/cancel", "POST", {}); pollJobs(); } });
+let polling = false;
+async function pollJobs() {
+  if (polling) return; polling = true;
+  try {
+    const [jr, ar] = await Promise.all([api("/api/jobs"), api("/api/auto")]);
+    state.jobs = jr.jobs;
+    renderAuto(ar);
+    const j = state.jobs.find(x => x.id === state.openJob) || state.jobs[0];
+    if (j && !state.openJob) state.openJob = j.id;
+    if (j) { const have = (state.logs[j.id] = state.logs[j.id] || []); const r = await api(`/api/jobs/${j.id}?from=${have.length}`); have.push(...r.lines); }
+    const fin = state.jobs.filter(x => ["done", "failed", "cancelled"].includes(x.status));
+    if (state.seen === null) state.seen = new Set(fin.map(x => x.id));
+    else {
+      const fresh = fin.filter(x => !state.seen.has(x.id)); fresh.forEach(x => state.seen.add(x.id));
+      if (fresh.length) {
+        fresh.forEach(x => toast(`#${x.id} ${x.title}: ${x.status}`, x.status === "failed"));
+        await loadList(); if (!state.dirty && ["overview", "voice", "preview", "publish", "script"].includes(state.tab)) renderView();
+      }
+    }
+    renderJobs();
+  } catch (e) { /* mất kết nối tạm thời */ } finally { polling = false; }
+}
+setInterval(pollJobs, 1500);
+
+// ------------------------------------------------------------ hộp thoại: nguyên tố mới, cài đặt
+function modal(html) { $("#modal").innerHTML = `<div class="modal"><div class="box">${html}</div></div>`; }
+function closeModal() { $("#modal").innerHTML = ""; }
+$("#modal").addEventListener("click", ev => { if (ev.target.classList.contains("modal")) closeModal(); });
+$("#btnNew").onclick = () => {
+  const next = Math.max(0, ...state.els.map(e => e.z)) + 1;
+  modal(`<h3>Tạo nguyên tố mới từ một nguyên tố có sẵn</h3>
+    <p class="hint">Toàn bộ chữ được sao chép từ nguyên tố mẫu để bạn sửa tiếp ở tab “Nội dung”. Số liệu (khối lượng, lớp vỏ, nhóm, chu kỳ, màu phản ứng) cũng phải sửa lại. Code vẽ mới được kiểm tra với 10 nguyên tố đầu.</p>
+    <div class="basic"><div><label>Số hiệu z</label><input id="nz" type="number" value="${next}"></div><div><label>Sao chép từ</label><select id="ns">${state.els.map(e => `<option value="${e.z}">${e.z} ${esc(e.name_en)}</option>`).join("")}</select></div>
+    <div><label>Ký hiệu</label><input id="nsym"></div><div><label>Tên (VI)</label><input id="nvi"></div><div><label>Tên (EN)</label><input id="nen"></div></div>
+    <div class="row"><button class="primary" id="nok">Tạo</button><button id="ncancel">Huỷ</button></div>`);
+  $("#ncancel").onclick = closeModal;
+  $("#nok").onclick = async () => {
+    try {
+      const z = +$("#nz").value; await api("/api/element/new", "POST", { z, source: +$("#ns").value, symbol: $("#nsym").value, name_vi: $("#nvi").value, name_en: $("#nen").value });
+      closeModal(); await loadList(); state.tab = "content"; state.z = null; select(z); toast("Đã tạo nguyên tố " + z);
+    } catch (e) { toast(e.message, true); }
+  };
+};
+$("#btnSet").onclick = () => openSettings(false);
+async function openSettings(refreshVoices) {
+  const cfg = await api("/api/config"); cfg.tts = cfg.tts || {}; cfg.watermark = cfg.watermark || {};
+  const wm = typeof cfg.watermark === "string" ? { vi: cfg.watermark, en: cfg.watermark } : cfg.watermark;
+  let voices = { vi: [], en: [] }, vErr = null;
+  try {
+    voices = await api("/api/voices" + (refreshVoices ? "?refresh=1" : ""));
+  } catch (e) { vErr = e.message; }
+  const voiceSelect = (l, curVal) => {
+    const list = voices[l] || [];
+    const hasCur = list.some(v => v.id === curVal);
+    const opts = [
+      ...(!hasCur && curVal ? [`<option value="${esc(curVal)}" selected>${esc(curVal)} (hiện tại)</option>`] : []),
+      ...list.map(v => `<option value="${esc(v.id)}" ${v.id === curVal ? "selected" : ""}>${esc(v.id)} · ${esc(v.gender)}${v.locale ? ` (${esc(v.locale)})` : ""}${v.style ? ` — ${esc(v.style)}` : ""}</option>`),
+      `<option value="__custom__">— Nhập mã giọng khác... —</option>`,
+    ];
+    return `<select data-vsel="${l}">${opts.join("")}</select>
+      <input data-c="${l}.voice" value="${esc(curVal || "")}" style="margin-top:4px;${list.length ? "display:none" : ""}" placeholder="Nhập mã giọng (vd vi-VN-HoaiMyNeural)">`;
+  };
+  const blk = (l, n) => {
+    const t = cfg.tts[l] || {}, cnt = (voices[l] || []).length;
+    return `<div class="card" style="margin-bottom:10px"><h3>${n} <span class="hint">(${cnt} giọng edge-tts)</span></h3><div class="basic">
+    <div><label>Engine</label><select data-c="${l}.engine">${["edge", "espeak", "command", "files", "mock"].map(x => `<option ${t.engine === x ? "selected" : ""}>${x}</option>`).join("")}</select></div>
+    <div style="grid-column:span 2"><label>Giọng đọc (voice)</label>${voiceSelect(l, t.voice || "")}</div>
+    <div><label>Tốc độ (rate, vd +10%, -5%)</label><input data-c="${l}.rate" value="${esc(t.rate || "+0%")}"></div>
+    <div><label>Watermark</label><input data-c="wm.${l}" value="${esc(wm[l] || "")}"></div></div>
+    <div class="row" style="margin-top:8px"><button type="button" data-test-voice="${l}">▶ Nghe thử giọng này</button><audio id="vprev_${l}" controls style="display:none;flex:1"></audio></div>
+    <div style="margin-top:6px"><label class="hint">Lệnh ngoài (chỉ engine command): dùng {text_file} {out} {voice} {lang}</label><input data-c="${l}.cmd" value="${esc(t.cmd || "")}"></div></div>`;
+  };
+  modal(`<div class="row" style="justify-content:space-between"><h3 style="margin:0">Cài đặt giọng đọc &amp; Thư mục đầu ra</h3><button id="refreshV">↻ Tải lại danh sách giọng</button></div>
+    ${vErr ? `<p class="dirty">Lưu ý: ${esc(vErr)}</p>` : ""}
+    <div class="card" style="margin-bottom:10px"><h3>Thư mục đầu ra (Output)</h3>
+      <div class="row"><input id="outDirInp" style="flex:1" value="${esc(cfg.output_dir || "")}" placeholder="Mặc định: thư mục out/ trong dự án">
+        <button type="button" id="pickOutDir">📂 Chọn thư mục...</button>
+        <button type="button" id="resetOutDir">Mặc định</button></div>
+      <div class="hint">Mỗi nguyên tố sẽ được gom vào một thư mục con bên trong đường dẫn này (vd <code>01_hydrogen/</code>).</div></div>
+    ${blk("vi", "Tiếng Việt")}${blk("en", "English")}
+    <p class="hint">Danh sách giọng được tải trực tiếp từ <code>edge-tts</code>. Bấm <b>▶ Nghe thử giọng này</b> để nghe nhanh với tốc độ đang nhập trước khi lưu.</p>
+    <div class="row"><button class="primary" id="cok">Lưu cài đặt</button><button id="ccancel">Đóng</button></div>`);
+  $("#pickOutDir").onclick = async () => {
+    try {
+      const r = await api("/api/pick_folder", "POST", {});
+      if (!r.cancelled && r.path) $("#outDirInp").value = r.path;
+    } catch (e) { toast(e.message, true); }
+  };
+  $("#resetOutDir").onclick = () => { $("#outDirInp").value = ""; };
+  document.querySelectorAll("select[data-vsel]").forEach(sel => {
+    sel.onchange = () => {
+      const l = sel.dataset.vsel, inp = $(`input[data-c="${l}.voice"]`);
+      if (sel.value === "__custom__") { inp.style.display = ""; inp.focus(); }
+      else { inp.value = sel.value; inp.style.display = "none"; }
+    };
+  });
+  document.querySelectorAll("button[data-test-voice]").forEach(btn => {
+    btn.onclick = async () => {
+      const l = btn.dataset.testVoice;
+      const voice = $(`input[data-c="${l}.voice"]`).value.trim();
+      const rate = $(`input[data-c="${l}.rate"]`).value.trim() || "+0%";
+      if (!voice) return toast("Chưa chọn giọng đọc", true);
+      const oldTxt = btn.textContent; btn.disabled = true; btn.textContent = "Đang tạo mẫu...";
+      try {
+        const r = await api("/api/voice_preview", "POST", { lang: l, voice, rate });
+        const au = $(`#vprev_${l}`);
+        au.src = r.url + "?t=" + Date.now(); au.style.display = ""; au.play().catch(() => {});
+      } catch (e) { toast(e.message, true); }
+      finally { btn.disabled = false; btn.textContent = oldTxt; }
+    };
+  });
+  $("#refreshV").onclick = () => openSettings(true);
+  $("#ccancel").onclick = closeModal;
+  $("#cok").onclick = async () => {
+    document.querySelectorAll("[data-c]").forEach(el => {
+      const [a, b] = el.dataset.c.split("."); if (a === "wm") wm[b] = el.value; else { cfg.tts[a] = cfg.tts[a] || {}; if (el.value) cfg.tts[a][b] = el.value; else delete cfg.tts[a][b]; }
+    });
+    cfg.watermark = wm;
+    const od = ($("#outDirInp").value || "").trim();
+    if (od) cfg.output_dir = od; else delete cfg.output_dir;
+    try { await api("/api/config", "PUT", cfg); closeModal(); toast("Đã lưu cài đặt"); await loadList(); renderView(); } catch (e) { toast(e.message, true); }
+  };
+}
+
+loadList().then(pollJobs);
+</script>
+</body>
+</html>

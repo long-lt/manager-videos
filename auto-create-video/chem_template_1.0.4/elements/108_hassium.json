@@ -1,0 +1,182 @@
+{
+ "z": 108,
+ "symbol": "Hs",
+ "name_vi": "Hassi",
+ "name_en": "Hassium",
+ "mass": "(269)",
+ "neutrons": 161,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  14,
+  2
+ ],
+ "group": 8,
+ "period": 7,
+ "type_vi": "kim loại chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic radioactive transition metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Hassia",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ “Hassia”, tên Latin của bang Hessen ở Đức."
+ },
+ "captions": {
+  "atom": "108 proton, 161 nơtron, 108 electron",
+  "table": "thuộc nhóm 8, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Hs",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Hassi rất không bền; các thí nghiệm hóa học ở mức nguyên tử gợi ý tính chất tương tự osmi nhưng chưa có mẫu khối.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Hassi rất không bền; các thí nghiệm hóa học ở mức nguyên tử gợi ý tính chất tương tự osmi nhưng chưa có mẫu khối."
+ },
+ "facts": [
+  [
+   "ĐỊA DANH",
+   "vinh danh bang Hessen (Hassia) ở Đức"
+  ],
+  [
+   "NHÓM 8",
+   "được xếp cùng nhóm với sắt, rutheni và osmi"
+  ],
+  [
+   "HÓA HỌC",
+   "hợp chất HsO₄ được dự đoán tương tự OsO₄ nhưng nghiên cứu thực nghiệm rất hạn chế"
+  ]
+ ],
+ "next": {
+  "name_vi": "Meitneri",
+  "symbol": "Mt",
+  "name_en": "Meitnerium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after “Hassia”, the Latin name for the German state of Hesse."
+  },
+  "captions": {
+   "atom": "108 protons, 161 neutrons, 108 electrons",
+   "table": "group 8, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Hassium is highly unstable; atom-scale chemistry suggests similarities to osmium, but no bulk sample exists.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Hassium is highly unstable; atom-scale chemistry suggests similarities to osmium, but no bulk sample exists."
+  },
+  "facts": [
+   [
+    "PLACE NAME",
+    "honors the German state of Hesse (Hassia)"
+   ],
+   [
+    "GROUP 8",
+    "placed with iron, ruthenium and osmium in group 8"
+   ],
+   [
+    "CHEMISTRY",
+    "HsO₄ is predicted to resemble OsO₄, but experimental chemistry is very limited"
+   ]
+  ]
+ }
+}

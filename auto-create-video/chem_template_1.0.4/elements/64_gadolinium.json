@@ -1,0 +1,203 @@
+{
+ "z": 64,
+ "symbol": "Gd",
+ "name_vi": "Gadolini",
+ "name_en": "Gadolinium",
+ "mass": "157.25",
+ "neutrons": 94,
+ "shells": [
+  2,
+  8,
+  18,
+  25,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Gadolin",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh nhà hóa học Johan Gadolin."
+ },
+ "captions": {
+  "atom": "64 proton, 94 nơtron, 64 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất gadolini oxit",
+  "reaction": "+ gadolini bị oxi hóa tạo gadolini oxit."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Gd2O3",
+  "big": "Gd₂O₃",
+  "top": "GADOLINI OXIT",
+  "formula": [
+   [
+    "4Gd",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Gd₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Gd : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Gd"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Gd2O3"
+   ]
+  ],
+  "note": "+ gadolini bị oxi hóa tạo gadolini oxit.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "gadolini  Gd"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "gadolini oxit  Gd₂O₃"
+   ]
+  ],
+  "seo": "+ gadolini bị oxi hóa tạo gadolini oxit. Phương trình minh họa: 4Gd + 3O₂ → 2Gd₂O₃."
+ },
+ "facts": [
+  [
+   "MRI",
+   "một số chất tương phản MRI chứa gadolini ở dạng phức chelat"
+  ],
+  [
+   "TỪ TÍNH",
+   "gadolini có tính thuận từ mạnh; kim loại có điểm Curie gần nhiệt độ phòng"
+  ],
+  [
+   "HẤP THỤ NƠTRON",
+   "đồng vị Gd-157 hấp thụ nơtron rất hiệu quả"
+  ]
+ ],
+ "next": {
+  "name_vi": "Terbi",
+  "symbol": "Tb",
+  "name_en": "Terbium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named in honor of chemist Johan Gadolin."
+  },
+  "captions": {
+   "atom": "64 protons, 94 neutrons, 64 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms gadolini oxit",
+   "reaction": "+ gadolinium oxidizes to form gadolinium oxide."
+  },
+  "compound": {
+   "top": "GADOLINIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Gd : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ gadolinium oxidizes to form gadolinium oxide.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "gadolinium  Gd"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Gadolinium compound  Gd₂O₃"
+    ]
+   ],
+   "seo": "+ gadolinium oxidizes to form gadolinium oxide. Illustrative equation: 4Gd + 3O₂ → 2Gd₂O₃."
+  },
+  "facts": [
+   [
+    "MRI",
+    "some MRI contrast agents contain gadolinium in chelated form"
+   ],
+   [
+    "MAGNETISM",
+    "gadolinium is strongly paramagnetic; the metal has a Curie point near room temperature"
+   ],
+   [
+    "NEUTRON CAPTURE",
+    "Gd-157 is an exceptionally effective neutron absorber"
+   ]
+  ]
+ }
+}

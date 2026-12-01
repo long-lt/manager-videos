@@ -1,0 +1,203 @@
+{
+ "z": 77,
+ "symbol": "Ir",
+ "name_vi": "Iridi",
+ "name_en": "Iridium",
+ "mass": "192.217",
+ "neutrons": 116,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  15,
+  2
+ ],
+ "group": 9,
+ "period": 6,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "iris",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ “Iris”, nữ thần cầu vồng trong thần thoại Hy Lạp."
+ },
+ "captions": {
+  "atom": "77 proton, 116 nơtron, 77 electron",
+  "table": "thuộc nhóm 9, chu kỳ 6",
+  "compound": "tạo hợp chất iridi đioxit",
+  "reaction": "+ iridi có thể tạo lớp iridi đioxit khi bị oxi hóa trong điều kiện phù hợp."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "IrO2",
+  "big": "IrO₂",
+  "top": "IRIDI ĐIOXIT",
+  "formula": [
+   [
+    "Ir",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "IrO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại dẫn điện"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Ir : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu xanh đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Ir"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "IrO2"
+   ]
+  ],
+  "note": "+ iridi có thể tạo lớp iridi đioxit khi bị oxi hóa trong điều kiện phù hợp.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "iridi  Ir"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "iridi đioxit  IrO₂"
+   ]
+  ],
+  "seo": "+ iridi có thể tạo lớp iridi đioxit khi bị oxi hóa trong điều kiện phù hợp. Phương trình minh họa: Ir + O₂ → IrO₂."
+ },
+ "facts": [
+  [
+   "CHỐNG ĂN MÒN",
+   "iridi rất bền với ăn mòn và nhiều hóa chất"
+  ],
+  [
+   "BUGI",
+   "hợp kim iridi được dùng ở điện cực một số bugi"
+  ],
+  [
+   "ĐỊA CHẤT",
+   "dị thường iridi trong lớp địa chất được liên hệ với sự kiện va chạm thiên thạch"
+  ]
+ ],
+ "next": {
+  "name_vi": "Platin",
+  "symbol": "Pt",
+  "name_en": "Platinum"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Iris, the Greek goddess of the rainbow."
+  },
+  "captions": {
+   "atom": "77 protons, 116 neutrons, 77 electrons",
+   "table": "group 9, period 6",
+   "compound": "forms iridi đioxit",
+   "reaction": "+ iridium can form iridium dioxide under suitable oxidation conditions."
+  },
+  "compound": {
+   "top": "IRIDIUM DIOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "conductive metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Ir : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "blue-black solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ iridium can form iridium dioxide under suitable oxidation conditions.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "iridium  Ir"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Iridium compound  IrO₂"
+    ]
+   ],
+   "seo": "+ iridium can form iridium dioxide under suitable oxidation conditions. Illustrative equation: Ir + O₂ → IrO₂."
+  },
+  "facts": [
+   [
+    "CORROSION",
+    "iridium is highly resistant to corrosion and many chemicals"
+   ],
+   [
+    "SPARK PLUGS",
+    "iridium alloys are used in electrodes of some spark plugs"
+   ],
+   [
+    "GEOLOGY",
+    "iridium anomalies in geological layers are associated with an asteroid-impact event"
+   ]
+  ]
+ }
+}

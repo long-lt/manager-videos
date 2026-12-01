@@ -1,0 +1,209 @@
+{
+  "z": 34,
+  "symbol": "Se",
+  "name_vi": "Selen",
+  "name_en": "Selenium",
+  "mass": "78.971",
+  "neutrons": 46,
+  "shells": [
+    2,
+    8,
+    18,
+    6
+  ],
+  "group": 16,
+  "period": 4,
+  "type_vi": "phi kim, rắn",
+  "type_en": "nonmetal, solid",
+  "intro": {
+    "formula": [
+      [
+        "Selene",
+        "pink"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "ium",
+        "blue"
+      ]
+    ],
+    "caption": "Tên lấy từ “Selene”, nữ thần Mặt Trăng trong thần thoại Hy Lạp"
+  },
+  "captions": {
+    "atom": "34 proton, 46 nơtron, 34 electron",
+    "table": "Nhóm 16, cùng nhóm với lưu huỳnh và oxi",
+    "compound": "Selen đioxit SeO₂ là oxit của selen",
+    "reaction": "Selen cháy trong oxi tạo selen đioxit"
+  },
+  "compound": {
+    "kind": "covalent",
+    "mol": "SeO2",
+    "big": "SeO₂",
+    "top": "SELEN ĐIOXIT",
+    "formula": [
+      [
+        "Se",
+        "orange"
+      ],
+      [
+        " + ",
+        "dim"
+      ],
+      [
+        "O₂",
+        "orange"
+      ],
+      [
+        " → ",
+        "dim"
+      ],
+      [
+        "SeO₂",
+        "blue"
+      ]
+    ],
+    "rows": [
+      [
+        "LIÊN KẾT",
+        "pink",
+        "liên kết cộng hóa trị"
+      ],
+      [
+        "TỈ LỆ",
+        "blue",
+        "1 Se : 2 O"
+      ],
+      [
+        "TRẠNG THÁI",
+        "purple",
+        "chất rắn màu trắng hoặc không màu"
+      ]
+    ]
+  },
+  "reaction": {
+    "kind": "react",
+    "reactants": [
+      [
+        1,
+        "atom:Se"
+      ],
+      [
+        1,
+        "O2"
+      ]
+    ],
+    "products": [
+      [
+        1,
+        "SeO2"
+      ]
+    ],
+    "note": "+ tạo selen đioxit",
+    "rows": [
+      [
+        "PHI KIM",
+        "pink",
+        "selen  Se"
+      ],
+      [
+        "OXI",
+        "orange",
+        "O₂"
+      ],
+      [
+        "SẢN PHẨM",
+        "blue",
+        "selen đioxit  SeO₂"
+      ]
+    ],
+    "seo": "Selen phản ứng với oxi khi đun nóng, tạo selen đioxit SeO₂: Se + O₂ → SeO₂."
+  },
+  "facts": [
+    [
+      "QUANG ĐIỆN",
+      "tính chất quang dẫn được ứng dụng trong cảm biến ánh sáng"
+    ],
+    [
+      "SINH HỌC",
+      "là nguyên tố vi lượng cần thiết với lượng nhỏ"
+    ],
+    [
+      "LƯU Ý",
+      "quá nhiều selen có thể gây ngộ độc"
+    ]
+  ],
+  "next": {
+    "name_vi": "Brom",
+    "symbol": "Br",
+    "name_en": "Bromine"
+  },
+  "en": {
+    "intro": {
+      "caption": "Named after “Selene”, the Greek goddess of the Moon"
+    },
+    "captions": {
+      "atom": "34 protons, 46 neutrons, 34 electrons",
+      "table": "Group 16, in the same group as sulfur and oxygen",
+      "compound": "Selenium dioxide SeO₂ is an oxide of selenium",
+      "reaction": "Selenium burns in oxygen to form selenium dioxide"
+    },
+    "compound": {
+      "top": "SELENIUM DIOXIDE",
+      "rows": [
+        [
+          "BOND",
+          "pink",
+          "covalent bonds"
+        ],
+        [
+          "RATIO",
+          "blue",
+          "1 Se : 2 O"
+        ],
+        [
+          "STATE",
+          "purple",
+          "white or colorless solid"
+        ]
+      ]
+    },
+    "reaction": {
+      "note": "+ forms selenium dioxide",
+      "rows": [
+        [
+          "NONMETAL",
+          "pink",
+          "selenium  Se"
+        ],
+        [
+          "OXYGEN",
+          "orange",
+          "O₂"
+        ],
+        [
+          "PRODUCT",
+          "blue",
+          "selenium dioxide  SeO₂"
+        ]
+      ],
+      "seo": "When heated, selenium reacts with oxygen to form selenium dioxide SeO₂: Se + O₂ → SeO₂."
+    },
+    "facts": [
+      [
+        "PHOTOELECTRIC",
+        "its photoconductivity is used in light sensors"
+      ],
+      [
+        "BIOLOGY",
+        "an essential trace element in small amounts"
+      ],
+      [
+        "CAUTION",
+        "too much selenium can be toxic"
+      ]
+    ]
+  }
+}

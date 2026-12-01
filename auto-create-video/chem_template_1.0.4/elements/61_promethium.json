@@ -1,0 +1,203 @@
+{
+ "z": 61,
+ "symbol": "Pm",
+ "name_vi": "Prometi",
+ "name_en": "Promethium",
+ "mass": "(145)",
+ "neutrons": 84,
+ "shells": [
+  2,
+  8,
+  18,
+  23,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide phóng xạ, rắn",
+ "type_en": "radioactive lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Prometheus",
+    "pink"
+   ]
+  ],
+  "caption": "Tên được đặt theo Prometheus trong thần thoại Hy Lạp."
+ },
+ "captions": {
+  "atom": "61 proton, 84 nơtron, 61 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất prometi(iii) oxit",
+  "reaction": "+ phương trình minh họa sự oxi hóa; prometi chỉ được thao tác trong cơ sở chuyên dụng."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Pm2O3",
+  "big": "Pm₂O₃",
+  "top": "PROMETI(III) OXIT",
+  "formula": [
+   [
+    "4Pm",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Pm₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại phóng xạ"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Pm : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "dạng chất rắn chỉ được nghiên cứu ở lượng rất nhỏ"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Pm"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Pm2O3"
+   ]
+  ],
+  "note": "+ phương trình minh họa sự oxi hóa; prometi chỉ được thao tác trong cơ sở chuyên dụng.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "prometi  Pm"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "prometi(iii) oxit  Pm₂O₃"
+   ]
+  ],
+  "seo": "+ phương trình minh họa sự oxi hóa; prometi chỉ được thao tác trong cơ sở chuyên dụng. Phương trình minh họa: 4Pm + 3O₂ → 2Pm₂O₃."
+ },
+ "facts": [
+  [
+   "PHÓNG XẠ",
+   "không có đồng vị bền; Pm-145 là đồng vị tham chiếu"
+  ],
+  [
+   "NGUỒN BETA",
+   "Pm-147 từng được dùng trong một số nguồn beta chuyên dụng"
+  ],
+  [
+   "ĐỘ HIẾM",
+   "prometi rất hiếm trong tự nhiên vì các đồng vị đều phóng xạ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Samari",
+  "symbol": "Sm",
+  "name_en": "Samarium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Prometheus from Greek mythology."
+  },
+  "captions": {
+   "atom": "61 protons, 84 neutrons, 61 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms prometi(iii) oxit",
+   "reaction": "+ illustrates oxidation; promethium is handled only in specialized facilities."
+  },
+  "compound": {
+   "top": "PROMETHIUM(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "radioactive metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Pm : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid compound studied only in tiny quantities"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ illustrates oxidation; promethium is handled only in specialized facilities.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "promethium  Pm"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Promethium compound  Pm₂O₃"
+    ]
+   ],
+   "seo": "+ illustrates oxidation; promethium is handled only in specialized facilities. Illustrative equation: 4Pm + 3O₂ → 2Pm₂O₃."
+  },
+  "facts": [
+   [
+    "RADIOACTIVE",
+    "has no stable isotopes; Pm-145 is a reference nuclide"
+   ],
+   [
+    "BETA SOURCE",
+    "Pm-147 has been used in some specialized beta sources"
+   ],
+   [
+    "RARE",
+    "promethium is extremely rare in nature because all its isotopes are radioactive"
+   ]
+  ]
+ }
+}

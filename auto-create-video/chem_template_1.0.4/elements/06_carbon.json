@@ -1,0 +1,199 @@
+{
+ "z": 6,
+ "symbol": "C",
+ "name_vi": "Cacbon",
+ "name_en": "Carbon",
+ "mass": "12.011",
+ "neutrons": 6,
+ "shells": [
+  2,
+  4
+ ],
+ "group": 14,
+ "period": 2,
+ "type_vi": "phi kim, rắn",
+ "type_en": "nonmetal, solid",
+ "intro": {
+  "formula": [
+   [
+    "carbo",
+    "pink"
+   ]
+  ],
+  "caption": "Gốc Latin “carbo”: than"
+ },
+ "captions": {
+  "atom": "6 proton, 6 nơtron, 6 electron",
+  "table": "Đứng đầu nhóm 14",
+  "compound": "Cacbon kết hợp với 2 nguyên tử oxi",
+  "reaction": "Đốt cháy cacbon sinh ra CO₂"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "CO2",
+  "big": "CO₂",
+  "top": "ELECTRON DÙNG CHUNG",
+  "formula": [
+   [
+    "C",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "2O",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "CO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "2 liên kết đôi"
+   ],
+   [
+    "DÙNG CHUNG",
+    "blue",
+    "8 electron"
+   ],
+   [
+    "HÌNH DẠNG",
+    "purple",
+    "đường thẳng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:C"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "CO2"
+   ]
+  ],
+  "note": "+ nhiệt và ánh sáng",
+  "rows": [
+   [
+    "CHẤT CHÁY",
+    "pink",
+    "cacbon  C"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "khí cacbonic  CO₂"
+   ]
+  ],
+  "seo": "Cacbon cháy trong oxi tạo khí cacbonic: C + O₂ → CO₂."
+ },
+ "facts": [
+  [
+   "KIM CƯƠNG",
+   "chất tự nhiên cứng nhất"
+  ],
+  [
+   "THAN CHÌ",
+   "mềm, dẫn điện"
+  ],
+  [
+   "SỰ SỐNG",
+   "nền tảng hoá học hữu cơ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Nitơ",
+  "symbol": "N",
+  "name_en": "Nitrogen"
+ },
+ "en": {
+  "intro": {
+   "caption": "Latin “carbo”: coal"
+  },
+  "captions": {
+   "atom": "6 protons, 6 neutrons, 6 electrons",
+   "table": "Top of group 14",
+   "compound": "Carbon bonds with 2 oxygen atoms",
+   "reaction": "Burning carbon makes CO₂"
+  },
+  "compound": {
+   "top": "SHARED ELECTRONS",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "2 double bonds"
+    ],
+    [
+     "SHARED",
+     "blue",
+     "8 electrons"
+    ],
+    [
+     "SHAPE",
+     "purple",
+     "straight line"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "heat and light",
+   "rows": [
+    [
+     "FUEL",
+     "pink",
+     "carbon  C"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "carbon dioxide  CO₂"
+    ]
+   ],
+   "seo": "Carbon burns in oxygen to form carbon dioxide: C + O₂ → CO₂."
+  },
+  "facts": [
+   [
+    "DIAMOND",
+    "hardest natural material"
+   ],
+   [
+    "GRAPHITE",
+    "soft, conducts electricity"
+   ],
+   [
+    "LIFE",
+    "basis of organic chemistry"
+   ]
+  ]
+ }
+}

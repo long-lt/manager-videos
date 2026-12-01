@@ -1,0 +1,230 @@
+{
+ "z": 47,
+ "symbol": "Ag",
+ "name_vi": "Bạc",
+ "name_en": "Silver",
+ "mass": "107.8682",
+ "neutrons": 60,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  1
+ ],
+ "group": 11,
+ "period": 5,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "argent",
+    "pink"
+   ],
+   [
+    "um",
+    "blue"
+   ]
+  ],
+  "caption": "Ký hiệu Ag bắt nguồn từ tên Latin “argentum”, nghĩa là bạc"
+ },
+ "captions": {
+  "atom": "47 proton, 60 nơtron, 47 electron",
+  "table": "Đứng đầu nhóm 11, chu kỳ 5",
+  "compound": "Bạc tạo bạc sunfua Ag₂S khi bị xỉn màu bởi hợp chất chứa lưu huỳnh",
+  "reaction": "Bạc dẫn điện và dẫn nhiệt rất tốt"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Ag2S",
+  "big": "Ag₂S",
+  "top": "BẠC SUNFUA",
+  "formula": [
+   [
+    "4Ag",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "2H₂S",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Ag₂S",
+    "blue"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "2H₂O",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "HIỆN TƯỢNG",
+    "pink",
+    "bạc bị xỉn màu"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "2 Ag : 1 S"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "lớp rắn màu đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Ag"
+   ],
+   [
+    2,
+    "H2S"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Ag2S"
+   ],
+   [
+    2,
+    "H2O"
+   ]
+  ],
+  "note": "+ tạo lớp bạc sunfua màu đen trên bề mặt",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "bạc  Ag"
+   ],
+   [
+    "CHẤT CHỨA LƯU HUỲNH",
+    "orange",
+    "H₂S và O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "bạc sunfua  Ag₂S"
+   ]
+  ],
+  "seo": "Bạc có thể bị xỉn màu do phản ứng với hợp chất chứa lưu huỳnh trong không khí, tạo Ag₂S: 4Ag + 2H₂S + O₂ → 2Ag₂S + 2H₂O."
+ },
+ "facts": [
+  [
+   "DẪN ĐIỆN",
+   "có độ dẫn điện cao nhất trong các kim loại"
+  ],
+  [
+   "TRANG SỨC",
+   "dùng làm đồ trang sức và đồ dùng bạc"
+  ],
+  [
+   "XỈN MÀU",
+   "bề mặt có thể chuyển đen do Ag₂S"
+  ]
+ ],
+ "next": {
+  "name_vi": "Cadmi",
+  "symbol": "Cd",
+  "name_en": "Cadmium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The symbol Ag comes from the Latin name “argentum”, meaning silver"
+  },
+  "captions": {
+   "atom": "47 protons, 60 neutrons, 47 electrons",
+   "table": "Top of group 11, period 5",
+   "compound": "Silver forms silver sulfide Ag₂S when tarnished by sulfur-containing compounds",
+   "reaction": "Silver is an excellent conductor of electricity and heat"
+  },
+  "compound": {
+   "top": "SILVER SULFIDE",
+   "rows": [
+    [
+     "PHENOMENON",
+     "pink",
+     "silver tarnishes"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "2 Ag : 1 S"
+    ],
+    [
+     "STATE",
+     "purple",
+     "black solid layer"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms a black silver sulfide layer on the surface",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "silver  Ag"
+    ],
+    [
+     "SULFUR COMPOUND",
+     "orange",
+     "H₂S and O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "silver sulfide  Ag₂S"
+    ]
+   ],
+   "seo": "Silver can tarnish by reacting with sulfur compounds in air, forming Ag₂S: 4Ag + 2H₂S + O₂ → 2Ag₂S + 2H₂O."
+  },
+  "facts": [
+   [
+    "ELECTRICAL CONDUCTIVITY",
+    "has the highest electrical conductivity among metals"
+   ],
+   [
+    "JEWELRY",
+    "used in jewelry and silverware"
+   ],
+   [
+    "TARNISHING",
+    "the surface can darken as Ag₂S forms"
+   ]
+  ]
+ }
+}

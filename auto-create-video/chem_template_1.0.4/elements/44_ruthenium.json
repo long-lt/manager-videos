@@ -1,0 +1,210 @@
+{
+ "z": 44,
+ "symbol": "Ru",
+ "name_vi": "Rutheni",
+ "name_en": "Ruthenium",
+ "mass": "101.07",
+ "neutrons": 58,
+ "shells": [
+  2,
+  8,
+  18,
+  15,
+  1
+ ],
+ "group": 8,
+ "period": 5,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Ruthen",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên lấy từ “Ruthenia”, tên Latin lịch sử của vùng đất Nga"
+ },
+ "captions": {
+  "atom": "44 proton, 58 nơtron, 44 electron",
+  "table": "Đứng đầu nhóm 8, chu kỳ 5",
+  "compound": "Rutheni tạo rutheni đioxit RuO₂ khi bị oxi hóa",
+  "reaction": "Rutheni là kim loại thuộc nhóm platin"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "RuO2",
+  "big": "RuO₂",
+  "top": "RUTHENI(IV) ĐIOXIT",
+  "formula": [
+   [
+    "Ru",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "RuO₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "SỐ OXI HÓA",
+    "pink",
+    "rutheni có số oxi hóa +4"
+   ],
+   [
+    "TỈ LỆ",
+    "blue",
+    "1 Ru : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Ru"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "RuO2"
+   ]
+  ],
+  "note": "+ tạo lớp rutheni đioxit",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "rutheni  Ru"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "rutheni đioxit  RuO₂"
+   ]
+  ],
+  "seo": "Rutheni phản ứng với oxi khi đun nóng, tạo rutheni đioxit: Ru + O₂ → RuO₂."
+ },
+ "facts": [
+  [
+   "NHÓM PLATIN",
+   "thuộc nhóm kim loại platin quý hiếm"
+  ],
+  [
+   "CHẤT XÚC TÁC",
+   "dùng trong một số phản ứng hóa học công nghiệp"
+  ],
+  [
+   "ĐIỆN TỬ",
+   "hợp chất rutheni có ứng dụng trong linh kiện điện tử"
+  ]
+ ],
+ "next": {
+  "name_vi": "Rhodi",
+  "symbol": "Rh",
+  "name_en": "Rhodium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after “Ruthenia”, a historical Latin name for a region associated with Russia"
+  },
+  "captions": {
+   "atom": "44 protons, 58 neutrons, 44 electrons",
+   "table": "Top of group 8, period 5",
+   "compound": "Ruthenium forms ruthenium dioxide RuO₂ when oxidized",
+   "reaction": "Ruthenium is a platinum-group metal"
+  },
+  "compound": {
+   "top": "RUTHENIUM(IV) DIOXIDE",
+   "rows": [
+    [
+     "OXIDATION STATE",
+     "pink",
+     "ruthenium is in the +4 state"
+    ],
+    [
+     "RATIO",
+     "blue",
+     "1 Ru : 2 O"
+    ],
+    [
+     "STATE",
+     "purple",
+     "black solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms ruthenium dioxide",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "ruthenium  Ru"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "ruthenium dioxide  RuO₂"
+    ]
+   ],
+   "seo": "Ruthenium reacts with oxygen on heating to form ruthenium dioxide: Ru + O₂ → RuO₂."
+  },
+  "facts": [
+   [
+    "PLATINUM GROUP",
+    "one of the rare platinum-group metals"
+   ],
+   [
+    "CATALYSTS",
+    "used in some industrial chemical reactions"
+   ],
+   [
+    "ELECTRONICS",
+    "ruthenium compounds have electronic applications"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "z": 78,
+ "symbol": "Pt",
+ "name_vi": "Platin",
+ "name_en": "Platinum",
+ "mass": "195.084",
+ "neutrons": 117,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  17,
+  1
+ ],
+ "group": 10,
+ "period": 6,
+ "type_vi": "kim loại chuyển tiếp, rắn",
+ "type_en": "transition metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "platina",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Tây Ban Nha “platina”, nghĩa là bạc nhỏ."
+ },
+ "captions": {
+  "atom": "78 proton, 117 nơtron, 78 electron",
+  "table": "thuộc nhóm 10, chu kỳ 6",
+  "compound": "tạo hợp chất platin(ii) clorua",
+  "reaction": "+ platin có thể tạo platin(II) clorua khi phản ứng với clo trong điều kiện phù hợp."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "PtCl2",
+  "big": "PtCl₂",
+  "top": "PLATIN(II) CLORUA",
+  "formula": [
+   [
+    "Pt",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "Cl₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "PtCl₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Pt : 2 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "bột rắn nâu sẫm đến đen"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "atom:Pt"
+   ],
+   [
+    1,
+    "Cl2"
+   ]
+  ],
+  "products": [
+   [
+    1,
+    "PtCl2"
+   ]
+  ],
+  "note": "+ platin có thể tạo platin(II) clorua khi phản ứng với clo trong điều kiện phù hợp.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "platin  Pt"
+   ],
+   [
+    "CLO",
+    "orange",
+    "Cl₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "platin(ii) clorua  PtCl₂"
+   ]
+  ],
+  "seo": "+ platin có thể tạo platin(II) clorua khi phản ứng với clo trong điều kiện phù hợp. Phương trình minh họa: Pt + Cl₂ → PtCl₂."
+ },
+ "facts": [
+  [
+   "BỘ XÚC TÁC",
+   "platin là chất xúc tác quan trọng trong bộ xử lý khí thải ô tô"
+  ],
+  [
+   "TRANG SỨC",
+   "platin được dùng trong trang sức nhờ độ bền và tính trơ"
+  ],
+  [
+   "Y HỌC",
+   "một số thuốc hóa trị chứa hợp chất platin như cisplatin"
+  ]
+ ],
+ "next": {
+  "name_vi": "Vàng",
+  "symbol": "Au",
+  "name_en": "Gold"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Spanish “platina”, meaning little silver."
+  },
+  "captions": {
+   "atom": "78 protons, 117 neutrons, 78 electrons",
+   "table": "group 10, period 6",
+   "compound": "forms platin(ii) clorua",
+   "reaction": "+ platinum can form platinum(II) chloride when reacted with chlorine under suitable conditions."
+  },
+  "compound": {
+   "top": "PLATINUM(II) CHLORIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Pt : 2 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "dark-brown to black solid powder"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ platinum can form platinum(II) chloride when reacted with chlorine under suitable conditions.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "platinum  Pt"
+    ],
+    [
+     "CHLORINE",
+     "orange",
+     "Cl₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Platinum compound  PtCl₂"
+    ]
+   ],
+   "seo": "+ platinum can form platinum(II) chloride when reacted with chlorine under suitable conditions. Illustrative equation: Pt + Cl₂ → PtCl₂."
+  },
+  "facts": [
+   [
+    "CATALYTIC CONVERTERS",
+    "platinum is an important catalyst in automotive catalytic converters"
+   ],
+   [
+    "JEWELRY",
+    "platinum is used in jewelry for its durability and inertness"
+   ],
+   [
+    "MEDICINE",
+    "some chemotherapy drugs contain platinum compounds such as cisplatin"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "z": 67,
+ "symbol": "Ho",
+ "name_vi": "Holmi",
+ "name_en": "Holmium",
+ "mass": "164.93033",
+ "neutrons": 98,
+ "shells": [
+  2,
+  8,
+  18,
+  29,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Holmia",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ “Holmia”, tên Latin của Stockholm."
+ },
+ "captions": {
+  "atom": "67 proton, 98 nơtron, 67 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất holmi oxit",
+  "reaction": "+ holmi bị oxi hóa tạo holmi oxit."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Ho2O3",
+  "big": "Ho₂O₃",
+  "top": "HOLMI OXIT",
+  "formula": [
+   [
+    "4Ho",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Ho₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Ho : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu vàng nhạt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Ho"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Ho2O3"
+   ]
+  ],
+  "note": "+ holmi bị oxi hóa tạo holmi oxit.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "holmi  Ho"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "holmi oxit  Ho₂O₃"
+   ]
+  ],
+  "seo": "+ holmi bị oxi hóa tạo holmi oxit. Phương trình minh họa: 4Ho + 3O₂ → 2Ho₂O₃."
+ },
+ "facts": [
+  [
+   "TỪ TÍNH",
+   "holmi có mômen từ nguyên tử rất lớn"
+  ],
+  [
+   "LASER",
+   "holmium:YAG được dùng trong một số laser y khoa"
+  ],
+  [
+   "HIỆU CHUẨN",
+   "được dùng làm chuẩn bước sóng trong một số thiết bị quang học"
+  ]
+ ],
+ "next": {
+  "name_vi": "Erbi",
+  "symbol": "Er",
+  "name_en": "Erbium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from “Holmia”, the Latin name for Stockholm."
+  },
+  "captions": {
+   "atom": "67 protons, 98 neutrons, 67 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms holmi oxit",
+   "reaction": "+ holmium oxidizes to form holmium oxide."
+  },
+  "compound": {
+   "top": "HOLMIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Ho : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "pale-yellow solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ holmium oxidizes to form holmium oxide.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "holmium  Ho"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Holmium compound  Ho₂O₃"
+    ]
+   ],
+   "seo": "+ holmium oxidizes to form holmium oxide. Illustrative equation: 4Ho + 3O₂ → 2Ho₂O₃."
+  },
+  "facts": [
+   [
+    "MAGNETISM",
+    "holmium has a very large atomic magnetic moment"
+   ],
+   [
+    "LASERS",
+    "holmium:YAG is used in some medical lasers"
+   ],
+   [
+    "CALIBRATION",
+    "used for wavelength calibration in some optical instruments"
+   ]
+  ]
+ }
+}

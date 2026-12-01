@@ -1,0 +1,212 @@
+{
+ "z": 11,
+ "symbol": "Na",
+ "name_vi": "Natri",
+ "name_en": "Sodium",
+ "mass": "22.990",
+ "neutrons": 12,
+ "shells": [
+  2,
+  8,
+  1
+ ],
+ "group": 1,
+ "period": 3,
+ "type_vi": "kim loại kiềm, rắn",
+ "type_en": "alkali metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "soda",
+    "pink"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "-ium",
+    "blue"
+   ]
+  ],
+  "caption": "Tên gọi bắt nguồn từ soda; kí hiệu Na bắt nguồn từ tên Latin natrium."
+ },
+ "captions": {
+  "atom": "11 proton, 12 nơtron, 11 electron",
+  "table": "Kim loại kiềm, thuộc nhóm 1",
+  "compound": "Na nhường 1 electron cho Cl, tạo natri clorua",
+  "reaction": "Natri phản ứng với nước, giải phóng khí hiđro"
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "NaCl",
+  "big": "NaCl",
+  "top": "ELECTRON ĐƯỢC TRAO ĐỔI",
+  "formula": [
+   [
+    "Na",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "Cl",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "NaCl",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết ion"
+   ],
+   [
+    "TRAO ĐỔI",
+    "blue",
+    "Na nhường 1e, Cl nhận 1e"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "tinh thể rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Na"
+   ],
+   [
+    2,
+    "H2O"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "NaOH"
+   ],
+   [
+    1,
+    "H2"
+   ]
+  ],
+  "note": "+ giải phóng khí hiđro",
+  "rows": [
+   [
+    "KIM LOẠI",
+    "pink",
+    "natri  Na"
+   ],
+   [
+    "NƯỚC",
+    "orange",
+    "H₂O"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "natri hiđroxit + hiđro"
+   ]
+  ],
+  "seo": "Natri phản ứng với nước tạo natri hiđroxit và khí hiđro: 2Na + 2H₂O → 2NaOH + H₂."
+ },
+ "facts": [
+  [
+   "MUỐI ĂN",
+   "NaCl là natri clorua, thành phần chính của muối ăn"
+  ],
+  [
+   "ĐÈN HƠI NATRI",
+   "phát ánh sáng vàng đặc trưng"
+  ],
+  [
+   "BẢO QUẢN",
+   "kim loại natri thường được giữ ngập trong dầu"
+  ]
+ ],
+ "next": {
+  "name_vi": "Magie",
+  "symbol": "Mg",
+  "name_en": "Magnesium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from soda; the symbol Na comes from the Latin name natrium."
+  },
+  "captions": {
+   "atom": "11 protons, 12 neutrons, 11 electrons",
+   "table": "An alkali metal in group 1",
+   "compound": "Na transfers 1 electron to Cl, forming sodium chloride",
+   "reaction": "Sodium reacts with water, releasing hydrogen gas"
+  },
+  "compound": {
+   "top": "ELECTRON TRANSFER",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic bond"
+    ],
+    [
+     "TRANSFER",
+     "blue",
+     "Na gives 1e; Cl receives 1e"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white crystalline solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ releases hydrogen gas",
+   "rows": [
+    [
+     "METAL",
+     "pink",
+     "sodium  Na"
+    ],
+    [
+     "WATER",
+     "orange",
+     "H₂O"
+    ],
+    [
+     "PRODUCTS",
+     "blue",
+     "sodium hydroxide + hydrogen"
+    ]
+   ],
+   "seo": "Sodium reacts with water to form sodium hydroxide and hydrogen gas: 2Na + 2H₂O → 2NaOH + H₂."
+  },
+  "facts": [
+   [
+    "TABLE SALT",
+    "NaCl is sodium chloride, the main component of table salt"
+   ],
+   [
+    "SODIUM LAMPS",
+    "produce a characteristic yellow light"
+   ],
+   [
+    "STORAGE",
+    "metallic sodium is commonly stored under oil"
+   ]
+  ]
+ }
+}

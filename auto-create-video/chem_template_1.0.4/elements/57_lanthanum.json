@@ -1,0 +1,203 @@
+{
+ "z": 57,
+ "symbol": "La",
+ "name_vi": "Lantan",
+ "name_en": "Lanthanum",
+ "mass": "138.90547",
+ "neutrons": 82,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  9,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "lanthanein",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “lanthanein”, nghĩa là ẩn mình."
+ },
+ "captions": {
+  "atom": "57 proton, 82 nơtron, 57 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất lantan oxit",
+  "reaction": "+ lantan bị oxi hóa trong không khí tạo lantan oxit."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "La2O3",
+  "big": "La₂O₃",
+  "top": "LANTAN OXIT",
+  "formula": [
+   [
+    "4La",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2La₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại có mạng tinh thể ion"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 La : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:La"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "La2O3"
+   ]
+  ],
+  "note": "+ lantan bị oxi hóa trong không khí tạo lantan oxit.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "lantan  La"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "lantan oxit  La₂O₃"
+   ]
+  ],
+  "seo": "+ lantan bị oxi hóa trong không khí tạo lantan oxit. Phương trình minh họa: 4La + 3O₂ → 2La₂O₃."
+ },
+ "facts": [
+  [
+   "THẤU KÍNH",
+   "oxit lantan được dùng trong một số loại kính quang học"
+  ],
+  [
+   "ẮC QUY",
+   "hợp kim chứa lantan được dùng trong một số pin NiMH"
+  ],
+  [
+   "DÃY LANTHANIDE",
+   "là nguyên tố mở đầu dãy lanthanide trong cách trình bày phổ biến"
+  ]
+ ],
+ "next": {
+  "name_vi": "Xeri",
+  "symbol": "Ce",
+  "name_en": "Cerium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek “lanthanein”, meaning to lie hidden."
+  },
+  "captions": {
+   "atom": "57 protons, 82 neutrons, 57 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms lantan oxit",
+   "reaction": "+ lanthanum oxidizes in air to form lanthanum oxide."
+  },
+  "compound": {
+   "top": "LANTHANUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide with an ionic crystal lattice"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 La : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ lanthanum oxidizes in air to form lanthanum oxide.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "lanthanum  La"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Lanthanum compound  La₂O₃"
+    ]
+   ],
+   "seo": "+ lanthanum oxidizes in air to form lanthanum oxide. Illustrative equation: 4La + 3O₂ → 2La₂O₃."
+  },
+  "facts": [
+   [
+    "OPTICAL GLASS",
+    "lanthanum oxide is used in some optical glasses"
+   ],
+   [
+    "BATTERIES",
+    "lanthanum-containing alloys are used in some NiMH batteries"
+   ],
+   [
+    "LANTHANIDES",
+    "commonly presented as the first element of the lanthanide series"
+   ]
+  ]
+ }
+}

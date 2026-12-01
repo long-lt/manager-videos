@@ -1,0 +1,203 @@
+{
+ "z": 68,
+ "symbol": "Er",
+ "name_vi": "Erbi",
+ "name_en": "Erbium",
+ "mass": "167.259",
+ "neutrons": 98,
+ "shells": [
+  2,
+  8,
+  18,
+  30,
+  8,
+  2
+ ],
+ "group": 3,
+ "period": 6,
+ "type_vi": "kim loại lanthanide, rắn",
+ "type_en": "lanthanide metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "Ytterby",
+    "pink"
+   ]
+  ],
+  "caption": "Tên lấy từ làng Ytterby, nơi gắn với nhiều nguyên tố đất hiếm."
+ },
+ "captions": {
+  "atom": "68 proton, 98 nơtron, 68 electron",
+  "table": "thuộc dãy lanthanide, chu kỳ 6",
+  "compound": "tạo hợp chất erbi oxit",
+  "reaction": "+ erbi tạo erbi oxit khi bị oxi hóa."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "Er2O3",
+  "big": "Er₂O₃",
+  "top": "ERBI OXIT",
+  "formula": [
+   [
+    "4Er",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Er₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit kim loại"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Er : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu hồng nhạt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Er"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Er2O3"
+   ]
+  ],
+  "note": "+ erbi tạo erbi oxit khi bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "erbi  Er"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "erbi oxit  Er₂O₃"
+   ]
+  ],
+  "seo": "+ erbi tạo erbi oxit khi bị oxi hóa. Phương trình minh họa: 4Er + 3O₂ → 2Er₂O₃."
+ },
+ "facts": [
+  [
+   "CÁP QUANG",
+   "Er³⁺ là chất khuếch đại tín hiệu trong nhiều bộ khuếch đại quang sợi"
+  ],
+  [
+   "LASER",
+   "laser erbi được dùng trong viễn thông và một số ứng dụng y khoa"
+  ],
+  [
+   "THỦY TINH",
+   "hợp chất erbi tạo màu hồng cho một số loại thủy tinh"
+  ]
+ ],
+ "next": {
+  "name_vi": "Thuli",
+  "symbol": "Tm",
+  "name_en": "Thulium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after Ytterby, a village associated with several rare-earth elements."
+  },
+  "captions": {
+   "atom": "68 protons, 98 neutrons, 68 electrons",
+   "table": "in the lanthanide series, period 6",
+   "compound": "forms erbi oxit",
+   "reaction": "+ erbium forms erbium oxide when oxidized."
+  },
+  "compound": {
+   "top": "ERBIUM OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "metal oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Er : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "pale-pink solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ erbium forms erbium oxide when oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "erbium  Er"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Erbium compound  Er₂O₃"
+    ]
+   ],
+   "seo": "+ erbium forms erbium oxide when oxidized. Illustrative equation: 4Er + 3O₂ → 2Er₂O₃."
+  },
+  "facts": [
+   [
+    "FIBER OPTICS",
+    "Er³⁺ amplifies signals in many fiber-optic amplifiers"
+   ],
+   [
+    "LASERS",
+    "erbium lasers are used in telecommunications and some medical applications"
+   ],
+   [
+    "GLASS",
+    "erbium compounds give some glasses a pink color"
+   ]
+  ]
+ }
+}

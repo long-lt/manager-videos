@@ -1,0 +1,202 @@
+{
+ "z": 51,
+ "symbol": "Sb",
+ "name_vi": "Antimon",
+ "name_en": "Antimony",
+ "mass": "121.760",
+ "neutrons": 70,
+ "shells": [
+  2,
+  8,
+  18,
+  18,
+  5
+ ],
+ "group": 15,
+ "period": 5,
+ "type_vi": "á kim loại, rắn",
+ "type_en": "metalloid, solid",
+ "intro": {
+  "formula": [
+   [
+    "stibium",
+    "pink"
+   ]
+  ],
+  "caption": "Kí hiệu Sb bắt nguồn từ tên Latin “stibium”."
+ },
+ "captions": {
+  "atom": "51 proton, 70 nơtron, 51 electron",
+  "table": "thuộc nhóm 15, chu kỳ 5",
+  "compound": "tạo hợp chất antimon(iii) oxit",
+  "reaction": "+ tạo lớp oxit khi antimon bị oxi hóa."
+ },
+ "compound": {
+  "kind": "mixed",
+  "mol": "Sb2O3",
+  "big": "Sb₂O₃",
+  "top": "ANTIMON(III) OXIT",
+  "formula": [
+   [
+    "4Sb",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "3O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2Sb₂O₃",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "liên kết có tính ion và cộng hóa trị"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 2 Sb : 3 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn màu trắng"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    4,
+    "atom:Sb"
+   ],
+   [
+    3,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "Sb2O3"
+   ]
+  ],
+  "note": "+ tạo lớp oxit khi antimon bị oxi hóa.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "antimon  Sb"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "antimon(iii) oxit  Sb₂O₃"
+   ]
+  ],
+  "seo": "+ tạo lớp oxit khi antimon bị oxi hóa. Phương trình minh họa: 4Sb + 3O₂ → 2Sb₂O₃."
+ },
+ "facts": [
+  [
+   "HỢP KIM",
+   "được dùng trong một số hợp kim để tăng độ cứng"
+  ],
+  [
+   "CHỐNG CHÁY",
+   "một số hợp chất antimon được dùng làm chất hiệp đồng chống cháy"
+  ],
+  [
+   "KHOÁNG VẬT",
+   "stibnit (Sb₂S₃) là quặng antimon quan trọng"
+  ]
+ ],
+ "next": {
+  "name_vi": "Telua",
+  "symbol": "Te",
+  "name_en": "Tellurium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The symbol Sb comes from the Latin name “stibium”."
+  },
+  "captions": {
+   "atom": "51 protons, 70 neutrons, 51 electrons",
+   "table": "group 15, period 5",
+   "compound": "forms antimon(iii) oxit",
+   "reaction": "+ forms an oxide when antimony is oxidized."
+  },
+  "compound": {
+   "top": "ANTIMONY(III) OXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "mixed ionic and covalent bonding"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "2 Sb : 3 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "white solid"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ forms an oxide when antimony is oxidized.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "antimony  Sb"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Antimony compound  Sb₂O₃"
+    ]
+   ],
+   "seo": "+ forms an oxide when antimony is oxidized. Illustrative equation: 4Sb + 3O₂ → 2Sb₂O₃."
+  },
+  "facts": [
+   [
+    "ALLOYS",
+    "used in some alloys to increase hardness"
+   ],
+   [
+    "FLAME RETARDANTS",
+    "some antimony compounds are used as flame-retardant synergists"
+   ],
+   [
+    "ORE",
+    "stibnite (Sb₂S₃) is an important antimony ore"
+   ]
+  ]
+ }
+}

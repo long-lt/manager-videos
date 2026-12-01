@@ -1,0 +1,181 @@
+{
+ "z": 85,
+ "symbol": "At",
+ "name_vi": "Astatin",
+ "name_en": "Astatine",
+ "mass": "(210)",
+ "neutrons": 125,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  7
+ ],
+ "group": 17,
+ "period": 6,
+ "type_vi": "halogen phóng xạ, tính chất gần á kim, chưa xác định",
+ "type_en": "radioactive halogen, metalloid-like behavior, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "astatos",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Hy Lạp “astatos”, nghĩa là không ổn định."
+ },
+ "captions": {
+  "atom": "85 proton, 125 nơtron, 85 electron",
+  "table": "thuộc nhóm 17, chu kỳ 6",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "At",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Astatin cực hiếm và phóng xạ; chưa có đủ mẫu để xác lập tính chất vĩ mô hay phản ứng khối lượng lớn.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Astatin cực hiếm và phóng xạ; chưa có đủ mẫu để xác lập tính chất vĩ mô hay phản ứng khối lượng lớn."
+ },
+ "facts": [
+  [
+   "HALOGEN",
+   "nằm ở nhóm 17, phía dưới iod"
+  ],
+  [
+   "PHÓNG XẠ",
+   "mọi đồng vị astatin đều phóng xạ; At-210 là đồng vị tham chiếu"
+  ],
+  [
+   "HÓA HỌC",
+   "các dạng hóa học được nghiên cứu ở mức vết, không phải mẫu kim loại thông thường"
+  ]
+ ],
+ "next": {
+  "name_vi": "Radon",
+  "symbol": "Rn",
+  "name_en": "Radon"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Greek “astatos”, meaning unstable."
+  },
+  "captions": {
+   "atom": "85 protons, 125 neutrons, 85 electrons",
+   "table": "group 17, period 6",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Astatine is extremely rare and radioactive; there is not enough material to establish bulk properties or bulk reactions.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Astatine is extremely rare and radioactive; there is not enough material to establish bulk properties or bulk reactions."
+  },
+  "facts": [
+   [
+    "HALOGEN",
+    "is in group 17, below iodine"
+   ],
+   [
+    "RADIOACTIVE",
+    "all astatine isotopes are radioactive; At-210 is a reference nuclide"
+   ],
+   [
+    "CHEMISTRY",
+    "its chemical forms are studied at tracer scale, not as an ordinary bulk metal"
+   ]
+  ]
+ }
+}

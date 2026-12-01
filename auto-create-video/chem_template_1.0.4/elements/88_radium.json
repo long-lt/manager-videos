@@ -1,0 +1,204 @@
+{
+ "z": 88,
+ "symbol": "Ra",
+ "name_vi": "Radi",
+ "name_en": "Radium",
+ "mass": "(226)",
+ "neutrons": 138,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  18,
+  8,
+  2
+ ],
+ "group": 2,
+ "period": 7,
+ "type_vi": "kim loại kiềm thổ phóng xạ, rắn",
+ "type_en": "radioactive alkaline earth metal, solid",
+ "intro": {
+  "formula": [
+   [
+    "radius",
+    "pink"
+   ]
+  ],
+  "caption": "Tên bắt nguồn từ tiếng Latin “radius”, nghĩa là tia."
+ },
+ "captions": {
+  "atom": "88 proton, 138 nơtron, 88 electron",
+  "table": "thuộc nhóm 2, chu kỳ 7",
+  "compound": "tạo hợp chất radi monoxit",
+  "reaction": "+ radi bị oxi hóa tạo radi oxit; radi là chất phóng xạ nguy hiểm."
+ },
+ "compound": {
+  "kind": "ionic",
+  "mol": "RaO",
+  "big": "RaO",
+  "top": "RADI MONOXIT",
+  "formula": [
+   [
+    "2Ra",
+    "orange"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "O₂",
+    "orange"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "2RaO",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "oxit ion của radi"
+   ],
+   [
+    "THÀNH PHẦN",
+    "blue",
+    "tỉ lệ 1 Ra : 1 O"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chất rắn; cần kiểm soát phóng xạ nghiêm ngặt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    2,
+    "atom:Ra"
+   ],
+   [
+    1,
+    "O2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "RaO"
+   ]
+  ],
+  "note": "+ radi bị oxi hóa tạo radi oxit; radi là chất phóng xạ nguy hiểm.",
+  "rows": [
+   [
+    "NGUYÊN TỐ",
+    "pink",
+    "radi  Ra"
+   ],
+   [
+    "OXI",
+    "orange",
+    "O₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "radi monoxit  RaO"
+   ]
+  ],
+  "seo": "+ radi bị oxi hóa tạo radi oxit; radi là chất phóng xạ nguy hiểm. Phương trình minh họa: 2Ra + O₂ → 2RaO."
+ },
+ "facts": [
+  [
+   "PHÓNG XẠ",
+   "Ra-226 có chu kỳ bán rã khoảng 1.600 năm"
+  ],
+  [
+   "LỊCH SỬ",
+   "từng được dùng trong sơn phát sáng, gây ra nhiều vấn đề an toàn nghiêm trọng"
+  ],
+  [
+   "AN TOÀN",
+   "radi tích lũy trong xương và có thể gây tổn thương do phóng xạ"
+  ]
+ ],
+ "next": {
+  "name_vi": "Actini",
+  "symbol": "Ac",
+  "name_en": "Actinium"
+ },
+ "en": {
+  "intro": {
+   "caption": "The name comes from Latin “radius”, meaning ray."
+  },
+  "captions": {
+   "atom": "88 protons, 138 neutrons, 88 electrons",
+   "table": "group 2, period 7",
+   "compound": "forms radi monoxit",
+   "reaction": "+ radium oxidizes to form radium oxide; radium is dangerously radioactive."
+  },
+  "compound": {
+   "top": "RADIUM MONOXIDE",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "ionic radium oxide"
+    ],
+    [
+     "COMPOSITION",
+     "blue",
+     "1 Ra : 1 O ratio"
+    ],
+    [
+     "STATE",
+     "purple",
+     "solid; requires strict radiological controls"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ radium oxidizes to form radium oxide; radium is dangerously radioactive.",
+   "rows": [
+    [
+     "ELEMENT",
+     "pink",
+     "radium  Ra"
+    ],
+    [
+     "OXYGEN",
+     "orange",
+     "O₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "Radium compound  RaO"
+    ]
+   ],
+   "seo": "+ radium oxidizes to form radium oxide; radium is dangerously radioactive. Illustrative equation: 2Ra + O₂ → 2RaO."
+  },
+  "facts": [
+   [
+    "RADIOACTIVE",
+    "Ra-226 has a half-life of about 1,600 years"
+   ],
+   [
+    "HISTORY",
+    "formerly used in luminous paint, causing serious safety problems"
+   ],
+   [
+    "SAFETY",
+    "radium can accumulate in bones and cause radiation damage"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+pillow
+numpy
+fonttools
+edge-tts   # tạo giọng đọc (engine mặc định, cần Internet); bỏ qua nếu dùng engine khác

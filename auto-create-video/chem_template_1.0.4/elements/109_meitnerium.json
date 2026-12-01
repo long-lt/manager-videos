@@ -1,0 +1,182 @@
+{
+ "z": 109,
+ "symbol": "Mt",
+ "name_vi": "Meitneri",
+ "name_en": "Meitnerium",
+ "mass": "(278)",
+ "neutrons": 169,
+ "shells": [
+  2,
+  8,
+  18,
+  32,
+  32,
+  15,
+  2
+ ],
+ "group": 9,
+ "period": 7,
+ "type_vi": "kim loại chuyển tiếp tổng hợp, phóng xạ, chưa xác định",
+ "type_en": "synthetic radioactive transition metal, undetermined",
+ "intro": {
+  "formula": [
+   [
+    "Meitner",
+    "pink"
+   ]
+  ],
+  "caption": "Tên vinh danh nhà vật lý Lise Meitner."
+ },
+ "captions": {
+  "atom": "109 proton, 169 nơtron, 109 electron",
+  "table": "thuộc nhóm 9, chu kỳ 7",
+  "compound": "chưa có hợp chất khối lượng lớn được xác nhận",
+  "reaction": "tính chất hóa học còn hạn chế dữ liệu thực nghiệm"
+ },
+ "compound": {
+  "kind": "unknown",
+  "mol": "—",
+  "big": "—",
+  "top": "CHƯA ĐỦ DỮ LIỆU THỰC NGHIỆM",
+  "formula": [
+   [
+    "Mt",
+    "orange"
+   ],
+   [
+    " — ",
+    "dim"
+   ],
+   [
+    "chưa xác định",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa xác nhận hợp chất khối lượng lớn"
+   ],
+   [
+    "QUY MÔ",
+    "blue",
+    "nghiên cứu ở mức nguyên tử hoặc vi lượng"
+   ],
+   [
+    "TRẠNG THÁI",
+    "purple",
+    "chưa xác định bằng mẫu vĩ mô"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "none",
+  "reactants": [],
+  "products": [],
+  "note": "Meitneri tồn tại rất ngắn và chỉ được nhận diện qua sản phẩm phân rã; chưa có hóa học thực nghiệm khối lượng lớn.",
+  "rows": [
+   [
+    "DỮ LIỆU",
+    "pink",
+    "chưa có phản ứng khối được xác nhận"
+   ],
+   [
+    "PHƯƠNG PHÁP",
+    "blue",
+    "thí nghiệm ở mức nguyên tử"
+   ],
+   [
+    "LƯU Ý",
+    "purple",
+    "không suy diễn phương trình thực nghiệm"
+   ]
+  ],
+  "seo": "Meitneri tồn tại rất ngắn và chỉ được nhận diện qua sản phẩm phân rã; chưa có hóa học thực nghiệm khối lượng lớn."
+ },
+ "facts": [
+  [
+   "NHÀ KHOA HỌC",
+   "vinh danh Lise Meitner"
+  ],
+  [
+   "NHÓM 9",
+   "được xếp cùng coban, rhodi và iridi"
+  ],
+  [
+   "DỮ LIỆU",
+   "tính chất hóa học chủ yếu dựa trên dự đoán lý thuyết"
+  ]
+ ],
+ "next": {
+  "name_vi": "Darmstadti",
+  "symbol": "Ds",
+  "name_en": "Darmstadtium"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after physicist Lise Meitner."
+  },
+  "captions": {
+   "atom": "109 protons, 169 neutrons, 109 electrons",
+   "table": "group 9, period 7",
+   "compound": "no confirmed bulk compound",
+   "reaction": "chemistry remains experimentally limited"
+  },
+  "compound": {
+   "top": "NO EXPERIMENTALLY CONFIRMED BULK COMPOUND",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk compound"
+    ],
+    [
+     "SCALE",
+     "blue",
+     "studied atom by atom or at tracer scale"
+    ],
+    [
+     "STATE",
+     "purple",
+     "not established from a macroscopic sample"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "Meitnerium is extremely short-lived and identified through decay products; no bulk experimental chemistry is available.",
+   "rows": [
+    [
+     "DATA",
+     "pink",
+     "no confirmed bulk reaction"
+    ],
+    [
+     "METHOD",
+     "blue",
+     "atom-scale experiments"
+    ],
+    [
+     "NOTE",
+     "purple",
+     "no experimental bulk equation is inferred"
+    ]
+   ],
+   "seo": "Meitnerium is extremely short-lived and identified through decay products; no bulk experimental chemistry is available."
+  },
+  "facts": [
+   [
+    "SCIENTIST",
+    "honors Lise Meitner"
+   ],
+   [
+    "GROUP 9",
+    "placed with cobalt, rhodium and iridium"
+   ],
+   [
+    "DATA",
+    "chemical properties are based mainly on theoretical predictions"
+   ]
+  ]
+ }
+}

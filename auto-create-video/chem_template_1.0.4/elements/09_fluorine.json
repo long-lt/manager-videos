@@ -1,0 +1,204 @@
+{
+ "z": 9,
+ "symbol": "F",
+ "name_vi": "Flo",
+ "name_en": "Fluorine",
+ "mass": "18.998",
+ "neutrons": 10,
+ "shells": [
+  2,
+  7
+ ],
+ "group": 17,
+ "period": 2,
+ "type_vi": "halogen, khí",
+ "type_en": "halogen, gas",
+ "intro": {
+  "formula": [
+   [
+    "fluorit",
+    "pink"
+   ]
+  ],
+  "caption": "Đặt theo khoáng vật fluorit"
+ },
+ "captions": {
+  "atom": "9 proton, 10 nơtron, 9 electron",
+  "table": "Halogen đầu tiên của bảng",
+  "compound": "Hai nguyên tử F nối với nhau",
+  "reaction": "F₂ và H₂ phản ứng, sinh ra HF"
+ },
+ "compound": {
+  "kind": "covalent",
+  "mol": "F2",
+  "big": "F₂",
+  "top": "ELECTRON DÙNG CHUNG",
+  "formula": [
+   [
+    "F",
+    "green"
+   ],
+   [
+    " + ",
+    "dim"
+   ],
+   [
+    "F",
+    "green"
+   ],
+   [
+    " → ",
+    "dim"
+   ],
+   [
+    "F₂",
+    "blue"
+   ]
+  ],
+  "rows": [
+   [
+    "LIÊN KẾT",
+    "pink",
+    "1 liên kết đơn"
+   ],
+   [
+    "DÙNG CHUNG",
+    "blue",
+    "2 electron"
+   ],
+   [
+    "MÀU SẮC",
+    "purple",
+    "khí vàng nhạt"
+   ]
+  ]
+ },
+ "reaction": {
+  "kind": "react",
+  "reactants": [
+   [
+    1,
+    "H2"
+   ],
+   [
+    1,
+    "F2"
+   ]
+  ],
+  "products": [
+   [
+    2,
+    "HF"
+   ]
+  ],
+  "note": "+ phản ứng nổ, toả nhiều nhiệt",
+  "rows": [
+   [
+    "HIĐRO",
+    "pink",
+    "H₂"
+   ],
+   [
+    "FLO",
+    "green",
+    "F₂"
+   ],
+   [
+    "SẢN PHẨM",
+    "blue",
+    "hiđro florua  HF"
+   ]
+  ],
+  "seo": "Flo phản ứng rất mạnh với hiđro tạo hiđro florua: H₂ + F₂ → 2HF."
+ },
+ "facts": [
+  [
+   "ĐỘ ÂM ĐIỆN",
+   "lớn nhất"
+  ],
+  [
+   "KEM ĐÁNH RĂNG",
+   "chứa florua chống sâu răng"
+  ],
+  [
+   "TEFLON",
+   "có flo, chống dính"
+  ]
+ ],
+ "next": {
+  "name_vi": "Neon",
+  "symbol": "Ne",
+  "name_en": "Neon"
+ },
+ "en": {
+  "intro": {
+   "caption": "Named after the mineral fluorite"
+  },
+  "captions": {
+   "atom": "9 protons, 10 neutrons, 9 electrons",
+   "table": "First halogen in the table",
+   "compound": "Two F atoms bonded together",
+   "reaction": "F₂ and H₂ react, making HF"
+  },
+  "compound": {
+   "top": "SHARED ELECTRONS",
+   "rows": [
+    [
+     "BOND",
+     "pink",
+     "1 single bond"
+    ],
+    [
+     "SHARED",
+     "blue",
+     "2 electrons"
+    ],
+    [
+     "COLOR",
+     "purple",
+     "pale yellow gas"
+    ]
+   ]
+  },
+  "reaction": {
+   "note": "+ explosive, releases lots of heat",
+   "rows": [
+    [
+     "HYDROGEN",
+     "pink",
+     "H₂"
+    ],
+    [
+     "FLUORINE",
+     "green",
+     "F₂"
+    ],
+    [
+     "PRODUCT",
+     "blue",
+     "hydrogen fluoride  HF"
+    ]
+   ],
+   "seo": "Fluorine reacts violently with hydrogen to form hydrogen fluoride: H₂ + F₂ → 2HF."
+  },
+  "facts": [
+   [
+    "ELECTRONEG.",
+    "highest"
+   ],
+   [
+    "TOOTHPASTE",
+    "fluoride prevents cavities"
+   ],
+   [
+    "TEFLON",
+    "contains fluorine, non-stick"
+   ]
+  ]
+ },
+ "narration": {
+  "en": {
+   "facts": "Three quick facts. Fluorine has the highest electronegativity. Fluoride in toothpaste prevents cavities. And Teflon contains fluorine, which makes it non-stick. Next up: Neon."
+  }
+ }
+}
