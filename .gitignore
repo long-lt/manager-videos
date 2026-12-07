@@ -13,6 +13,7 @@ secret.key
 *.key
 .DS_Store
 shorts-manager-data/
+shorts-manager-backup-*.zip
 *.part.*
 *.tmp.*
 app/creator/work/
